@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261128063513012.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-28T18:31:34-05:00</news:publication_date>
+      <news:title>Canada&#x27;s top court largely upholds Quebec religious-symbol ban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261128073513016.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-28T18:30:49-05:00</news:publication_date>
+      <news:title>Maine&#x27;s outdoor recreation economy reaches record $4 billion</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261128062013011.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-26T20:45:49-05:00</news:publication_date>
       <news:title>New images reveal huge crater from NASA asteroid defense test</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261126061500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-26T18:31:08-05:00</news:publication_date>
-      <news:title>Army calls Iowa explosives detonation a success</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261126104500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-26T18:30:18-05:00</news:publication_date>
-      <news:title>MIT lab backed Army plan for Iowa explosives blast</news:title>
     </news:news>
   </url>
 </urlset>
