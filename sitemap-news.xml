@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261128052013007.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-28T15:46:20-05:00</news:publication_date>
+      <news:title>U.N. peacekeepers prepare to leave southern Lebanon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261128070513014.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-28T15:45:28-05:00</news:publication_date>
+      <news:title>Boston moves to eliminate parking minimums for new housing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261128053513008.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-26T17:16:28-05:00</news:publication_date>
       <news:title>FCC clears SpaceX plan for up to 1 million orbital data centers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261126064500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-26T15:45:58-05:00</news:publication_date>
-      <news:title>Ukraine says combat laser downed Russian jet-powered drone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261126094500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-26T15:45:55-05:00</news:publication_date>
-      <news:title>Two Maine residents sue ICE over property kept after detention</news:title>
     </news:news>
   </url>
 </urlset>
