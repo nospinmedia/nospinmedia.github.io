@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261128044013004.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-28T08:46:32-05:00</news:publication_date>
+      <news:title>Regulators shut $5.9 billion United Fidelity Bank</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261128065013013.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-28T08:45:14-05:00</news:publication_date>
+      <news:title>Vermont reports first measles outbreak in decades</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261128043013003.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-26T10:16:08-05:00</news:publication_date>
       <news:title>Second judge blocks Trump’s revised birthright citizenship order</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261126074500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-26T08:46:33-05:00</news:publication_date>
-      <news:title>FedEx cargo jet overruns runway at Miami airport</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261126091500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-26T08:45:59-05:00</news:publication_date>
-      <news:title>Man killed during fight at Chelsea high school football game</news:title>
     </news:news>
   </url>
 </urlset>
