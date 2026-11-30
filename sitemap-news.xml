@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261130062500010.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-30T18:31:29-05:00</news:publication_date>
+      <news:title>Netanyahu-Eisenkot unity talks end without agreement</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261130064500012.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-11-30T18:30:25-05:00</news:publication_date>
+      <news:title>Rising land costs and drought squeeze Maine Christmas tree farms</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261130053500005.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-28T20:46:34-05:00</news:publication_date>
       <news:title>Thousands join Puerto Rico&#x27;s &#x27;Day of National Outrage&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261128063513012.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-28T18:31:34-05:00</news:publication_date>
-      <news:title>Canada&#x27;s top court largely upholds Quebec religious-symbol ban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261128073513016.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-28T18:30:49-05:00</news:publication_date>
-      <news:title>Maine&#x27;s outdoor recreation economy reaches record $4 billion</news:title>
     </news:news>
   </url>
 </urlset>
