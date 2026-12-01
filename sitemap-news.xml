@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261201041932741.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-01T06:16:13-05:00</news:publication_date>
+      <news:title>Nearly 500 LA County homes ordered evacuated as dangerous storm arrives</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261130054500006.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-29T08:45:39-05:00</news:publication_date>
       <news:title>Supreme Court to weigh bans on AR-15-style rifles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261129141527001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-29T06:16:01-05:00</news:publication_date>
-      <news:title>Netanyahu offers rival first turn as Israel&#x27;s prime minister</news:title>
     </news:news>
   </url>
 </urlset>
