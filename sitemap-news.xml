@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/new-england/20261201054218376.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-01T15:45:43-05:00</news:publication_date>
+      <news:title>Maine joins 22-state lawsuit over new federal housing rule</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/news/20261201043851726.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-01T15:45:39-05:00</news:publication_date>
+      <news:title>Canada detects suspected AI-assisted cyberattack on government networks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261201050342817.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-29T17:16:37-05:00</news:publication_date>
       <news:title>UK&#x27;s biggest-spending department confirms cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261129105309001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-29T15:45:39-05:00</news:publication_date>
-      <news:title>Magnitude 5.0 earthquake rattles Los Angeles area</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261129160089001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-29T15:45:07-05:00</news:publication_date>
-      <news:title>Illinois murder suspect arrested at Vermont-Canada border</news:title>
     </news:news>
   </url>
 </urlset>
