@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261202044908001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-02T10:16:02-05:00</news:publication_date>
+      <news:title>Eisenkot reaches coalition deals with core opposition bloc</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261202044203001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-30T11:46:17-05:00</news:publication_date>
       <news:title>Israel approves initial international force deployment in Gaza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261130050500002.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-30T10:16:23-05:00</news:publication_date>
-      <news:title>Spain&#x27;s conservatives win as Vox surges to 52 seats</news:title>
     </news:news>
   </url>
 </urlset>
