@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261202043405001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-02T15:46:25-05:00</news:publication_date>
+      <news:title>MLB locks out players as salary-cap fight escalates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261202051642001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-02T15:45:03-05:00</news:publication_date>
+      <news:title>10-year-old girl survives 40-foot fall from Salem apartment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261202044001001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-11-30T17:15:42-05:00</news:publication_date>
       <news:title>Taiwan voters back ending government&#x27;s nuclear-free energy policy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261130055500007.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-30T15:46:16-05:00</news:publication_date>
-      <news:title>SpaceX denies report Iran used Starlink in attacks against U.S.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261130063500011.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-11-30T15:45:47-05:00</news:publication_date>
-      <news:title>Cannabis-related ER visits rise as severe vomiting syndrome draws concern</news:title>
     </news:news>
   </url>
 </urlset>
