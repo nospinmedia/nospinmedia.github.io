@@ -217,12 +217,4 @@
       <news:title>Rocket-like projectile explodes near Massachusetts high school</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://nospin.media/news/20261201045631742.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-01T11:46:13-05:00</news:publication_date>
-      <news:title>U.S. military kills six in strike on alleged drug boat in Caribbean</news:title>
-    </news:news>
-  </url>
 </urlset>
