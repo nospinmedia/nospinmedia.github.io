@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261203051724001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-03T08:46:47-05:00</news:publication_date>
+      <news:title>Iran threatens regional energy infrastructure if its facilities are attacked</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261203060817001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-03T08:45:31-05:00</news:publication_date>
+      <news:title>Democrats take command of New Hampshire Legislature</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261203050631001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-01T10:15:58-05:00</news:publication_date>
       <news:title>Congress returns with less than two weeks to prevent shutdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261201043148725.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-01T08:46:14-05:00</news:publication_date>
-      <news:title>Powerful 6.8 earthquake strikes southern Mexico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261201061245731.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-01T08:45:05-05:00</news:publication_date>
-      <news:title>Skeletal remains found after alleged road-rage crash in New Hampshire</news:title>
     </news:news>
   </url>
 </urlset>
