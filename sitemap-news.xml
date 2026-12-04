@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261204051500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T15:46:36-05:00</news:publication_date>
+      <news:title>1 in 3 Americans Skip Medical Care Because of Cost</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261204074500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T15:45:01-05:00</news:publication_date>
+      <news:title>Maine Driver Arrested After 11-Mile I-95 Chase</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261204050000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-02T17:16:27-05:00</news:publication_date>
       <news:title>House passes sweeping energy permitting overhaul 249–176</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261202043405001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T15:46:25-05:00</news:publication_date>
-      <news:title>MLB locks out players as salary-cap fight escalates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261202051642001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T15:45:03-05:00</news:publication_date>
-      <news:title>10-year-old girl survives 40-foot fall from Salem apartment</news:title>
     </news:news>
   </url>
 </urlset>
