@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261204063000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T18:31:01-05:00</news:publication_date>
+      <news:title>Vatican Report Finds Widespread Abuse Inside Religious Orders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261204073000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T18:30:38-05:00</news:publication_date>
+      <news:title>Maine&#x27;s 202-Year-Old Kents Hill School to Close</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261204060000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-02T20:45:48-05:00</news:publication_date>
       <news:title>Orange County votes 3–2 to remove John Wayne&#x27;s name from airport</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261202045524001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T18:31:31-05:00</news:publication_date>
-      <news:title>U.S. population could shrink amid Trump immigration crackdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261202050547001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T18:30:20-05:00</news:publication_date>
-      <news:title>Vermont education property taxes projected to rise 7.8%</news:title>
     </news:news>
   </url>
 </urlset>
