@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261204060000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T17:15:51-05:00</news:publication_date>
+      <news:title>DoorDash Says AI-Assisted Cyberattack Exposed User Data</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261204051500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-02T18:30:20-05:00</news:publication_date>
       <news:title>Vermont education property taxes projected to rise 7.8%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261202045217001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T17:16:27-05:00</news:publication_date>
-      <news:title>House passes sweeping energy permitting overhaul 249–176</news:title>
     </news:news>
   </url>
 </urlset>
