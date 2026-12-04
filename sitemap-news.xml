@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261204042500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:16:02-05:00</news:publication_date>
+      <news:title>Trump Grants 63 Pardons and Commutations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261203054823001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-02T08:45:43-05:00</news:publication_date>
       <news:title>Maine Democrats nominate Anne Carney for attorney general</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261202044319001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-02T06:16:29-05:00</news:publication_date>
-      <news:title>Warren Buffett dies at 96</news:title>
     </news:news>
   </url>
 </urlset>
