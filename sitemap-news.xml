@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/new-england/20261205081647001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05T12:30:30-05:00</news:publication_date>
+      <news:title>Boston Homeowners Face 8.3% Property Tax Increase</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261205045532001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-03T13:16:23-05:00</news:publication_date>
       <news:title>Appeals court clears Nidal Hasan&#x27;s firing-squad execution for Saturday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261203061542001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03T12:30:41-05:00</news:publication_date>
-      <news:title>Judge dismisses federal lawsuit over Maine transgender athlete policy</news:title>
     </news:news>
   </url>
 </urlset>
