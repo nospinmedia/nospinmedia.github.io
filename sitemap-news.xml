@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261205050547001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05T08:46:00-05:00</news:publication_date>
+      <news:title>Gunmen Storm Major Copper-Gold Project in Pakistan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261205084322001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05T08:45:45-05:00</news:publication_date>
+      <news:title>Maine Moves to Take Control of Community Health Options</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261205054817001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-03T10:15:18-05:00</news:publication_date>
       <news:title>2,567 uncounted ballots flip Ohio House race toward Democrat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261203051724001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03T08:46:47-05:00</news:publication_date>
-      <news:title>Iran threatens regional energy infrastructure if its facilities are attacked</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261203060817001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03T08:45:31-05:00</news:publication_date>
-      <news:title>Democrats take command of New Hampshire Legislature</news:title>
     </news:news>
   </url>
 </urlset>
