@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261205044512001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05T17:16:37-05:00</news:publication_date>
+      <news:title>WHO Cancer Agency Classifies Cannabis Smoking as Probable Carcinogen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261205061523001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-03T18:30:33-05:00</news:publication_date>
       <news:title>Popular-vote plan moves closer to possible 2028 presidential election</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261203052918001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03T17:16:18-05:00</news:publication_date>
-      <news:title>ICE cut basic officer training 45% during hiring surge, watchdog finds</news:title>
     </news:news>
   </url>
 </urlset>
