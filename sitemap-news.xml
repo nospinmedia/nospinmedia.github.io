@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261205061523001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05T15:46:12-05:00</news:publication_date>
+      <news:title>House GOP Expands Stock Trading Ban Proposal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261205075431001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-05T15:45:50-05:00</news:publication_date>
+      <news:title>Supreme Court Rejects Maine School Vaccine Appeal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261205052341001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-03T17:16:18-05:00</news:publication_date>
       <news:title>ICE cut basic officer training 45% during hiring surge, watchdog finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261203052241001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03T15:46:37-05:00</news:publication_date>
-      <news:title>New Jersey man kills two children and police officer across three towns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261203060142001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-03T15:45:39-05:00</news:publication_date>
-      <news:title>250 pounds of pure meth seized in largest New England bust, officials say</news:title>
     </news:news>
   </url>
 </urlset>
