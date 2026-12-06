@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261206061500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T17:16:30-05:00</news:publication_date>
+      <news:title>OpenAI and Anthropic Find Weaknesses in Internet Cryptography</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261206045500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-04T18:30:38-05:00</news:publication_date>
       <news:title>Maine&#x27;s 202-Year-Old Kents Hill School to Close</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261204060000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T17:15:51-05:00</news:publication_date>
-      <news:title>DoorDash Says AI-Assisted Cyberattack Exposed User Data</news:title>
     </news:news>
   </url>
 </urlset>
