@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261206045500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T15:46:13-05:00</news:publication_date>
+      <news:title>Fed Expected to Raise Interest Rates Wednesday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261206083600001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T15:45:31-05:00</news:publication_date>
+      <news:title>Burlington Moves Ahead With Overdose-Prevention Center</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261206064600001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-04T17:15:51-05:00</news:publication_date>
       <news:title>DoorDash Says AI-Assisted Cyberattack Exposed User Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261204051500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T15:46:36-05:00</news:publication_date>
-      <news:title>1 in 3 Americans Skip Medical Care Because of Cost</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261204074500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T15:45:01-05:00</news:publication_date>
-      <news:title>Maine Driver Arrested After 11-Mile I-95 Chase</news:title>
     </news:news>
   </url>
 </urlset>
