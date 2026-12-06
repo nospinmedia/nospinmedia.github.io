@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261206042100001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T08:45:53-05:00</news:publication_date>
+      <news:title>U.S. Army Executes Nidal Hasan by Firing Squad</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261206083500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T08:45:45-05:00</news:publication_date>
+      <news:title>More Than 10 Pilot Whales Strand on Cape Cod Beach</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261206070300001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-04T10:15:57-05:00</news:publication_date>
       <news:title>Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261204044500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T08:46:13-05:00</news:publication_date>
-      <news:title>International Force Prepares to Send Up to 500 Troops Into Gaza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261204070000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T08:45:15-05:00</news:publication_date>
-      <news:title>HUD Probes 28 Colleges Over Affinity Housing</news:title>
     </news:news>
   </url>
 </urlset>
