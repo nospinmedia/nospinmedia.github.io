@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261206062800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:30:56-05:00</news:publication_date>
+      <news:title>MI6 Chief Says More Than 600,000 Russian Troops Killed in Ukraine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261206081200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T18:30:27-05:00</news:publication_date>
+      <news:title>Nashua Man Arrested After Crash Injures Massachusetts Trooper</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261206061500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-04T20:46:28-05:00</news:publication_date>
       <news:title>Ex-NASA Contractor Admits Stealing Lunar Rover Wheel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261204063000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:31:01-05:00</news:publication_date>
-      <news:title>Vatican Report Finds Widespread Abuse Inside Religious Orders</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261204073000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T18:30:38-05:00</news:publication_date>
-      <news:title>Maine&#x27;s 202-Year-Old Kents Hill School to Close</news:title>
     </news:news>
   </url>
 </urlset>
