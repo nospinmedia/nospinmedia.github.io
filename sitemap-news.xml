@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261206043800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-06T10:16:11-05:00</news:publication_date>
+      <news:title>Iran Says Five Oil Tankers Exploded in Strait of Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261206042100001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-04T11:46:11-05:00</news:publication_date>
       <news:title>Second Federal Judge Blocks Trump&#x27;s Proposed Memorial Arch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261204061500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-04T10:15:57-05:00</news:publication_date>
-      <news:title>Nvidia CEO Jensen Huang Faces Bipartisan Senate Grilling</news:title>
     </news:news>
   </url>
 </urlset>
