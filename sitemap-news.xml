@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261207051812001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-07T11:46:12-05:00</news:publication_date>
+      <news:title>U.S. stock exchanges begin 23-hour trading</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261207045012001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-05T12:30:30-05:00</news:publication_date>
       <news:title>Boston Homeowners Face 8.3% Property Tax Increase</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261205045532001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T11:46:18-05:00</news:publication_date>
-      <news:title>U.S. Loses 6,000 Jobs in November as Hiring Stalls</news:title>
     </news:news>
   </url>
 </urlset>
