@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261207051412001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-07T06:16:17-05:00</news:publication_date>
+      <news:title>Buffalo supermarket shooter faces federal death penalty trial</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261206055100001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-05T08:45:45-05:00</news:publication_date>
       <news:title>Maine Moves to Take Control of Community Health Options</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261205054817001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T06:16:01-05:00</news:publication_date>
-      <news:title>Supreme Court Declines to Halt Nidal Hasan&#x27;s Execution</news:title>
     </news:news>
   </url>
 </urlset>
