@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261207045812001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-07T15:46:33-05:00</news:publication_date>
+      <news:title>Trump demands major interest rate cut ahead of expected Fed hike</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261207060212001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-07T15:46:00-05:00</news:publication_date>
+      <news:title>Apparent fight club with over 500 people shut down in Massachusetts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261207045412001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-05T17:16:37-05:00</news:publication_date>
       <news:title>WHO Cancer Agency Classifies Cannabis Smoking as Probable Carcinogen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261205061523001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T15:46:12-05:00</news:publication_date>
-      <news:title>House GOP Expands Stock Trading Ban Proposal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261205075431001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T15:45:50-05:00</news:publication_date>
-      <news:title>Supreme Court Rejects Maine School Vaccine Appeal</news:title>
     </news:news>
   </url>
 </urlset>
