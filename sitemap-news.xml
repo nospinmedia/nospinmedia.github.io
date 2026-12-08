@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261208050600001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-08T15:45:54-05:00</news:publication_date>
+      <news:title>Supreme Court weighs parents&#x27; right to challenge Washington transgender youth laws</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261208063000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-08T15:45:06-05:00</news:publication_date>
+      <news:title>New England lawmakers challenge use of $300 million TikTok settlement</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261208051000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-06T17:16:30-05:00</news:publication_date>
       <news:title>OpenAI and Anthropic Find Weaknesses in Internet Cryptography</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261206045500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-06T15:46:13-05:00</news:publication_date>
-      <news:title>Fed Expected to Raise Interest Rates Wednesday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261206083600001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-06T15:45:31-05:00</news:publication_date>
-      <news:title>Burlington Moves Ahead With Overdose-Prevention Center</news:title>
     </news:news>
   </url>
 </urlset>
