@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261207051012001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-07T20:46:15-05:00</news:publication_date>
+      <news:title>White House reportedly warns Machado against reversing Venezuelan oil deals</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261207050612001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-06T06:16:22-05:00</news:publication_date>
       <news:title>U.S. Investigates Friendly Fire in F-16 Downing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261205072438001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-05T20:46:08-05:00</news:publication_date>
-      <news:title>Russia Summons UK and French Ambassadors Over Disputed Transcript</news:title>
     </news:news>
   </url>
 </urlset>
