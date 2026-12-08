@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261208044200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-08T11:45:59-05:00</news:publication_date>
+      <news:title>Supreme Court to hear challenge to third-country deportations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261208052000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-06T12:30:45-05:00</news:publication_date>
       <news:title>Vermont Democrats Nominate Lori Houghton for House Speaker</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261206051400001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-06T11:46:28-05:00</news:publication_date>
-      <news:title>Iran Says U.S. War Could Spiral Out of Control</news:title>
     </news:news>
   </url>
 </urlset>
