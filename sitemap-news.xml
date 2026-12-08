@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261208051000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-08T14:31:06-05:00</news:publication_date>
+      <news:title>Two teenagers now face murder charges in fatal Brooklyn subway attack</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261208045700001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-06T15:45:31-05:00</news:publication_date>
       <news:title>Burlington Moves Ahead With Overdose-Prevention Center</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261206064600001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-06T14:30:50-05:00</news:publication_date>
-      <news:title>CIA Director Reveals Warning Delivered to Cuba</news:title>
     </news:news>
   </url>
 </urlset>
