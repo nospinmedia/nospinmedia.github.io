@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261209044832001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T06:16:19-05:00</news:publication_date>
+      <news:title>House to vote on funding extension to prevent government shutdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261208045400001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-07T08:45:43-05:00</news:publication_date>
       <news:title>New Hampshire Fish and Game joins ICE immigration enforcement program</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261207051412001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T06:16:17-05:00</news:publication_date>
-      <news:title>Buffalo supermarket shooter faces federal death penalty trial</news:title>
     </news:news>
   </url>
 </urlset>
