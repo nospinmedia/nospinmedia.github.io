@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261209050142001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T08:46:18-05:00</news:publication_date>
+      <news:title>Trump defends using $300 million from TikTok children&#x27;s privacy settlement for construction projects</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261209052143001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T08:45:09-05:00</news:publication_date>
+      <news:title>Maine health insurer placed into receivership, ending individual coverage for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261209044832001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-07T10:16:19-05:00</news:publication_date>
       <news:title>Arkansas declares emergency after tornado injures 36 people</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261207044712001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:46:25-05:00</news:publication_date>
-      <news:title>Eisenkot announces new Israeli government, moving closer to replacing Netanyahu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261207061412001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T08:45:43-05:00</news:publication_date>
-      <news:title>New Hampshire Fish and Game joins ICE immigration enforcement program</news:title>
     </news:news>
   </url>
 </urlset>
