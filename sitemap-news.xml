@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261209045218001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T17:15:49-05:00</news:publication_date>
+      <news:title>Court filings reveal nearly 29,000 ChatGPT messages linked to Canadian school shooter</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261209044617001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-07T18:30:28-05:00</news:publication_date>
       <news:title>Resident jumps from burning home in Lynn, Massachusetts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261207050212001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T17:16:06-05:00</news:publication_date>
-      <news:title>Man shot by ICE in San Antonio improves to serious condition</news:title>
     </news:news>
   </url>
 </urlset>
