@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261209051243001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T13:16:45-05:00</news:publication_date>
+      <news:title>Senate narrowly rejects effort to block Trump&#x27;s nuclear deal with Saudi Arabia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261209051742001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-07T14:30:53-05:00</news:publication_date>
       <news:title>Israeli strike kills Hamas military chief and five others in Gaza</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261207044231001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T13:16:03-05:00</news:publication_date>
-      <news:title>Chuck Schumer Will Not Seek Reelection in 2028</news:title>
     </news:news>
   </url>
 </urlset>
