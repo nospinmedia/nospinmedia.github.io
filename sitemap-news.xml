@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261209050938001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-09T14:31:10-05:00</news:publication_date>
+      <news:title>NYC Mayor Mamdani unveils $8 billion annual tax plan targeting millionaires and corporations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261209051243001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-07T15:46:00-05:00</news:publication_date>
       <news:title>Apparent fight club with over 500 people shut down in Massachusetts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261207045412001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-07T14:30:53-05:00</news:publication_date>
-      <news:title>Israeli strike kills Hamas military chief and five others in Gaza</news:title>
     </news:news>
   </url>
 </urlset>
