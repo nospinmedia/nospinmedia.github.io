@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261210061847001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T06:15:53-05:00</news:publication_date>
+      <news:title>Trump rejects calls to withdraw U.S. troops from war with Iran</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261209050538001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T08:45:20-05:00</news:publication_date>
       <news:title>Powerful winds knock out electricity across New England</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261208043700001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08T06:15:48-05:00</news:publication_date>
-      <news:title>Pentagon prepares to halt Ukraine aid and withdraw U.S. troops from Europe</news:title>
     </news:news>
   </url>
 </urlset>
