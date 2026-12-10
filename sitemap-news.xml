@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261210053018001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:30:52-05:00</news:publication_date>
+      <news:title>U.S. existing-home sales fall to lowest pace since July 2010</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261210071028001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T18:30:07-05:00</news:publication_date>
+      <news:title>Massachusetts chief justice calls for stronger courthouse security after 53 threats against judges</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261210061043001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T20:46:11-05:00</news:publication_date>
       <news:title>Congress reaches bipartisan agreement on aircraft collision-prevention technology</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261208044800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08T18:30:52-05:00</news:publication_date>
-      <news:title>NASA&#x27;s Roman Space Telescope reveals its first images of the universe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261208062500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08T18:30:31-05:00</news:publication_date>
-      <news:title>Maine&#x27;s $1.35 billion lottery winner drops lawsuit against ex-girlfriend</news:title>
     </news:news>
   </url>
 </urlset>
