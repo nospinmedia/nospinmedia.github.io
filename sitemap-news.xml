@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261210050918001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T14:31:40-05:00</news:publication_date>
+      <news:title>Pediatricians expand measles vaccination guidance to infants as young as 6 months</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261210060543001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T15:45:06-05:00</news:publication_date>
       <news:title>New England lawmakers challenge use of $300 million TikTok settlement</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261208051000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08T14:31:06-05:00</news:publication_date>
-      <news:title>Two teenagers now face murder charges in fatal Brooklyn subway attack</news:title>
     </news:news>
   </url>
 </urlset>
