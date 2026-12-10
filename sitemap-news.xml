@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261210061043001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-10T17:15:49-05:00</news:publication_date>
+      <news:title>Canada unveils foreign policy aimed at reducing dependence on the United States</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261210050238001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-08T18:30:31-05:00</news:publication_date>
       <news:title>Maine&#x27;s $1.35 billion lottery winner drops lawsuit against ex-girlfriend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261208050100001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-08T17:15:57-05:00</news:publication_date>
-      <news:title>Dow chemical plant released more than 40 tons of potentially cancer-causing chemical</news:title>
     </news:news>
   </url>
 </urlset>
