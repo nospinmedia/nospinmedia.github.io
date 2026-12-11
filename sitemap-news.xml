@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261211043518742.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T13:16:34-05:00</news:publication_date>
+      <news:title>House passes fourth resolution seeking to end U.S. war with Iran</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261211045828641.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-09T14:31:10-05:00</news:publication_date>
       <news:title>NYC Mayor Mamdani unveils $8 billion annual tax plan targeting millionaires and corporations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261209051243001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T13:16:45-05:00</news:publication_date>
-      <news:title>Senate narrowly rejects effort to block Trump&#x27;s nuclear deal with Saudi Arabia</news:title>
     </news:news>
   </url>
 </urlset>
