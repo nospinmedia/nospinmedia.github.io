@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261211045028641.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:30:59-05:00</news:publication_date>
+      <news:title>FBI cyberattack exposed personal information of at least 100,000 people</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261211050128637.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T18:30:06-05:00</news:publication_date>
+      <news:title>Federal appeals court questions Trump administration&#x27;s demands for private voter data from four New England states</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261211044428617.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-09T20:46:41-05:00</news:publication_date>
       <news:title>House investigation accuses CIA of suppressing Havana syndrome medical findings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261209045923001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:31:05-05:00</news:publication_date>
-      <news:title>Chinese executive indicted in $2.5 billion Nvidia chip smuggling case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261209053042001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T18:30:52-05:00</news:publication_date>
-      <news:title>Maine Supreme Judicial Court overturns release deadlines for defendants without lawyers</news:title>
     </news:news>
   </url>
 </urlset>
