@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261211044628631.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T08:46:20-05:00</news:publication_date>
+      <news:title>Federal ban on popular hemp-derived THC products takes effect nationwide</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261211050528643.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-11T08:45:11-05:00</news:publication_date>
+      <news:title>Don McLean, American Pie singer-songwriter and longtime Maine resident, dies at 81</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261211044828619.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-09T10:16:51-05:00</news:publication_date>
       <news:title>Trump administration ends 60-year-old workplace demographic reporting requirement</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261209050142001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T08:46:18-05:00</news:publication_date>
-      <news:title>Trump defends using $300 million from TikTok children&#x27;s privacy settlement for construction projects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261209052143001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-09T08:45:09-05:00</news:publication_date>
-      <news:title>Maine health insurer placed into receivership, ending individual coverage for 2027</news:title>
     </news:news>
   </url>
 </urlset>
