@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261212050742001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T06:15:59-05:00</news:publication_date>
+      <news:title>Russia and Ukraine back holiday ceasefires and major prisoner exchange</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261211045228631.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T08:45:23-05:00</news:publication_date>
       <news:title>Verizon to acquire Fidium Fiber for $6.5 billion nearly 19 years after selling its New England network</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261210061847001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T06:15:53-05:00</news:publication_date>
-      <news:title>Trump rejects calls to withdraw U.S. troops from war with Iran</news:title>
     </news:news>
   </url>
 </urlset>
