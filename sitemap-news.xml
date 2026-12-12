@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261212052326001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T13:16:13-05:00</news:publication_date>
+      <news:title>CDC acknowledges all 17 measles deaths after months of disputing state reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261212062347001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T14:31:40-05:00</news:publication_date>
       <news:title>Pediatricians expand measles vaccination guidance to infants as young as 6 months</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261210060543001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T13:15:55-05:00</news:publication_date>
-      <news:title>House passes bipartisan bill restricting stock purchases across all three branches of government</news:title>
     </news:news>
   </url>
 </urlset>
