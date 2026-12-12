@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261212052741001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T15:46:34-05:00</news:publication_date>
+      <news:title>Ukraine identifies suspect in Kyiv bombing that killed senior general and three others</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261212061542001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T15:45:03-05:00</news:publication_date>
+      <news:title>Massachusetts hunter faces criminal charge after apparently mistaking dog for deer</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261212050514001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T17:15:49-05:00</news:publication_date>
       <news:title>Canada unveils foreign policy aimed at reducing dependence on the United States</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261210050238001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T15:46:22-05:00</news:publication_date>
-      <news:title>Supreme Court unanimously broadens video privacy protections for online consumers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261210065843001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T15:45:24-05:00</news:publication_date>
-      <news:title>Every immigration case decided in Maine, New Hampshire and Vermont in October ended in removal or voluntary departure</news:title>
     </news:news>
   </url>
 </urlset>
