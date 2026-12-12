@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261212050514001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T14:30:44-05:00</news:publication_date>
+      <news:title>Major 401(k) provider locks customers out of retirement accounts for nine days</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261212052326001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T15:45:24-05:00</news:publication_date>
       <news:title>Every immigration case decided in Maine, New Hampshire and Vermont in October ended in removal or voluntary departure</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261210050918001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T14:31:40-05:00</news:publication_date>
-      <news:title>Pediatricians expand measles vaccination guidance to infants as young as 6 months</news:title>
     </news:news>
   </url>
 </urlset>
