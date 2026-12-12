@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261212050237001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T08:46:05-05:00</news:publication_date>
+      <news:title>Senate passes government funding bill in 82–14 vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261212060142001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T08:45:37-05:00</news:publication_date>
+      <news:title>Rhode Island governor moves to pardon two refugees facing deportation over decades-old convictions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261212050742001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-10T10:16:04-05:00</news:publication_date>
       <news:title>Federal Reserve unanimously raises interest rates despite Trump&#x27;s demands for cuts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261210062438001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T08:46:04-05:00</news:publication_date>
-      <news:title>Russia announces plans to capture Ukraine&#x27;s industrial city of Zaporizhzhia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261210064528001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T08:45:23-05:00</news:publication_date>
-      <news:title>Verizon to acquire Fidium Fiber for $6.5 billion nearly 19 years after selling its New England network</news:title>
     </news:news>
   </url>
 </urlset>
