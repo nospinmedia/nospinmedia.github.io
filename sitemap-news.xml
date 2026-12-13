@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261213044600001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T06:16:30-05:00</news:publication_date>
+      <news:title>Serbian explosives factory disaster kills at least 11 and injures more than 1,770</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261212051325001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-11T08:45:11-05:00</news:publication_date>
       <news:title>Don McLean, American Pie singer-songwriter and longtime Maine resident, dies at 81</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261211044828619.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T06:15:58-05:00</news:publication_date>
-      <news:title>Senate turns to short-term funding bill hours before government shutdown deadline</news:title>
     </news:news>
   </url>
 </urlset>
