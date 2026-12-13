@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261213050800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T18:31:27-05:00</news:publication_date>
+      <news:title>Thousands rally nationwide demanding justice for Chinese immigrant killed in NYC subway attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261213052200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T18:30:37-05:00</news:publication_date>
+      <news:title>Thousands gather on Boston Common to honor Chinese immigrant killed in New York subway attack</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261213050300001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-11T20:46:00-05:00</news:publication_date>
       <news:title>Nvidia announces overhaul of overseas AI chip sales amid congressional security investigation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261211045028641.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T18:30:59-05:00</news:publication_date>
-      <news:title>FBI cyberattack exposed personal information of at least 100,000 people</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261211050128637.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T18:30:06-05:00</news:publication_date>
-      <news:title>Federal appeals court questions Trump administration&#x27;s demands for private voter data from four New England states</news:title>
     </news:news>
   </url>
 </urlset>
