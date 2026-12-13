@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261213044900001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T08:46:15-05:00</news:publication_date>
+      <news:title>Social Security Administration disconnects state unemployment systems amid widespread cyberattacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261213051800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-13T08:45:39-05:00</news:publication_date>
+      <news:title>New England Revolution advance to first MLS Cup final since 2014 with 2–0 victory over Charlotte</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261213044600001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-11T10:15:48-05:00</news:publication_date>
       <news:title>Dow plunges nearly 1,600 points as Wall Street faces widespread selloff</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261211044628631.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T08:46:20-05:00</news:publication_date>
-      <news:title>Federal ban on popular hemp-derived THC products takes effect nationwide</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261211050528643.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-11T08:45:11-05:00</news:publication_date>
-      <news:title>Don McLean, American Pie singer-songwriter and longtime Maine resident, dies at 81</news:title>
     </news:news>
   </url>
 </urlset>
