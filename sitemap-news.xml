@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261212051325001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-12T20:46:20-05:00</news:publication_date>
+      <news:title>Supreme Court to review Trump&#x27;s authority to retain federal prosecutors without Senate confirmation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261212051935001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-11T06:15:58-05:00</news:publication_date>
       <news:title>Senate turns to short-term funding bill hours before government shutdown deadline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261210062948001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-10T20:46:02-05:00</news:publication_date>
-      <news:title>Greenland seeks permanent NATO mission amid uncertainty over new U.S. military bases</news:title>
     </news:news>
   </url>
 </urlset>
