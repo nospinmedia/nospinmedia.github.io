@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261214043658127.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T06:16:06-05:00</news:publication_date>
+      <news:title>Iran claims drone attack on Kuwait&#x27;s Ali Al Salem Air Base</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261213051000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-12T08:45:37-05:00</news:publication_date>
       <news:title>Rhode Island governor moves to pardon two refugees facing deportation over decades-old convictions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261212050742001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T06:15:59-05:00</news:publication_date>
-      <news:title>Russia and Ukraine back holiday ceasefires and major prisoner exchange</news:title>
     </news:news>
   </url>
 </urlset>
