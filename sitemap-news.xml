@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261214045832781.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T15:46:03-05:00</news:publication_date>
+      <news:title>Netanyahu vows continued opposition as Israeli protests lead to 48 arrests over two days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261214052832781.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T15:45:52-05:00</news:publication_date>
+      <news:title>Democrats select Philadelphia over Boston to host 2028 national convention</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261214044921783.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-12T17:16:28-05:00</news:publication_date>
       <news:title>Appeals court blocks Pentagon from punishing Senator Mark Kelly over military remarks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261212052741001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T15:46:34-05:00</news:publication_date>
-      <news:title>Ukraine identifies suspect in Kyiv bombing that killed senior general and three others</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261212061542001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T15:45:03-05:00</news:publication_date>
-      <news:title>Massachusetts hunter faces criminal charge after apparently mistaking dog for deer</news:title>
     </news:news>
   </url>
 </urlset>
