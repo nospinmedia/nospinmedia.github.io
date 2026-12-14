@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261214044318762.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T08:46:11-05:00</news:publication_date>
+      <news:title>Trump and Xi face renewed trade tensions ahead of G20 meeting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261214051232781.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T08:45:38-05:00</news:publication_date>
+      <news:title>New Hampshire Senator Maggie Hassan targets AI security threats and ICE oversight as incoming committee chair</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261214043658127.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-12T10:16:41-05:00</news:publication_date>
       <news:title>Maryland becomes first state to declare emergency over nationwide cyberattacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261212050237001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T08:46:05-05:00</news:publication_date>
-      <news:title>Senate passes government funding bill in 82–14 vote</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261212060142001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T08:45:37-05:00</news:publication_date>
-      <news:title>Rhode Island governor moves to pardon two refugees facing deportation over decades-old convictions</news:title>
     </news:news>
   </url>
 </urlset>
