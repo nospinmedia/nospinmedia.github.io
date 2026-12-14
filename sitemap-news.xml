@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/new-england/20261214051832781.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T18:30:56-05:00</news:publication_date>
+      <news:title>Lewiston pushes for statewide juvenile justice reforms after 22 shootings involving youths in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/news/20261214050132781.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-14T18:30:49-05:00</news:publication_date>
+      <news:title>SpaceX&#x27;s approved plan for one million orbital data centers raises environmental concerns</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261214045532781.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-12T20:46:20-05:00</news:publication_date>
       <news:title>Supreme Court to review Trump&#x27;s authority to retain federal prosecutors without Senate confirmation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261212051935001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:31:04-05:00</news:publication_date>
-      <news:title>Immigration security flaws potentially exposed passport data of millions of travelers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261212053215001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-12T18:30:51-05:00</news:publication_date>
-      <news:title>Owl suspected of attacking Massachusetts residents dies from apparent rat poisoning</news:title>
     </news:news>
   </url>
 </urlset>
