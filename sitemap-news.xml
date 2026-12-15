@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261215045527001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T14:31:33-05:00</news:publication_date>
+      <news:title>Supreme Court leaves mandatory Ten Commandments classroom displays in place in Texas and Louisiana</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261215045912001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T15:45:09-05:00</news:publication_date>
       <news:title>Maine Governor Janet Mills reflects on eight years in office as political career concludes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261213045200001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T14:31:16-05:00</news:publication_date>
-      <news:title>12 Republican-led states decline six-month grace period for Medicaid work requirements</news:title>
     </news:news>
   </url>
 </urlset>
