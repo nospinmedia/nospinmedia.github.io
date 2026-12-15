@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261215051815001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T18:31:10-05:00</news:publication_date>
+      <news:title>Ohio reports first measles death in decades as US death toll reaches at least 18 this year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261215055615001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T18:30:29-05:00</news:publication_date>
+      <news:title>Maine man accused of driving stolen police cruiser at more than 140 mph on I-95</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261215051415001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T20:46:08-05:00</news:publication_date>
       <news:title>Federal judge blocks Trump&#x27;s renovation of historic Washington public golf course</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261213050800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T18:31:27-05:00</news:publication_date>
-      <news:title>Thousands rally nationwide demanding justice for Chinese immigrant killed in NYC subway attack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261213052200001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T18:30:37-05:00</news:publication_date>
-      <news:title>Thousands gather on Boston Common to honor Chinese immigrant killed in New York subway attack</news:title>
     </news:news>
   </url>
 </urlset>
