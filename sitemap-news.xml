@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261215045215001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T11:46:25-05:00</news:publication_date>
+      <news:title>Federal judge dismisses classified leak case against former FBI Director James Comey</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261215050715001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T12:30:41-05:00</news:publication_date>
       <news:title>Boston Marathon bomber&#x27;s death sentence stands after federal judge rejects juror bias claims</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261213045900001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T11:46:25-05:00</news:publication_date>
-      <news:title>Trump to meet Xi and sign Vietnam trade deal at G20 summit</news:title>
     </news:news>
   </url>
 </urlset>
