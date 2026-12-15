@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261215045912001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T13:16:19-05:00</news:publication_date>
+      <news:title>AI-assisted cyberattacks target NASA, Energy Department and dozens of government agencies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261215060415001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T14:31:16-05:00</news:publication_date>
       <news:title>12 Republican-led states decline six-month grace period for Medicaid work requirements</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261213050000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T13:16:42-05:00</news:publication_date>
-      <news:title>Trump signs funding bill averting government shutdown</news:title>
     </news:news>
   </url>
 </urlset>
