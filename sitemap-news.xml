@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261215051015001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T06:16:25-05:00</news:publication_date>
+      <news:title>Putin says Russia is open to Ukraine peace talks as European leaders challenge him at G20</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261214050532781.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-13T08:45:39-05:00</news:publication_date>
       <news:title>New England Revolution advance to first MLS Cup final since 2014 with 2–0 victory over Charlotte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261213044600001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T06:16:30-05:00</news:publication_date>
-      <news:title>Serbian explosives factory disaster kills at least 11 and injures more than 1,770</news:title>
     </news:news>
   </url>
 </urlset>
