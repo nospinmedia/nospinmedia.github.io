@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261216043900001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T08:46:40-05:00</news:publication_date>
+      <news:title>House fails to advance $1.15 trillion defense bill for second time</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261216054300001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T08:46:00-05:00</news:publication_date>
+      <news:title>Six people found dead after house fire in Acton, Maine</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261216044500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-14T10:16:33-05:00</news:publication_date>
       <news:title>Banks mobilize to block proposed 10% credit card interest rate cap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261214044318762.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T08:46:11-05:00</news:publication_date>
-      <news:title>Trump and Xi face renewed trade tensions ahead of G20 meeting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261214051232781.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T08:45:38-05:00</news:publication_date>
-      <news:title>New Hampshire Senator Maggie Hassan targets AI security threats and ICE oversight as incoming committee chair</news:title>
     </news:news>
   </url>
 </urlset>
