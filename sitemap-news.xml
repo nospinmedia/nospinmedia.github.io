@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261215052615001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-15T20:46:32-05:00</news:publication_date>
+      <news:title>Meta and Microsoft restore services after separate widespread technology outages</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261215051815001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-14T06:16:06-05:00</news:publication_date>
       <news:title>Iran claims drone attack on Kuwait&#x27;s Ali Al Salem Air Base</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261213051000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-13T20:46:08-05:00</news:publication_date>
-      <news:title>Federal judge blocks Trump&#x27;s renovation of historic Washington public golf course</news:title>
     </news:news>
   </url>
 </urlset>
