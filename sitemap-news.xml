@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261216051700001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T15:46:34-05:00</news:publication_date>
+      <news:title>House Democrats unveil plan to expand Epstein investigation in January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261216060400001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T15:45:33-05:00</news:publication_date>
+      <news:title>New Hampshire Food Bank to receive $3.1 million from MacKenzie Scott&#x27;s historic donation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261216045200001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-14T17:16:48-05:00</news:publication_date>
       <news:title>Milwaukee mosque shooting draws international scrutiny over anti-Muslim rhetoric</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261214045832781.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T15:46:03-05:00</news:publication_date>
-      <news:title>Netanyahu vows continued opposition as Israeli protests lead to 48 arrests over two days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261214052832781.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T15:45:52-05:00</news:publication_date>
-      <news:title>Democrats select Philadelphia over Boston to host 2028 national convention</news:title>
     </news:news>
   </url>
 </urlset>
