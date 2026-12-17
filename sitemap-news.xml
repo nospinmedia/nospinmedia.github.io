@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217045738264.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T18:31:09-05:00</news:publication_date>
+      <news:title>National Park Service now allows firearms inside public park facilities</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261217060538269.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T18:30:28-05:00</news:publication_date>
+      <news:title>Massachusetts judge sentences man convicted of two counts of rape to probation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217045438271.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,22 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T20:46:32-05:00</news:publication_date>
       <news:title>Meta and Microsoft restore services after separate widespread technology outages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215051815001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T18:31:10-05:00</news:publication_date>
-      <news:title>Ohio reports first measles death in decades as US death toll reaches at least 18 this year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261215055615001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T18:30:29-05:00</news:publication_date>
-      <news:title>Maine man accused of driving stolen police cruiser at more than 140 mph on I-95</news:title>
     </news:news>
   </url>
 </urlset>
