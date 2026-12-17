@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217045438271.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T17:15:45-05:00</news:publication_date>
+      <news:title>Supreme Court to decide whether states can ban large-capacity gun magazines</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217044021836.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T18:30:29-05:00</news:publication_date>
       <news:title>Maine man accused of driving stolen police cruiser at more than 140 mph on I-95</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215051415001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T17:16:38-05:00</news:publication_date>
-      <news:title>ICE officers testify that heart emojis were used to authorize immigration arrests before warrants were issued</news:title>
     </news:news>
   </url>
 </urlset>
