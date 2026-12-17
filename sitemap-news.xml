@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217050138246.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T10:16:09-05:00</news:publication_date>
+      <news:title>China says Trump is willing to expand U.S. semiconductor exports to Beijing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217050938261.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T11:46:25-05:00</news:publication_date>
       <news:title>Federal judge dismisses classified leak case against former FBI Director James Comey</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215050715001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T10:16:44-05:00</news:publication_date>
-      <news:title>US signs preliminary trade agreements with Vietnam and India at G20 summit</news:title>
     </news:news>
   </url>
 </urlset>
