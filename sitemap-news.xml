@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217050938261.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:46:01-05:00</news:publication_date>
+      <news:title>House approves temporary extension of warrantless foreign surveillance authority</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261217055738264.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T08:45:35-05:00</news:publication_date>
+      <news:title>Pilot of missing New Hampshire plane believed to have left the United States</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217043612847.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T10:16:44-05:00</news:publication_date>
       <news:title>US signs preliminary trade agreements with Vietnam and India at G20 summit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215052215001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T08:46:07-05:00</news:publication_date>
-      <news:title>Two passenger planes collide at JFK Airport, leaving three people injured</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261215055215001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T08:45:23-05:00</news:publication_date>
-      <news:title>Small plane missing in northern New Hampshire after departing Laconia on Sunday</news:title>
     </news:news>
   </url>
 </urlset>
