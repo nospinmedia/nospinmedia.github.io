@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261216052400001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-16T20:45:44-05:00</news:publication_date>
+      <news:title>NASA discovers previously unseen structures at the edge of our solar system</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261216050300001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T06:16:25-05:00</news:publication_date>
       <news:title>Putin says Russia is open to Ukraine peace talks as European leaders challenge him at G20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261214050532781.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-14T20:46:49-05:00</news:publication_date>
-      <news:title>Farm animal veterinarian shortages reported in 47 states as aging practitioners struggle to retire</news:title>
     </news:news>
   </url>
 </urlset>
