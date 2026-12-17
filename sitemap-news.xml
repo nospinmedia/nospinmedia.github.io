@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217043612847.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T06:16:32-05:00</news:publication_date>
+      <news:title>Trump vetoes bipartisan Epstein files bill minutes before midnight deadline</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261216052400001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T08:45:23-05:00</news:publication_date>
       <news:title>Small plane missing in northern New Hampshire after departing Laconia on Sunday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215051015001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T06:16:25-05:00</news:publication_date>
-      <news:title>Putin says Russia is open to Ukraine peace talks as European leaders challenge him at G20</news:title>
     </news:news>
   </url>
 </urlset>
