@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217044021836.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T15:46:11-05:00</news:publication_date>
+      <news:title>Supreme Court vacates Alabama voting map discrimination ruling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261217054838271.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T15:45:03-05:00</news:publication_date>
+      <news:title>Massachusetts charges 151 suspects in statewide child sexual exploitation crackdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217044738219.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,22 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T17:16:38-05:00</news:publication_date>
       <news:title>ICE officers testify that heart emojis were used to authorize immigration arrests before warrants were issued</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215050315001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T15:46:22-05:00</news:publication_date>
-      <news:title>North Korea announces plans to expand nuclear forces and identifies Japan as a target</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261215060015001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T15:45:26-05:00</news:publication_date>
-      <news:title>Connecticut shuts down unemployment system after suspected cyberattack</news:title>
     </news:news>
   </url>
 </urlset>
