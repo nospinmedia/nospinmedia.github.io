@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217045138274.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T13:16:20-05:00</news:publication_date>
+      <news:title>Google agrees to record $1 billion settlement over children&#x27;s online privacy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261217060138275.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-15T14:31:33-05:00</news:publication_date>
       <news:title>Supreme Court leaves mandatory Ten Commandments classroom displays in place in Texas and Louisiana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215045912001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T13:16:19-05:00</news:publication_date>
-      <news:title>AI-assisted cyberattacks target NASA, Energy Department and dozens of government agencies</news:title>
     </news:news>
   </url>
 </urlset>
