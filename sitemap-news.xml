@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261218052900001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:45:59-05:00</news:publication_date>
+      <news:title>Congress approves ban on Chinese vehicles until at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261218062900001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T15:45:13-05:00</news:publication_date>
+      <news:title>Gabriel House owners indicted on manslaughter charges after deadly Massachusetts assisted-living fire</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261218054100001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,22 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T17:16:16-05:00</news:publication_date>
       <news:title>Six air traffic controllers fired in timecard fraud investigation following deadly LaGuardia crash</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261216051700001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T15:46:34-05:00</news:publication_date>
-      <news:title>House Democrats unveil plan to expand Epstein investigation in January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261216060400001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T15:45:33-05:00</news:publication_date>
-      <news:title>New Hampshire Food Bank to receive $3.1 million from MacKenzie Scott&#x27;s historic donation</news:title>
     </news:news>
   </url>
 </urlset>
