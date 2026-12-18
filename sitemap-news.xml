@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261218061100001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:31:15-05:00</news:publication_date>
+      <news:title>House ethics panel refers Republican Rep. Andy Ogles for possible criminal prosecution</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261218062300001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T18:30:07-05:00</news:publication_date>
+      <news:title>Massachusetts governor signs school cellphone ban and children&#x27;s social media restrictions into law</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261218054700001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,22 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T20:45:44-05:00</news:publication_date>
       <news:title>NASA discovers previously unseen structures at the edge of our solar system</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261216050300001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:31:33-05:00</news:publication_date>
-      <news:title>Justice Department argues blocking Trump&#x27;s triumphal arch puts public at risk of &#x27;harm and death&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261216055700001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T18:30:01-05:00</news:publication_date>
-      <news:title>Man cleared in Brown University shooting files two lawsuits over investigation and media coverage</news:title>
     </news:news>
   </url>
 </urlset>
