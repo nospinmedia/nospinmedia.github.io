@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261218054700001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T17:16:28-05:00</news:publication_date>
+      <news:title>Lutnick faces bipartisan criticism over Nvidia chip smuggling to China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261218052900001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T18:30:01-05:00</news:publication_date>
       <news:title>Man cleared in Brown University shooting files two lawsuits over investigation and media coverage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261216051000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T17:16:16-05:00</news:publication_date>
-      <news:title>Six air traffic controllers fired in timecard fraud investigation following deadly LaGuardia crash</news:title>
     </news:news>
   </url>
 </urlset>
