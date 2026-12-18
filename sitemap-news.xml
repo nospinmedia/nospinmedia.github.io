@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/new-england/20261218064100001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T12:30:24-05:00</news:publication_date>
+      <news:title>Missing New Hampshire plane found in Quebec as pilot claims he is in Russia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261218060500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T13:16:30-05:00</news:publication_date>
       <news:title>Grand jury rejects Justice Department&#x27;s attempt to indict former FBI Director James Comey</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261216055000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T12:30:15-05:00</news:publication_date>
-      <news:title>Cybersecurity incidents disrupt government services across New England</news:title>
     </news:news>
   </url>
 </urlset>
