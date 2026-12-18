@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261218055900001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-18T06:16:39-05:00</news:publication_date>
+      <news:title>Russia reports another Ukrainian attack on Crimean Bridge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217050538267.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T08:46:00-05:00</news:publication_date>
       <news:title>Six people found dead after house fire in Acton, Maine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261216044500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-16T06:16:10-05:00</news:publication_date>
-      <news:title>Russia and Ukraine begin second phase of largest prisoner exchange of the war</news:title>
     </news:news>
   </url>
 </urlset>
