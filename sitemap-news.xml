@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261217050538267.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-17T20:45:53-05:00</news:publication_date>
+      <news:title>Congress passes aviation safety reforms following deadly Washington midair collision</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261217045738264.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-16T06:16:10-05:00</news:publication_date>
       <news:title>Russia and Ukraine begin second phase of largest prisoner exchange of the war</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261215052615001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-15T20:46:32-05:00</news:publication_date>
-      <news:title>Meta and Microsoft restore services after separate widespread technology outages</news:title>
     </news:news>
   </url>
 </urlset>
