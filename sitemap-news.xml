@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261219050918001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T14:30:59-05:00</news:publication_date>
+      <news:title>House Ethics Committee refers Republican Rep. Cory Mills to DOJ over $450,000 in unexplained cash deposits</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261219044218001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T15:45:03-05:00</news:publication_date>
       <news:title>Massachusetts charges 151 suspects in statewide child sexual exploitation crackdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261217044738219.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T14:31:26-05:00</news:publication_date>
-      <news:title>Four states sue American and Chinese AI companies over safety risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261217140738264.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T14:11:47-05:00</news:publication_date>
-      <news:title>Congress overrides Trump&#x27;s Epstein files veto with overwhelming bipartisan support</news:title>
     </news:news>
   </url>
 </urlset>
