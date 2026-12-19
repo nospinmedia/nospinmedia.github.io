@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261219050318001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:31:20-05:00</news:publication_date>
+      <news:title>Federal judge orders restoration of energy grants canceled over states&#x27; political affiliations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261219054918001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T18:30:23-05:00</news:publication_date>
+      <news:title>Connecticut joins Trump&#x27;s education tax credit program as four New England states weigh decisions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261219045118001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T20:45:53-05:00</news:publication_date>
       <news:title>Congress passes aviation safety reforms following deadly Washington midair collision</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261217045738264.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:31:09-05:00</news:publication_date>
-      <news:title>National Park Service now allows firearms inside public park facilities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261217060538269.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T18:30:28-05:00</news:publication_date>
-      <news:title>Massachusetts judge sentences man convicted of two counts of rape to probation</news:title>
     </news:news>
   </url>
 </urlset>
