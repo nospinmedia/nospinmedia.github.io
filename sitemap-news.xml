@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261219042715001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T08:46:06-05:00</news:publication_date>
+      <news:title>More than 4,400 legally admitted Somali refugees face possible deportation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261219060018001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T08:45:39-05:00</news:publication_date>
+      <news:title>Rhode Island closes I-95 South again for emergency overpass repairs after truck strike</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261219043518001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,22 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T10:16:09-05:00</news:publication_date>
       <news:title>China says Trump is willing to expand U.S. semiconductor exports to Beijing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261217050938261.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T08:46:01-05:00</news:publication_date>
-      <news:title>House approves temporary extension of warrantless foreign surveillance authority</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261217055738264.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T08:45:35-05:00</news:publication_date>
-      <news:title>Pilot of missing New Hampshire plane believed to have left the United States</news:title>
     </news:news>
   </url>
 </urlset>
