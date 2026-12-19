@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261219054338001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T11:46:07-05:00</news:publication_date>
+      <news:title>Epstein survivors and Oklahoma file first lawsuits under new federal transparency law</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261219053818001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T12:31:00-05:00</news:publication_date>
       <news:title>Bread recalled across 12 states after aluminum fragments discovered in Maine-made loaves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261217044438216.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T11:46:12-05:00</news:publication_date>
-      <news:title>Supreme Court takes up appeal of Trump&#x27;s $83.3 million defamation judgment</news:title>
     </news:news>
   </url>
 </urlset>
