@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261219044218001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19T13:15:52-05:00</news:publication_date>
+      <news:title>U.S. measles cases reach 9,210 as CDC begins effort to regain elimination status</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261219061218001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -223,14 +231,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-17T14:11:47-05:00</news:publication_date>
       <news:title>Congress overrides Trump&#x27;s Epstein files veto with overwhelming bipartisan support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261217045138274.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-17T13:16:20-05:00</news:publication_date>
-      <news:title>Google agrees to record $1 billion settlement over children&#x27;s online privacy</news:title>
     </news:news>
   </url>
 </urlset>
