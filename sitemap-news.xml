@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261220044216835.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T08:46:28-05:00</news:publication_date>
+      <news:title>Israeli strikes kill at least eight in Gaza as military reinforces troops across occupied West Bank</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261220101238742.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T08:45:40-05:00</news:publication_date>
+      <news:title>Congress approves farm bill that could save New Hampshire $30 million in food assistance costs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261220042657182.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T10:16:47-05:00</news:publication_date>
       <news:title>India coal mine explosion death toll rises to 42</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261218053500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T08:46:26-05:00</news:publication_date>
-      <news:title>Automatic military draft registration for men ages 18–25 takes effect</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261218063500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T08:45:06-05:00</news:publication_date>
-      <news:title>University of Maine reopens campus after suspicious device prompts evacuation</news:title>
     </news:news>
   </url>
 </urlset>
