@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261220045638271.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T14:30:53-05:00</news:publication_date>
+      <news:title>Vice President JD Vance faces boos and heckling at Turning Point USA convention</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261220044831726.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T15:45:13-05:00</news:publication_date>
       <news:title>Gabriel House owners indicted on manslaughter charges after deadly Massachusetts assisted-living fire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261218054100001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T14:31:39-05:00</news:publication_date>
-      <news:title>Five charged in scheme selling access to U.S. national security clearances</news:title>
     </news:news>
   </url>
 </urlset>
