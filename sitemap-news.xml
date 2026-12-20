@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261220043152837.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:46:30-05:00</news:publication_date>
+      <news:title>Ohio Supreme Court upholds ban on gender-affirming medications for minors in 6–1 ruling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261220100128463.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T15:45:40-05:00</news:publication_date>
+      <news:title>New Hampshire hospital resumes ambulance services after nearly six weeks of cyber-related disruptions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261220045638271.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T17:16:28-05:00</news:publication_date>
       <news:title>Lutnick faces bipartisan criticism over Nvidia chip smuggling to China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261218052900001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:45:59-05:00</news:publication_date>
-      <news:title>Congress approves ban on Chinese vehicles until at least 2042</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261218062900001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T15:45:13-05:00</news:publication_date>
-      <news:title>Gabriel House owners indicted on manslaughter charges after deadly Massachusetts assisted-living fire</news:title>
     </news:news>
   </url>
 </urlset>
