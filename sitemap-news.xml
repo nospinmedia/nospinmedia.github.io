@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261220043918742.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:31:17-05:00</news:publication_date>
+      <news:title>France arrests 662 as 70,000 police deploy during nationwide cost-of-living protests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261220101238741.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T18:30:05-05:00</news:publication_date>
+      <news:title>Electric Boat reaches 8,000-hire target for 2026 as submarine production expands</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261220044521836.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T20:46:01-05:00</news:publication_date>
       <news:title>Washington, D.C., sues Trump administration over expedited construction approvals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261218061100001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:31:15-05:00</news:publication_date>
-      <news:title>House ethics panel refers Republican Rep. Andy Ogles for possible criminal prosecution</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261218062300001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T18:30:07-05:00</news:publication_date>
-      <news:title>Massachusetts governor signs school cellphone ban and children&#x27;s social media restrictions into law</news:title>
     </news:news>
   </url>
 </urlset>
