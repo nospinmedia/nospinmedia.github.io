@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261220044521836.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T17:16:22-05:00</news:publication_date>
+      <news:title>Trump&#x27;s Washington National Guard deployment shifts toward fewer Republican-led states</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261220043152837.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T18:30:07-05:00</news:publication_date>
       <news:title>Massachusetts governor signs school cellphone ban and children&#x27;s social media restrictions into law</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261218054700001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T17:16:28-05:00</news:publication_date>
-      <news:title>Lutnick faces bipartisan criticism over Nvidia chip smuggling to China</news:title>
     </news:news>
   </url>
 </urlset>
