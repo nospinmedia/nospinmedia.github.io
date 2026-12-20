@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261220043308372.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-20T10:16:29-05:00</news:publication_date>
+      <news:title>Netanyahu calls for removal of Israel&#x27;s new government as Tel Aviv protests turn violent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261220044216835.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-18T11:45:58-05:00</news:publication_date>
       <news:title>U.S. State Department takes systems offline over potential cybersecurity breach</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261218055300001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-18T10:16:47-05:00</news:publication_date>
-      <news:title>India coal mine explosion death toll rises to 42</news:title>
     </news:news>
   </url>
 </urlset>
