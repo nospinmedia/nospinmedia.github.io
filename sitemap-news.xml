@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261221050200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T18:31:36-05:00</news:publication_date>
+      <news:title>Senate unanimously bans sexual relationships between senators and employees</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261221064200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-21T18:30:36-05:00</news:publication_date>
+      <news:title>Two 18-year-olds face armed assault with intent to murder charges in Massachusetts shooting</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261221050800001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-19T20:46:10-05:00</news:publication_date>
       <news:title>Trump administration loosens pollution compliance requirements for heavy-duty trucks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261219050318001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T18:31:20-05:00</news:publication_date>
-      <news:title>Federal judge orders restoration of energy grants canceled over states&#x27; political affiliations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261219054918001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-19T18:30:23-05:00</news:publication_date>
-      <news:title>Connecticut joins Trump&#x27;s education tax credit program as four New England states weigh decisions</news:title>
     </news:news>
   </url>
 </urlset>
