@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261222050126001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T14:31:05-05:00</news:publication_date>
+      <news:title>Colorado Rep. Lauren Boebert resigns from Congress effective immediately</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261222052819001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T15:45:40-05:00</news:publication_date>
       <news:title>New Hampshire hospital resumes ambulance services after nearly six weeks of cyber-related disruptions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261220045638271.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T14:30:53-05:00</news:publication_date>
-      <news:title>Vice President JD Vance faces boos and heckling at Turning Point USA convention</news:title>
     </news:news>
   </url>
 </urlset>
