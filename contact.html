@@ -133,7 +133,7 @@
 
 <p>We read every message, and we want to hear from you, whether it's a correction, a question about our coverage, a story idea, or feedback on the site.</p>
 
-<h2 id="email">Email</h2>
+<h2 id="email-us">Email</h2>
 <p><a href="mailto:contact@nospin.media">contact@nospin.media</a></p>
 <p>News tips: <a href="mailto:tips@nospin.media">tips@nospin.media</a></p>
 
@@ -287,6 +287,10 @@
                         if (result.status === "success") {
                             status.textContent = "✅ Thanks! Your feedback was sent.";
                             this.reset();
+                        } else if (/valid email/i.test(result.message || "")) {
+                            // Stays on screen until the visitor tries again
+                            status.textContent = "❌ Please enter a real email address so we can reply.";
+                            return;
                         } else {
                             status.textContent = "❌ Error sending. Please try again.";
                         }
