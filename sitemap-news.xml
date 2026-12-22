@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261222045606001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T08:46:20-05:00</news:publication_date>
+      <news:title>Christmas week storm knocks out power to more than 500,000 customers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261222062019001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T08:45:07-05:00</news:publication_date>
+      <news:title>Five New England states win lawsuit blocking Trump administration&#x27;s family planning funding restrictions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261222045812001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T10:16:29-05:00</news:publication_date>
       <news:title>Netanyahu calls for removal of Israel&#x27;s new government as Tel Aviv protests turn violent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261220044216835.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T08:46:28-05:00</news:publication_date>
-      <news:title>Israeli strikes kill at least eight in Gaza as military reinforces troops across occupied West Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261220101238742.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T08:45:40-05:00</news:publication_date>
-      <news:title>Congress approves farm bill that could save New Hampshire $30 million in food assistance costs</news:title>
     </news:news>
   </url>
 </urlset>
