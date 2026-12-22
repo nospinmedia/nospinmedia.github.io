@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261222045153001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-22T11:45:53-05:00</news:publication_date>
+      <news:title>Federal jury convicts Buffalo supermarket shooter on all 27 counts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261222051324001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-20T12:30:59-05:00</news:publication_date>
       <news:title>Congress approves college sports overhaul that could reshape New England hockey programs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261220043728641.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-20T11:45:48-05:00</news:publication_date>
-      <news:title>Trump administration advances nearly $7 billion in arms sales to Israel despite congressional objections</news:title>
     </news:news>
   </url>
 </urlset>
