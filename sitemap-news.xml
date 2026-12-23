@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223044701001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T06:16:13-05:00</news:publication_date>
+      <news:title>Russian strikes kill at least 14 in Ukraine ahead of Christmas ceasefire</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261222050918001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T08:45:54-05:00</news:publication_date>
       <news:title>Massachusetts mother faces child endangerment charge as search for missing 3-year-old continues</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221044700001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T06:16:41-05:00</news:publication_date>
-      <news:title>Major winter storm threatens Christmas travel across the US</news:title>
     </news:news>
   </url>
 </urlset>
