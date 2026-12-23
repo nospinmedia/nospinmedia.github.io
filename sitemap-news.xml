@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223051501001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T17:16:08-05:00</news:publication_date>
+      <news:title>U.S. conducts military exercises near Cuba as tensions with Havana increase</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261223045101001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T18:30:36-05:00</news:publication_date>
       <news:title>Two 18-year-olds face armed assault with intent to murder charges in Massachusetts shooting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221050800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T17:16:00-05:00</news:publication_date>
-      <news:title>NYC hospital fires doctor after 46 pregnant patients prescribed drugs without informed consent</news:title>
     </news:news>
   </url>
 </urlset>
