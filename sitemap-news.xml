@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223045501001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T14:30:58-05:00</news:publication_date>
+      <news:title>Refugee groups sue Trump administration over plan to deport thousands of Somali refugees</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261223051101001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T15:45:11-05:00</news:publication_date>
       <news:title>Rising living costs drive increased emergency assistance requests in Maine communities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221045718001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T14:31:55-05:00</news:publication_date>
-      <news:title>Senate unanimously passes tighter AI chip export controls targeting China</news:title>
     </news:news>
   </url>
 </urlset>
