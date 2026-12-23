@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223045101001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T15:45:57-05:00</news:publication_date>
+      <news:title>FTC and two states sue Roblox and its CEO over child safety claims</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261223052201001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T15:45:56-05:00</news:publication_date>
+      <news:title>DHS fires ICE officer linked to fatal shooting of Colombian man in Maine</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261223045501001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T17:16:00-05:00</news:publication_date>
       <news:title>NYC hospital fires doctor after 46 pregnant patients prescribed drugs without informed consent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221045100001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T15:46:00-05:00</news:publication_date>
-      <news:title>Senate confirms 103 Trump nominees before Republicans lose majority</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261221063400001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T15:45:11-05:00</news:publication_date>
-      <news:title>Rising living costs drive increased emergency assistance requests in Maine communities</news:title>
     </news:news>
   </url>
 </urlset>
