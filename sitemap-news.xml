@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223050701001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:31:21-05:00</news:publication_date>
+      <news:title>U.S. consumer confidence falls 10.2 points in December as economic concerns persist</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261223053401001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T18:30:39-05:00</news:publication_date>
+      <news:title>Farm Bill expands federal agricultural loan eligibility to Maine&#x27;s commercial fishermen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261223051501001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T20:46:15-05:00</news:publication_date>
       <news:title>New York local governments sue Trump over renaming Lake Ontario to Lake America</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221050200001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:31:36-05:00</news:publication_date>
-      <news:title>Senate unanimously bans sexual relationships between senators and employees</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261221064200001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T18:30:36-05:00</news:publication_date>
-      <news:title>Two 18-year-olds face armed assault with intent to murder charges in Massachusetts shooting</news:title>
     </news:news>
   </url>
 </urlset>
