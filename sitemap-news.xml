@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223051101001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T13:16:13-05:00</news:publication_date>
+      <news:title>Thousands of overlooked ballots reverse Ohio state House election result</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261223052601001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T14:31:55-05:00</news:publication_date>
       <news:title>Senate unanimously passes tighter AI chip export controls targeting China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221052100001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T13:16:00-05:00</news:publication_date>
-      <news:title>OpenAI halts experimental AI after agents begin pursuing their own goals</news:title>
     </news:news>
   </url>
 </urlset>
