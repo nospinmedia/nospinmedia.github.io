@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223051901001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:46:07-05:00</news:publication_date>
+      <news:title>Iran warns of &#x27;painful revenge&#x27; following deadly attacks in Iraq and near Tehran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261223053001001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T08:45:33-05:00</news:publication_date>
+      <news:title>Human remains believed to be missing Massachusetts toddler found after extensive search</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261223044701001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-21T10:16:13-05:00</news:publication_date>
       <news:title>ICE prepares nationwide arrests of legally admitted Somali refugees</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221052800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:46:19-05:00</news:publication_date>
-      <news:title>Fuel leak halts SpaceX Starship launch ahead of historic double recovery attempt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261221063800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T08:45:54-05:00</news:publication_date>
-      <news:title>Massachusetts mother faces child endangerment charge as search for missing 3-year-old continues</news:title>
     </news:news>
   </url>
 </urlset>
