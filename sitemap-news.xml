@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261223045901001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-23T20:46:33-05:00</news:publication_date>
+      <news:title>CDC unveils five-point plan to regain U.S. measles elimination status</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261223050701001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T06:15:56-05:00</news:publication_date>
       <news:title>Iran blames US for deadly strike in Iraq and claims attack on American base in Kuwait</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261221051246001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-21T20:46:15-05:00</news:publication_date>
-      <news:title>New York local governments sue Trump over renaming Lake Ontario to Lake America</news:title>
     </news:news>
   </url>
 </urlset>
