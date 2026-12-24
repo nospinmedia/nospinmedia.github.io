@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261224043818372.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T15:45:55-05:00</news:publication_date>
+      <news:title>SpaceX acknowledges restricting Starlink services used by Ukraine&#x27;s military</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261224050318372.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T15:45:04-05:00</news:publication_date>
+      <news:title>Prosecutors seek sequestered jury and livestreaming ban for Lindsay Clancy retrial</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261224042909183.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T17:16:29-05:00</news:publication_date>
       <news:title>SpaceX and Elon Musk donate $2.8 billion in stock to 9.2 million children</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261222050512001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T15:46:22-05:00</news:publication_date>
-      <news:title>Trump administration proposes paying married parents to stay home with their children</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261222063019001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T15:45:01-05:00</news:publication_date>
-      <news:title>Online influencer Clavicular pleads not guilty to two rape charges on Cape Cod</news:title>
     </news:news>
   </url>
 </urlset>
