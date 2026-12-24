@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261224043218372.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-24T17:15:44-05:00</news:publication_date>
+      <news:title>Trump signs first comprehensive US farm bill since 2018</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261224043818372.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-22T18:30:05-05:00</news:publication_date>
       <news:title>Two more Brown University shooting victims sue school over alleged security failures</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261222052119001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-22T17:16:29-05:00</news:publication_date>
-      <news:title>SpaceX and Elon Musk donate $2.8 billion in stock to 9.2 million children</news:title>
     </news:news>
   </url>
 </urlset>
