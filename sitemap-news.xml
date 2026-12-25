@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261225053927001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:31:01-05:00</news:publication_date>
+      <news:title>Dutch court bans sales of Meta smart glasses over privacy concerns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261225065527001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T18:30:30-05:00</news:publication_date>
+      <news:title>Massachusetts reaches up to $1.95 million settlement over medical data breach affecting more than 827,000 residents</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261225053227001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T20:46:33-05:00</news:publication_date>
       <news:title>CDC unveils five-point plan to regain U.S. measles elimination status</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261223050701001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T18:31:21-05:00</news:publication_date>
-      <news:title>U.S. consumer confidence falls 10.2 points in December as economic concerns persist</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261223053401001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T18:30:39-05:00</news:publication_date>
-      <news:title>Farm Bill expands federal agricultural loan eligibility to Maine&#x27;s commercial fishermen</news:title>
     </news:news>
   </url>
 </urlset>
