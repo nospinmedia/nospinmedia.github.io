@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261225054827001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:46:39-05:00</news:publication_date>
+      <news:title>Christmas storm blamed for two deaths as power outages exceed 250,000</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261225062727001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T08:45:48-05:00</news:publication_date>
+      <news:title>Christmas storm leaves more than 100,000 without power across New England</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261225045618001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T10:16:43-05:00</news:publication_date>
       <news:title>Hollywood actor and director Clint Eastwood dies at 96</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261223051901001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T08:46:07-05:00</news:publication_date>
-      <news:title>Iran warns of &#x27;painful revenge&#x27; following deadly attacks in Iraq and near Tehran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261223053001001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T08:45:33-05:00</news:publication_date>
-      <news:title>Human remains believed to be missing Massachusetts toddler found after extensive search</news:title>
     </news:news>
   </url>
 </urlset>
