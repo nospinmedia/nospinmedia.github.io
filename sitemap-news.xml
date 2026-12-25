@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261225050327001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T10:16:31-05:00</news:publication_date>
+      <news:title>Pentagon authorizes up to nine military flights per week to support ICE deportations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261225054827001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-23T11:45:57-05:00</news:publication_date>
       <news:title>Trump says no immediate plans for renewed military strikes against Iran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261223044401001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T10:16:43-05:00</news:publication_date>
-      <news:title>Hollywood actor and director Clint Eastwood dies at 96</news:title>
     </news:news>
   </url>
 </urlset>
