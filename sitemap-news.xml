@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261226045518001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T14:31:17-05:00</news:publication_date>
+      <news:title>Trinidad and Tobago withdraws diplomats from Cuba amid rising U.S. tensions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261226043718001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T15:45:04-05:00</news:publication_date>
       <news:title>Prosecutors seek sequestered jury and livestreaming ban for Lindsay Clancy retrial</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261224042909183.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T14:31:17-05:00</news:publication_date>
-      <news:title>US and China extend trade truce for another six months</news:title>
     </news:news>
   </url>
 </urlset>
