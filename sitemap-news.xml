@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261226043018001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T10:16:24-05:00</news:publication_date>
+      <news:title>U.S. Navy warship spotted off Cuban coast amid rising tensions with Havana</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261226042715001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T11:46:06-05:00</news:publication_date>
       <news:title>Three workers killed, three hospitalized in Texas warehouse collapse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261224044118372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T10:16:44-05:00</news:publication_date>
-      <news:title>Finland shoots down unidentified flying object after it crosses border with Russia</news:title>
     </news:news>
   </url>
 </urlset>
