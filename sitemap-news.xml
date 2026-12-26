@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261226042715001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T08:46:30-05:00</news:publication_date>
+      <news:title>More than 80,000 still without power as US recovers from Christmas storm</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261226045818001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T08:45:23-05:00</news:publication_date>
+      <news:title>New England begins flood recovery as thousands remain without power following Christmas storm</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261226042318001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T10:16:44-05:00</news:publication_date>
       <news:title>Finland shoots down unidentified flying object after it crosses border with Russia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261224045018372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T08:46:02-05:00</news:publication_date>
-      <news:title>Russia and Ukraine begin 48-hour Christmas ceasefire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261224045518372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T08:45:38-05:00</news:publication_date>
-      <news:title>Christmas Eve storm threatens New England with flooding, strong winds and near-record warmth</news:title>
     </news:news>
   </url>
 </urlset>
