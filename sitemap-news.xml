@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261226044718001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T18:31:03-05:00</news:publication_date>
+      <news:title>Pope Leo XIV issues Christmas wake-up call over artificial intelligence and global wars</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261226050518001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T18:30:42-05:00</news:publication_date>
+      <news:title>Christmas holiday crashes leave at least three dead and six injured across New England</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261226044018001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T20:45:41-05:00</news:publication_date>
       <news:title>FDA sets July 4, 2027, target for decision on first psychedelic depression drug</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261224044718372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T18:30:50-05:00</news:publication_date>
-      <news:title>US confirms death of American citizen missing in Afghanistan since 2022</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261224050618372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T18:30:30-05:00</news:publication_date>
-      <news:title>Federal judge denies early release for man who killed Vermont teenager in 1998 bombing</news:title>
     </news:news>
   </url>
 </urlset>
