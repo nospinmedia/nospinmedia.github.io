@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261225052127001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-25T20:45:51-05:00</news:publication_date>
+      <news:title>Federal judge rules ICE violated constitutional rights of man arrested at Seattle airport</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261225053927001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T06:16:32-05:00</news:publication_date>
       <news:title>Christmas Eve storm brings flooding threats and travel disruptions across eastern US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261223045901001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-23T20:46:33-05:00</news:publication_date>
-      <news:title>CDC unveils five-point plan to regain U.S. measles elimination status</news:title>
     </news:news>
   </url>
 </urlset>
