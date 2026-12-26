@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261226043418001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T15:45:53-05:00</news:publication_date>
+      <news:title>Japan approves record $82.8 billion defense budget proposal, nearly 50% above previous year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261226050818001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T15:45:25-05:00</news:publication_date>
+      <news:title>New Hampshire Senator Jeanne Shaheen prepares to retire after 18 years in the U.S. Senate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261226045518001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-24T17:15:44-05:00</news:publication_date>
       <news:title>Trump signs first comprehensive US farm bill since 2018</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261224043818372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T15:45:55-05:00</news:publication_date>
-      <news:title>SpaceX acknowledges restricting Starlink services used by Ukraine&#x27;s military</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261224050318372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T15:45:04-05:00</news:publication_date>
-      <news:title>Prosecutors seek sequestered jury and livestreaming ban for Lindsay Clancy retrial</news:title>
     </news:news>
   </url>
 </urlset>
