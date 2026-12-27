@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261226044918001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-26T20:46:15-05:00</news:publication_date>
+      <news:title>King Charles warns technology must not overshadow humanity in Christmas message</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261226044718001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T06:15:40-05:00</news:publication_date>
       <news:title>Russia and Ukraine accuse each other of hundreds of Christmas ceasefire violations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261224043518372.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-24T20:45:41-05:00</news:publication_date>
-      <news:title>FDA sets July 4, 2027, target for decision on first psychedelic depression drug</news:title>
     </news:news>
   </url>
 </urlset>
