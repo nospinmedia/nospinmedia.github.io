@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261227045918001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T11:46:25-05:00</news:publication_date>
+      <news:title>U.S. military moves at least 22 aerial-refueling tankers to Florida amid Cuba tensions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261227042138001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T12:30:33-05:00</news:publication_date>
       <news:title>Massachusetts fugitive arrested in Maine after approximately 12 years on the run</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261225050632001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T11:45:44-05:00</news:publication_date>
-      <news:title>Trump says he will sign China AI chip export restrictions despite economic concerns</news:title>
     </news:news>
   </url>
 </urlset>
