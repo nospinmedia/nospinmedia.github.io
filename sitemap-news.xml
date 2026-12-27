@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261227044521001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T14:30:46-05:00</news:publication_date>
+      <news:title>Three children and a woman killed in Florida apartment stabbing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261227045218001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T15:45:15-05:00</news:publication_date>
       <news:title>Massachusetts joins federal education scholarship tax credit program beginning in 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261225051527001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T14:31:23-05:00</news:publication_date>
-      <news:title>Federal judge orders ICE to reverse policy withholding detainee locations from public database</news:title>
     </news:news>
   </url>
 </urlset>
