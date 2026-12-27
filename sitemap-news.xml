@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261227043827001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T08:45:53-05:00</news:publication_date>
+      <news:title>Zelenskyy warns of potential &#x27;massive&#x27; Russian attack ahead of New Year&#x27;s ceasefire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261227055118001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T08:45:44-05:00</news:publication_date>
+      <news:title>High Wind Warning issued as nor&#x27;easter threatens New England with 65 mph gusts and up to 16 inches of snow</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261227042918001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T10:16:31-05:00</news:publication_date>
       <news:title>Pentagon authorizes up to nine military flights per week to support ICE deportations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261225054827001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T08:46:39-05:00</news:publication_date>
-      <news:title>Christmas storm blamed for two deaths as power outages exceed 250,000</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261225062727001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T08:45:48-05:00</news:publication_date>
-      <news:title>Christmas storm leaves more than 100,000 without power across New England</news:title>
     </news:news>
   </url>
 </urlset>
