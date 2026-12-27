@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261227050518001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T15:46:39-05:00</news:publication_date>
+      <news:title>U.S. lawmakers from both parties warn against unauthorized military action in Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261227055818001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-27T15:45:26-05:00</news:publication_date>
+      <news:title>Maine Border Patrol arrests shift toward longtime U.S. residents as overall arrests decline</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261227044521001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-25T17:16:12-05:00</news:publication_date>
       <news:title>Death toll from southern Peru landslide climbs to at least 64</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261225055527001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T15:46:14-05:00</news:publication_date>
-      <news:title>OpenAI CEO warns AI has reached a turning point, calls for federal oversight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261225063527001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-25T15:45:15-05:00</news:publication_date>
-      <news:title>Massachusetts joins federal education scholarship tax credit program beginning in 2028</news:title>
     </news:news>
   </url>
 </urlset>
