@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261228044121001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-28T06:15:50-05:00</news:publication_date>
+      <news:title>U.S. launches military strikes against Cuba, President Trump announces</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261227051818001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-26T08:45:23-05:00</news:publication_date>
       <news:title>New England begins flood recovery as thousands remain without power following Christmas storm</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261226042318001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-26T06:15:49-05:00</news:publication_date>
-      <news:title>Russian strikes kill at least two across Ukraine after Christmas ceasefire expires</news:title>
     </news:news>
   </url>
 </urlset>
