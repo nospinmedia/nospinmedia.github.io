@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261229055500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T15:46:07-05:00</news:publication_date>
+      <news:title>Democrats plan January war powers votes following U.S. strikes on Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261229065500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T15:45:26-05:00</news:publication_date>
+      <news:title>At least 60 alleged victims of New Hampshire youth detention abuse have died</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261229053500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T17:16:33-05:00</news:publication_date>
       <news:title>Finland investigates new suspected Russian airspace violation days after missile interception</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261227050518001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T15:46:39-05:00</news:publication_date>
-      <news:title>U.S. lawmakers from both parties warn against unauthorized military action in Cuba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261227055818001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T15:45:26-05:00</news:publication_date>
-      <news:title>Maine Border Patrol arrests shift toward longtime U.S. residents as overall arrests decline</news:title>
     </news:news>
   </url>
 </urlset>
