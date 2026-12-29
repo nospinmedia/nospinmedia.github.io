@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261229060000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:30:49-05:00</news:publication_date>
+      <news:title>Man dies following shooting at Northern California Sikh temple</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261229070000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T18:30:45-05:00</news:publication_date>
+      <news:title>Four New England states raise minimum wages January 1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261229055000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T20:46:03-05:00</news:publication_date>
       <news:title>Women and children accounted for 57% of migrants released into U.S. during recent immigration surge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261227052518001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:31:05-05:00</news:publication_date>
-      <news:title>Second Christmas crowd crush in Nigeria kills 21 people during charity event</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261227060518001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T18:30:33-05:00</news:publication_date>
-      <news:title>Maine faces second constitutional lawsuit over mandatory GPS tracking of lobster boats</news:title>
     </news:news>
   </url>
 </urlset>

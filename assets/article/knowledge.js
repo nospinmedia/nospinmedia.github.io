@@ -187,7 +187,6 @@ const KB_TAG_FALLBACK_IMG={
   law:'court-gavel.webp','law enforcement':'police-generic.webp',
   immigration:'ice-enforcement.webp',
   military:'military-drone.webp',security:'military-drone.webp',defense:'military-drone.webp',
-  health:'fda-logo.webp',
   finance:'corporate-merger.webp',economy:'corporate-merger.webp',business:'corporate-merger.webp',trade:'cargo-containers.webp',
   technology:'ai-brain.webp',ai:'ai-brain.webp',
   world:'diplomacy-meeting.webp','international relations':'diplomacy-meeting.webp'
@@ -200,9 +199,10 @@ async function resolveImg(url,headline,tag){
   try{
     if(!_imgRules){const r=await fetch('/images/news/image-rules.json');if(r.ok)_imgRules=await r.json()}
     if(_imgRules){
-      const h=(headline||'').toLowerCase();
+      // Acronyms (ICE, FDA, WHO...) match capitals only, so "ice crystals" is not ICE (2026-12-29).
+      const h=headline||'';
       for(const rule of(_imgRules.keywords||[])){
-        if(rule.match.some(kw=>{const esc=kw.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return new RegExp('(?<![a-z])'+esc+'(?![a-z])','i').test(h)})){_imgCache[url]='/images/news/'+rule.image;return _imgCache[url]}
+        if(rule.match.some(kw=>{const esc=kw.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const acr=/^[A-Z][A-Z.\-]*[A-Z]$/.test(kw.trim());return new RegExp('(?<![A-Za-z])'+esc+'(?![A-Za-z])',acr?'':'i').test(h)})){_imgCache[url]='/images/news/'+rule.image;return _imgCache[url]}
       }
     }
   }catch(e){}
