@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261229053500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T14:31:25-05:00</news:publication_date>
+      <news:title>Palestinian death toll in Gaza reaches 75,000, Health Ministry reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261229053000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T15:45:26-05:00</news:publication_date>
       <news:title>Maine Border Patrol arrests shift toward longtime U.S. residents as overall arrests decline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261227044521001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T14:30:46-05:00</news:publication_date>
-      <news:title>Three children and a woman killed in Florida apartment stabbing</news:title>
     </news:news>
   </url>
 </urlset>
