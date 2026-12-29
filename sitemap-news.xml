@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261229051614001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T06:16:14-05:00</news:publication_date>
+      <news:title>Cuba severs diplomatic relations with U.S. following military strikes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261228054521001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T08:45:44-05:00</news:publication_date>
       <news:title>High Wind Warning issued as nor&#x27;easter threatens New England with 65 mph gusts and up to 16 inches of snow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261227042918001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T06:15:49-05:00</news:publication_date>
-      <news:title>Nor&#x27;easter threatens post-Christmas travel as 62 million face flood alerts</news:title>
     </news:news>
   </url>
 </urlset>
