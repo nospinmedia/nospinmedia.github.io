@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261229054000001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T08:46:11-05:00</news:publication_date>
+      <news:title>Legal experts question legality of U.S. military strikes against Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261229064500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T08:45:32-05:00</news:publication_date>
+      <news:title>Nearly 300,000 utility customers without power across New England following nor&#x27;easter</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261229051614001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-27T10:16:18-05:00</news:publication_date>
       <news:title>Congo Ebola outbreak surpasses 7,000 deaths and 14,000 confirmed infections</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261227043827001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T08:45:53-05:00</news:publication_date>
-      <news:title>Zelenskyy warns of potential &#x27;massive&#x27; Russian attack ahead of New Year&#x27;s ceasefire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261227055118001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T08:45:44-05:00</news:publication_date>
-      <news:title>High Wind Warning issued as nor&#x27;easter threatens New England with 65 mph gusts and up to 16 inches of snow</news:title>
     </news:news>
   </url>
 </urlset>
