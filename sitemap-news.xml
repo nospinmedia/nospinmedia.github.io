@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261230045800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T15:45:47-05:00</news:publication_date>
+      <news:title>At least 34 Christians found dead following church attack in northern Mozambique</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261230052800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T15:45:41-05:00</news:publication_date>
+      <news:title>Historic schooner Roseway sinks off Maine after Coast Guard rescues three people and two dogs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261230050100001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T17:15:57-05:00</news:publication_date>
       <news:title>Gunfire forces evacuation of American Dream mall in New Jersey during holiday shopping weekend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261228050121001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T15:46:17-05:00</news:publication_date>
-      <news:title>At least 21 killed in crowd crush ahead of rapper Tiakola&#x27;s concert in Cameroon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261228061221001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T15:45:17-05:00</news:publication_date>
-      <news:title>Missing Mount Washington hiker found dead in Ellis River after 40-hour search</news:title>
     </news:news>
   </url>
 </urlset>
