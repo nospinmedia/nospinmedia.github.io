@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261230051600001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T06:16:24-05:00</news:publication_date>
+      <news:title>California faces widespread flooding and up to 12 feet of mountain snow as powerful storms move through</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261229054200001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T08:45:51-05:00</news:publication_date>
       <news:title>Connecticut schedules $760,000 in unemployment benefit payments beginning Monday for eligible phone filers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261228044121001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T06:15:50-05:00</news:publication_date>
-      <news:title>U.S. launches military strikes against Cuba, President Trump announces</news:title>
     </news:news>
   </url>
 </urlset>
