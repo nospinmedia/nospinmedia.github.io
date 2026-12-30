@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261229054200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-29T20:46:23-05:00</news:publication_date>
+      <news:title>Protests spread worldwide following U.S. military strikes against Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261229060000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T06:15:50-05:00</news:publication_date>
       <news:title>U.S. launches military strikes against Cuba, President Trump announces</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261227051818001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-27T20:46:03-05:00</news:publication_date>
-      <news:title>Women and children accounted for 57% of migrants released into U.S. during recent immigration surge</news:title>
     </news:news>
   </url>
 </urlset>
