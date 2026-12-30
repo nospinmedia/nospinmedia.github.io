@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261230051300001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T18:31:36-05:00</news:publication_date>
+      <news:title>Dozens of new Polymarket accounts bet on U.S. strikes against Cuba before military action</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261230053200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T18:30:41-05:00</news:publication_date>
+      <news:title>Demonstrators gather in Portland and Bangor to protest U.S. military strikes against Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261230050700001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T20:46:38-05:00</news:publication_date>
       <news:title>Avengers: Doomsday earns $118 million over Christmas weekend as annual box office sales surpass $10.4 billion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261228053721001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T18:31:08-05:00</news:publication_date>
-      <news:title>AI pioneer Geoffrey Hinton and Sen. Bernie Sanders call for stronger artificial intelligence regulation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261228062821001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T18:30:49-05:00</news:publication_date>
-      <news:title>More than 30 new Connecticut laws take effect January 1</news:title>
     </news:news>
   </url>
 </urlset>
