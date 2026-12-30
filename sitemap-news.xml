@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/new-england/20261230052400001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T12:30:56-05:00</news:publication_date>
+      <news:title>Connecticut unemployment portal remains offline more than two weeks after cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261230045200001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-28T13:15:51-05:00</news:publication_date>
       <news:title>Six hospitalized following shooting at Sikh temple in Northern California</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261228062021001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T12:30:58-05:00</news:publication_date>
-      <news:title>Patriots retain final AFC wild-card spot despite 34–0 loss to New York Jets</news:title>
     </news:news>
   </url>
 </urlset>
