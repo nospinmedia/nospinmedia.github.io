@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261231045800001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T15:46:22-05:00</news:publication_date>
+      <news:title>Trump signs bipartisan law banning Chinese cars from U.S. market through at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20261231053200001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T15:45:08-05:00</news:publication_date>
+      <news:title>Two skiers injured after triggering avalanche and being swept more than 300 vertical feet down Mount Washington</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231050100001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T17:16:30-05:00</news:publication_date>
       <news:title>Bangladesh blocks former Prime Minister Sheikh Hasina from returning</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261229055500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T15:46:07-05:00</news:publication_date>
-      <news:title>Democrats plan January war powers votes following U.S. strikes on Cuba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261229065500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T15:45:26-05:00</news:publication_date>
-      <news:title>At least 60 alleged victims of New Hampshire youth detention abuse have died</news:title>
     </news:news>
   </url>
 </urlset>
