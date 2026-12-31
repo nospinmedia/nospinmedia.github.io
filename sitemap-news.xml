@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261231051300001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T11:46:19-05:00</news:publication_date>
+      <news:title>Trump imposes 15% tariff on refined copper, raising concerns over electrical wiring and construction costs</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231045500001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T12:30:54-05:00</news:publication_date>
       <news:title>Maine resumes unemployment benefit payments following cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261229054500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T11:46:17-05:00</news:publication_date>
-      <news:title>UN warns of escalating humanitarian crisis along Sudan-Ethiopia border</news:title>
     </news:news>
   </url>
 </urlset>
