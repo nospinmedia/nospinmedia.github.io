@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261231050400001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T17:16:25-05:00</news:publication_date>
+      <news:title>Snap agrees to pay up to $500 million and overhaul Snapchat&#x27;s teen safety features</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231045800001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T18:30:45-05:00</news:publication_date>
       <news:title>Four New England states raise minimum wages January 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261229055000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T17:16:30-05:00</news:publication_date>
-      <news:title>Bangladesh blocks former Prime Minister Sheikh Hasina from returning</news:title>
     </news:news>
   </url>
 </urlset>
