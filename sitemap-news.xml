@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261231045500001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T10:16:02-05:00</news:publication_date>
+      <news:title>Trump reportedly weighs renewed military strikes against Iran following national security meeting</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/new-england/20261231052000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T11:46:17-05:00</news:publication_date>
       <news:title>UN warns of escalating humanitarian crisis along Sudan-Ethiopia border</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261229052000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T10:15:53-05:00</news:publication_date>
-      <news:title>Taiwan rejects Trump&#x27;s remarks suggesting island is part of China</news:title>
     </news:news>
   </url>
 </urlset>
