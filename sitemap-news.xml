@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/new-england/20261231052400001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T12:30:49-05:00</news:publication_date>
+      <news:title>Back-to-back storms send hundreds of millions of gallons of wastewater into Massachusetts waterways</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231051300001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T13:16:16-05:00</news:publication_date>
       <news:title>Putin acknowledges Russian missile entered Finnish airspace, claims technical malfunction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261229065000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T12:30:54-05:00</news:publication_date>
-      <news:title>Maine resumes unemployment benefit payments following cyberattack</news:title>
     </news:news>
   </url>
 </urlset>
