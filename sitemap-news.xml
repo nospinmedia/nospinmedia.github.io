@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261231050100001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T14:30:44-05:00</news:publication_date>
+      <news:title>CIA assessed Cuban-made drones could not reach U.S. mainland, officials say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231051000001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T15:45:26-05:00</news:publication_date>
       <news:title>At least 60 alleged victims of New Hampshire youth detention abuse have died</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261229053500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T14:31:25-05:00</news:publication_date>
-      <news:title>Palestinian death toll in Gaza reaches 75,000, Health Ministry reports</news:title>
     </news:news>
   </url>
 </urlset>
