@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261230050400001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-30T20:45:42-05:00</news:publication_date>
+      <news:title>U.S. expands Tesla electronic door handle safety investigation to 3.7 million vehicles</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261230051300001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-29T06:16:14-05:00</news:publication_date>
       <news:title>Cuba severs diplomatic relations with U.S. following military strikes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261228054521001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-28T20:46:38-05:00</news:publication_date>
-      <news:title>Avengers: Doomsday earns $118 million over Christmas weekend as annual box office sales surpass $10.4 billion</news:title>
     </news:news>
   </url>
 </urlset>
