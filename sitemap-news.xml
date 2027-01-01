@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20270101062218001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T15:45:51-05:00</news:publication_date>
+      <news:title>Trump confirms briefing on Israeli intelligence identifying potential Cuban drone threat to Mar-a-Lago</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20270101063018001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T15:45:42-05:00</news:publication_date>
+      <news:title>Federal panel approves Trump&#x27;s $7.5 million plan to paint historic Maine granite white at Washington landmark</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20270101061723001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T17:16:24-05:00</news:publication_date>
       <news:title>Federal judge finds paid early access to Trump&#x27;s Truth Social posts likely unconstitutional</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261230045800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T15:45:47-05:00</news:publication_date>
-      <news:title>At least 34 Christians found dead following church attack in northern Mozambique</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261230052800001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T15:45:41-05:00</news:publication_date>
-      <news:title>Historic schooner Roseway sinks off Maine after Coast Guard rescues three people and two dogs</news:title>
     </news:news>
   </url>
 </urlset>
