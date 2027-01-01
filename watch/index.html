@@ -14,11 +14,11 @@
 <meta property="og:title" content="Watch | No Spin Media">
 <meta property="og:description" content="Video news updates and explainers from No Spin Media.">
 <meta property="og:url" content="https://nospin.media/watch/">
-<meta property="og:image" content="https://i.ytimg.com/vi/_Cgg1gjTuhM/maxresdefault.jpg">
+<meta property="og:image" content="https://i.ytimg.com/vi/KUPsuIzeldM/maxresdefault.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Watch | No Spin Media">
 <meta name="twitter:description" content="Video news updates and explainers from No Spin Media.">
-<meta name="twitter:image" content="https://i.ytimg.com/vi/_Cgg1gjTuhM/maxresdefault.jpg">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/KUPsuIzeldM/maxresdefault.jpg">
 <link rel="icon" href="/images/NSM-Logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -684,8 +684,14 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 <h1 class="m-h1">Watch</h1>
 <p class="m-sub">News updates and explainers from No Spin Media, with Kora, our AI-generated anchor. Stories are researched and reviewed by No Spin Media.</p>
 <div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a></div>
-<div class="m-chips" role="group" aria-label="Filter videos"><button class="m-chip" data-f="all" aria-pressed="true">All (112)</button><button class="m-chip" data-f="short" aria-pressed="false">Shorts (108)</button><button class="m-chip" data-f="video" aria-pressed="false">Videos (4)</button><button class="m-chip" data-f="pulse" aria-pressed="false">Pulse (3)</button></div>
-<div class="m-grid" id="m-grid">
+<style>
+#m-grid[data-show="short"] .m-card:not([data-kind="short"]),#m-grid[data-show="video"] .m-card:not([data-kind="video"]),
+#m-grid[data-show="short"] .m-card[data-pulse],#m-grid[data-show="video"] .m-card[data-pulse],
+#m-grid[data-show="pulse"] .m-card:not([data-pulse]){display:none}
+</style>
+<noscript><style>#m-grid .m-card{display:block!important}.m-chips{display:none}</style></noscript>
+<div class="m-chips" role="group" aria-label="Filter videos"><button class="m-chip" data-f="short" aria-pressed="true">Shorts (105)</button><button class="m-chip" data-f="video" aria-pressed="false">Videos (4)</button><button class="m-chip" data-f="pulse" aria-pressed="false">Pulse (3)</button><button class="m-chip" data-f="all" aria-pressed="false">All (112)</button></div>
+<div class="m-grid" id="m-grid" data-show="short">
 <a class="m-card" data-kind="short" data-pulse="1" href="/watch/_Cgg1gjTuhM/"><div class="m-thumb"><img src="https://i.ytimg.com/vi/_Cgg1gjTuhM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="m-badge" style="background:#0b1038;color:#43e6ee">Pulse</span><span class="m-dur">0:57</span></div><h3>Too young to buy cigarettes at 50?</h3><div class="m-meta"><time datetime="2027-01-01T11:20:21Z">Jan 1, 2027</time></div></a>
 <a class="m-card" data-kind="short" href="/watch/KUPsuIzeldM/"><div class="m-thumb"><img src="https://i.ytimg.com/vi/KUPsuIzeldM/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="m-badge">Short</span><span class="m-dur">2:50</span></div><h3>No Spin Media Daily News Update — Friday, January 1, 2027</h3><div class="m-meta"><time datetime="2027-01-01T11:16:45Z">Jan 1, 2027</time></div></a>
 <a class="m-card" data-kind="short" data-pulse="1" href="/watch/ptVWtQg9XLg/"><div class="m-thumb"><img src="https://i.ytimg.com/vi/ptVWtQg9XLg/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="m-badge" style="background:#0b1038;color:#43e6ee">Pulse</span><span class="m-dur">0:54</span></div><h3>Snapchat Settlement Could Bring New Protections for Teens</h3><div class="m-meta"><time datetime="2026-12-31T19:27:29Z">Dec 31, 2026</time></div></a>
@@ -806,7 +812,7 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 document.querySelectorAll('.m-chip').forEach(function(b){b.addEventListener('click',function(){
  var f=b.getAttribute('data-f');
  document.querySelectorAll('.m-chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
- document.querySelectorAll('#m-grid .m-card').forEach(function(c){c.style.display=(f==='all'||(f==='pulse'?c.hasAttribute('data-pulse'):c.getAttribute('data-kind')===f))?'':'none'});
+ document.getElementById('m-grid').setAttribute('data-show',f);
 })});
 </script>
 <footer style="max-width:900px;margin:2.5rem auto 2rem;padding:1rem 1rem 0;border-top:1px solid #ddd;text-align:center;font-size:.8rem;line-height:1.9;color:#666">
