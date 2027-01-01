@@ -100,3 +100,5 @@
 .nsmc-card{display:inline-flex}.nsmc-card:not(:empty)~.nsmc-rd{margin-left:.5rem}
 @media(max-width:600px){#kb-single-view>.nsmc{margin:0 16px .75rem}.nsmc .em{gap:.1rem 0}.nsmc .em button{min-width:40px;padding:.2rem .05rem;gap:.15rem}.nsmc .em .e{font-size:1.3rem}}
 @media(max-width:600px){.nsmc[data-theme=card]{padding:.8rem .75rem}}
+/* Pulse page: the one-line summary on navy */
+.p-nsmc{min-height:40px}.p-nsmc .nsmc-sum,.p-nsmc .nsmc-sum .none{color:#fff}.p-nsmc .nsmc-sum:hover{color:#43e6ee}.p-nsmc .nsmc-sum i{background:#ffd166}.p-nsmc .nsmc-sum:focus-visible{outline-color:#43e6ee}

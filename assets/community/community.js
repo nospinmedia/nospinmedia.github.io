@@ -46,7 +46,7 @@ function mount(root, o) {
   function average() {
     const avg = d.average === null ? 0 : Number(d.average), name = 'nsmc-stars-' + (root.id || o.article), spans = [];
     const fill = v => spans.forEach((s, i) => s.style.setProperty('--f', WIDTH[Math.round(Math.min(1, Math.max(0, v - i)) * 10)] + '%'));
-    const rate = n => member() ? act('stars', async () => { d = await call('set_article_rating', {p_article: o.article, p_stars: n}); return n ? (d.me.new ? 'Saved. Ratings from new accounts count after 24 hours.' : 'Thanks, your rating is saved.') : 'Your rating was removed.'; }) : (need(), draw());
+    const rate = n => member() ? act('stars', async () => { d = await call('set_article_rating', {p_article: o.article, p_stars: n}); return n ? 'Thanks, your rating is saved.' : 'Your rating was removed.'; }) : (need(), draw());
     const row = el('div', {className: 'avg', onmouseleave: () => fill(avg)});
     for (let i = 1; i <= 5; i++) { const s = el('span', {'aria-hidden': 'true'}); spans.push(s);
       row.append(el('label', {onmouseenter: () => fill(i)}, el('input', {type: 'radio', name, value: i, checked: d.my_stars === i, 'data-k': 'star' + i, 'aria-label': 'Rate ' + i + ' out of 5', onchange: () => rate(i)}), s)); }

@@ -5,7 +5,7 @@
 (() => {
 'use strict';
 if (window.NSMC) return;
-const HOST = 'https://dckmflnbprhmaqysuued.supabase.co', KEY = 'sb_publishable_5uAn1PjQGf2Vmr7qpwGcdg_LOtygPRB', DIR = '/assets/community/', V = '?v=1';
+const HOST = 'https://dckmflnbprhmaqysuued.supabase.co', KEY = 'sb_publishable_5uAn1PjQGf2Vmr7qpwGcdg_LOtygPRB', DIR = '/assets/community/', V = '?v=2';
 const add = (tag, props) => new Promise((ok, no) => { const n = Object.assign(document.createElement(tag), props); n.onload = ok; n.onerror = no; document.head.append(n); });
 const ready = Promise.all([add('link', {rel: 'stylesheet', href: DIR + 'community.css' + V}), add('script', {src: DIR + 'community.js' + V})]);
 let client = null;
