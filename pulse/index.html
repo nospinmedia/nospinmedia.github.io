@@ -108,6 +108,27 @@ body{background:#080b26;color:#c9cdf0}
 .p-new a.t{display:block;margin-top:.8rem;color:#fff;font-weight:700;line-height:1.35;text-decoration:none}
 .p-new a.t:hover{text-decoration:underline}
 .p-date{font-size:.85rem;color:#b9bbe6}
+.p-team{max-width:1080px;margin:0 auto;padding:3.5rem 1rem 1.5rem;text-align:center}
+.p-team h2{font-size:clamp(2rem,1.4rem + 2.6vw,3.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;color:#fff;margin:0 0 .5rem}
+.p-team .sub{font-style:italic;font-size:1.15rem;color:#dcdcfa;margin:0 0 2rem}
+.p-team h3{font:italic 800 2.4rem/1 'DM Sans','Segoe UI',Arial,sans-serif;letter-spacing:-.04em;color:#43e6ee;margin:0}
+.p-team .role{font-size:1.1rem;font-weight:700;color:#ffc857;margin:.35rem 0 .9rem}
+.p-team .say{font-size:1.1rem;font-weight:600;line-height:1.45;color:#fff;margin:0 0 .6rem}
+.p-team .bio{line-height:1.55;color:#dcdcfa;margin:0}
+.p-team img{display:block;width:100%;height:auto}
+.p-dragon{max-width:704px;margin:0 auto 3rem}
+.p-dragon img{border-radius:14px;margin-bottom:1.5rem}
+.p-dragon h3{font-size:clamp(2.6rem,1.8rem + 3.6vw,4.2rem)}
+.p-dragon .role{font-size:1.3rem}.p-dragon .say{font-size:1.3rem}.p-dragon .bio{max-width:52ch;margin:0 auto}
+.p-hosts{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;text-align:left}
+.p-host{background:linear-gradient(180deg,#101548 0%,#37277f 100%);border-radius:14px;overflow:hidden}
+.p-host div{padding:1.4rem 1.5rem 1.7rem}
+.p-ai{font-size:.95rem;color:#c9cdf0;margin:1.2rem 0 0}
+.p-name{display:flex;align-items:center;justify-content:center;gap:1.4rem;text-align:left;margin:2.5rem 0 0;padding:1.5rem;border-radius:14px;background:linear-gradient(100deg,#37277f,#7a3f96)}
+.p-team .p-name img{width:96px;flex:none;border-radius:50%}
+.p-team .p-name h3{font-style:normal;font-size:1.45rem;line-height:1.2;letter-spacing:-.02em;color:#ffc857;margin:0 0 .4rem}
+.p-name p{margin:0;color:#fff;line-height:1.5;max-width:46ch}
+@media(max-width:600px){.p-team{padding-top:2.5rem}.p-hosts{grid-template-columns:1fr}.p-name{gap:1rem;padding:1.2rem}.p-team .p-name img{width:72px}}
 .p-more{max-width:1080px;margin:0 auto;padding:2.5rem 1rem 1rem}
 .p-more h2{font-size:1.5rem;font-weight:700;color:#fff;margin:0 0 1.2rem}
 .p-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1.6rem 1.1rem}
@@ -172,6 +193,39 @@ footer{border-top-color:#2a2f6b!important;color:#a5a8d6!important}footer a{color
 <div class="p-links"><a href="https://www.youtube.com/playlist?list=PLbARwNsgXyEM" target="_blank" rel="noopener">YouTube</a><a href="https://www.reddit.com/r/NSMPulse/" target="_blank" rel="noopener">r/NSMPulse</a></div></div>
 <div class="p-new"><div class="m-player" style="aspect-ratio:1000/1778"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/_Cgg1gjTuhM?rel=0" title="Too young to buy cigarettes at 50?" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><a class="t" href="/watch/_Cgg1gjTuhM/">Too young to buy cigarettes at 50?</a><time class="p-date" datetime="2027-01-01T11:20:21Z">Jan 1, 2027</time><button type="button" class="p-copy" data-copy="https://nospin.media/watch/_Cgg1gjTuhM/?play=1" aria-live="polite">Copy link</button></div>
 </div></section>
+<section class="p-team" aria-labelledby="p-team-h">
+<h2 id="p-team-h">Meet the NSM Pulse Team</h2>
+<p class="sub">Three characters. One newsroom.</p>
+<article class="p-dragon">
+<img src="/images/pulse/dragon.webp" width="1280" height="1280" loading="lazy" alt="The NSM Pulse dragon: blue, with gold horns, glowing orange eyes and teal-edged wings, flying toward us over a city at night with his mouth open.">
+<h3>The Dragon</h3>
+<p class="role">Head of Fire</p>
+<p class="say">“Head of Fire. Doesn't talk. Doesn't bite. Usually.”</p>
+<p class="bio">The dragon is a silent member of the newsroom. He opens the show, occasionally flies past the newsroom window, and breathes fire. He never speaks.</p>
+</article>
+<div class="p-hosts">
+<article class="p-host">
+<img src="/images/pulse/nova.webp" width="800" height="1000" loading="lazy" alt="Nova, an anime-style news host with a dark bob with a blue streak, wearing a cream jacket over a navy top in the NSM Pulse newsroom.">
+<div><h3>Nova</h3>
+<p class="role">The Quick One</p>
+<p class="say">“Nova gets to the point. She'll tell you what happened, why it matters, and why your groceries cost that much.”</p>
+<p class="bio">Confident, warm, quick, and a little dry. Nothing surprises her.</p></div>
+</article>
+<article class="p-host">
+<img src="/images/pulse/jett.webp" width="800" height="1000" loading="lazy" alt="Jett, an anime-style news host with tousled brown hair and blue eyes, wearing a blue blazer over a white T-shirt in the NSM Pulse newsroom.">
+<div><h3>Jett</h3>
+<p class="role">The Curious One</p>
+<p class="say">“Jett reads the whole article so you don't have to. Still getting used to the dragon.”</p>
+<p class="bio">Friendly, upbeat, curious, and eager to explain the stories that matter.</p></div>
+</article>
+</div>
+<p class="p-ai">Nova and Jett are AI-generated characters. So is the dragon.</p>
+<div class="p-name">
+<img src="/images/pulse/dragon-icon.webp" width="240" height="240" loading="lazy" alt="">
+<div><h3>Help us name our dragon!</h3>
+<p>He's been working in the newsroom long enough. Maybe it's time he got a name.</p></div>
+</div>
+</section>
 <section class="p-more">
 <h2>More Pulse</h2>
 <div class="p-grid">
