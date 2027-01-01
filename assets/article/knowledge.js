@@ -597,6 +597,12 @@ function renderSingleArticle(p) {
         <div class="post-content">${fullHTML}</div>
       </div>`;
     wireShare(document.getElementById('kb-single-content'), p);
+    /* Community block: reactions and stars (2027-01-01). Docs: claude/community-system-plan.md */
+    if (p.url && !document.getElementById('community')) {
+      const c = document.createElement('div'); c.className = 'nsmc-slot'; c.id = 'community'; c.setAttribute('role', 'region');
+      c.dataset.article = 'knowledge/' + p.url; c.dataset.theme = 'card'; view.insertBefore(c, document.getElementById('kb-related-container'));
+      const l = document.createElement('script'); l.async = true; l.src = '/assets/community/load.js'; document.head.appendChild(l);
+    }
   });
 }
 

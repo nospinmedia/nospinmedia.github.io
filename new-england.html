@@ -233,13 +233,6 @@ const STORY_PAGE='ne_story.html';
 // functions below.
 const PREVIEW_STORY_NE='https://data.nospin.media/preview/';
 
-const REACTIONS=[
-  {key:'helpful',   emoji:'👍',label:'Helpful'},
-  {key:'thinking',  emoji:'🤔',label:'Makes me think'},
-  {key:'surprised', emoji:'😮',label:'Unexpected'},
-  {key:'concerning',emoji:'⚠️',label:'Concerning'},
-  {key:'important', emoji:'📌',label:'Important'}
-];
 
 const SCORED_KEYWORDS=[
   ['fatal crash',13,'publicsafety'],['fatal accident',13,'publicsafety'],['killed in crash',13,'publicsafety'],
@@ -387,72 +380,25 @@ async function batchLoadReactions(storyIds){
   }));
 }
 
-/* ── REACTIONS: the database counts (2027-01-01) ──
-   The page sends only which reaction this browser chose. Totals are worked out
-   by react() in Supabase; visitors can't write the totals table. */
-function nsmVisitorId(){let v=null;try{v=localStorage.getItem('nsm_visitor')}catch(e){}
-  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(v||'')){
-    const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;
-    v=Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,'$1-$2-$3-$4-$5');
-    localStorage.setItem('nsm_visitor',v)}
-  return v}
-async function nsmReact(storyId,key,page){
-  const res=await fetch(SB_REACTIONS.replace('story_reaction_totals','rpc/react'),{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_story:storyId,p_reaction:key,p_visitor:nsmVisitorId(),p_page:page})});
-  if(!res.ok)throw new Error('Reaction not saved: '+res.status);return res.json();
-}
-
-async function handleReactionNE(storyId,key,gridId){
-  const prev=localStorage.getItem('reaction_'+storyId)||null;const isSame=prev===key;
-  const grid=document.getElementById(gridId);if(!grid)return;
-  const snapshot={};
-  grid.querySelectorAll('.rxn[data-key]').forEach(btn=>{snapshot[btn.dataset.key]={count:parseInt(btn.querySelector('.rxn-count').textContent)||0,selected:btn.classList.contains('selected')}});
-  const deltas={};if(isSame){deltas[key]=-1}else{if(prev)deltas[prev]=-1;deltas[key]=1}
-  grid.querySelectorAll('.rxn[data-key]').forEach(btn=>{
-    const k=btn.dataset.key;const countEl=btn.querySelector('.rxn-count');const cur=parseInt(countEl.textContent)||0;
-    if(deltas[k]){const next=Math.max(0,cur+deltas[k]);countEl.textContent=next>0?next:''}
-    if(isSame)btn.classList.remove('selected');else btn.classList.toggle('selected',k===key);
-  });
-  if(_rxnCache[storyId])Object.keys(deltas).forEach(k=>{_rxnCache[storyId][k]=Math.max(0,(_rxnCache[storyId][k]||0)+deltas[k])});
-  if(isSame)localStorage.removeItem('reaction_'+storyId);else localStorage.setItem('reaction_'+storyId,key);
-  try{
-    const totals=await nsmReact(storyId,isSame?null:key,'summary');
-    if(_rxnCache[storyId])Object.assign(_rxnCache[storyId],totals);
-  }catch(e){
-    grid.querySelectorAll('.rxn[data-key]').forEach(btn=>{const k=btn.dataset.key;btn.querySelector('.rxn-count').textContent=snapshot[k].count>0?snapshot[k].count:'';btn.classList.toggle('selected',snapshot[k].selected)});
-    Object.keys(deltas).forEach(k=>{if(_rxnCache[storyId])_rxnCache[storyId][k]=Math.max(0,(_rxnCache[storyId][k]||0)-deltas[k])});
-    if(isSame)localStorage.setItem('reaction_'+storyId,key);else if(prev)localStorage.setItem('reaction_'+storyId,prev);else localStorage.removeItem('reaction_'+storyId);
-  }
-}
-
+/* One-line community summary, filled in by /assets/community/load.js. Reddit's numbers stay separate. */
 function rxnStripHTML(storyId,isHero){
   const totals=_rxnCache[storyId]||{};
-  const selected=localStorage.getItem('reaction_'+storyId)||null;
   const gridId='rxn-'+storyId;
   const wrapCls=isHero?'hero-reactions':'card-reactions';
-  const seed=totals.reddit_seed||0;
   const comments=totals.reddit_comments||0;
-  const btns=REACTIONS.map(r=>{
-    let count=totals[r.key]||0;
-    if(r.key==='helpful')count=count+seed;
-    const isSel=selected===r.key;
-    return'<button class="rxn'+(isSel?' selected':'')+'" data-key="'+r.key+'" title="'+r.label+'" aria-label="'+r.label+'" onclick="event.stopPropagation();handleReactionNE(\''+storyId+'\',\''+r.key+'\',\''+gridId+'\')">'
-      +'<span class="rxn-emoji">'+r.emoji+'</span>'
-      +'<span class="rxn-count">'+(count>0?count:'')+'</span>'
-      +'</button>';
-  }).join('');
+  const spot='<span class="nsmc-card" data-article="new-england/'+storyId+'" data-href="'+nsmHref('new-england',storyId,STORY_PAGE+'?story='+encodeURIComponent(storyId))+'"></span>';
   let cmBtn='';
   if(comments>0){
     const s=allStories.find(x=>x.url===storyId)||{};
     let redditLink='';
     if(s.reddit_post_id){try{const p=JSON.parse(s.reddit_post_id);if(p.jquery?.[10]?.[3]?.[0])redditLink=p.jquery[10][3][0]}catch(e){}}
-    const divider='<span style="display:inline-block;width:1px;height:20px;background:var(--border);margin:0 3px;vertical-align:middle;"></span>';
-    cmBtn=divider+(redditLink
-      ?'<a href="'+redditLink+'" target="_blank" rel="noopener" class="rxn" style="text-decoration:none;" title="Join discussion on Reddit" onclick="event.stopPropagation()">'
-        +'<span class="rxn-emoji">💬</span><span class="rxn-count">'+comments+'</span></a>'
-      :'<span class="rxn" style="cursor:default;pointer-events:none;">'
-        +'<span class="rxn-emoji">💬</span><span class="rxn-count">'+comments+'</span></span>');
+    cmBtn=(redditLink
+      ?'<a href="'+redditLink+'" target="_blank" rel="noopener" class="rxn nsmc-rd" style="text-decoration:none;" title="Join discussion on Reddit" onclick="event.stopPropagation()">'
+        +'<span class="rxn-emoji">💬</span><span class="rxn-count">'+comments+' on Reddit</span></a>'
+      :'<span class="rxn nsmc-rd" style="cursor:default;pointer-events:none;">'
+        +'<span class="rxn-emoji">💬</span><span class="rxn-count">'+comments+' on Reddit</span></span>');
   }
-  return'<div class="'+wrapCls+'" id="'+gridId+'">'+btns+cmBtn+'</div>';
+  return'<div class="'+wrapCls+'" id="'+gridId+'">'+spot+cmBtn+'</div>';
 }
 
 /* ── SHARE ── */
@@ -860,6 +806,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   });
 });
 </script>
+<script async src="/assets/community/load.js"></script><!-- reactions and stars on story cards (2027-01-01) -->
 </head>
 <body>
 <div id="site-header"></div>

@@ -13,13 +13,6 @@ const SB_REACTIONS = 'https://dckmflnbprhmaqysuued.supabase.co/rest/v1/story_rea
 const SB_DAILY_POSTS = 'https://dckmflnbprhmaqysuued.supabase.co/rest/v1/daily_posts';
 
 const TOPIC_LABELS={politics:'Politics',economy:'Economy',legal:'Legal',health:'Health',science:'Science',ai:'AI',technology:'Technology',war:'War',military:'Military',crime:'Crime',environment:'Environment',world:'World'};
-const REACTIONS=[
-  {key:'helpful',emoji:'👍',label:'Helpful'},
-  {key:'thinking',emoji:'🤔',label:'Makes me think'},
-  {key:'surprised',emoji:'😮',label:'Unexpected'},
-  {key:'concerning',emoji:'⚠️',label:'Concerning'},
-  {key:'important',emoji:'📌',label:'Important'}
-];
 
 /* ── RELATED STORIES / LEARN MORE — TAG MATCHING (unchanged logic) ── */
 const LOW_WEIGHT_TAGS=['government','business','public health','international relations','weather','law enforcement'];
@@ -68,15 +61,6 @@ function engStoryRowHTML(totals){
   const def=ENG_LEVELS[lvl];
   return'<div class="eng-story-row" title="'+def.tip+'"><span class="eng-story-icon">'+def.icon+'</span><span><span class="eng-story-label">'+def.label+'</span><span class="eng-story-tip">'+def.tip+'</span></span></div>';
 }
-function refreshEngIndicator(totals){
-  const existing=document.getElementById('eng-story-indicator');const html=engStoryRowHTML(totals);
-  if(existing){if(html)existing.outerHTML=html.replace('<div class="eng-story-row"','<div class="eng-story-row" id="eng-story-indicator"');else existing.remove();}
-  else if(html){
-    const grid=document.getElementById('reactions-grid');
-    if(grid){const wrapper=document.createElement('div');wrapper.innerHTML=html.replace('<div class="eng-story-row"','<div class="eng-story-row" id="eng-story-indicator"');grid.parentNode.insertBefore(wrapper.firstElementChild,grid.nextSibling);}
-  }
-}
-
 function resolveBackLink(){
   const ref=document.referrer;
   if(ref){try{const u=new URL(ref);if(u.hostname===window.location.hostname){const pg=u.pathname.split('/').pop();if(pg==='news.html')return{href:'news.html',label:'← Archive'};if(pg==='index2.html')return{href:'index2.html',label:'← Latest News'};if(pg===''||pg==='index.html'||pg==='/')return{href:'index.html',label:'← Latest News'};return{href:ref,label:'← Back'};}}catch(e){}}
@@ -263,63 +247,15 @@ function convertMarkdown(text){if(!text)return'';text=text.replace(/\\n\\n/g,'\n
 async function loadReactions(storyId){
   try{const res=await fetch(SB_REACTIONS+'?story_id=eq.'+storyId+'&select=helpful,thinking,surprised,concerning,important,story_page_reactions,summary_page_reactions,reddit_seed,reddit_comments,updated_at',{headers:{apikey:SB_KEY}});const data=await res.json();return(data&&data[0])?data[0]:null}catch(e){return null}
 }
-/* ── REACTIONS: the database counts (2027-01-01) ──
-   The page sends only which reaction this browser chose. Totals are worked out
-   by react() in Supabase; visitors can't write the totals table. */
-function nsmVisitorId(){let v=null;try{v=localStorage.getItem('nsm_visitor')}catch(e){}
-  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(v||'')){
-    const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;
-    v=Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,'$1-$2-$3-$4-$5');
-    localStorage.setItem('nsm_visitor',v)}
-  return v}
-async function nsmReact(storyId,key,page){
-  const res=await fetch(SB_REACTIONS.replace('story_reaction_totals','rpc/react'),{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_story:storyId,p_reaction:key,p_visitor:nsmVisitorId(),p_page:page})});
-  if(!res.ok)throw new Error('Reaction not saved: '+res.status);return res.json();
-}
-function getStoredReaction(storyId){return localStorage.getItem('reaction_'+storyId)||null}
-function setStoredReaction(storyId,key){if(key)localStorage.setItem('reaction_'+storyId,key);else localStorage.removeItem('reaction_'+storyId)}
-
-function commentsItemHTML(totals,redditLink){
-  const comments=(totals&&totals.reddit_comments)||0;if(comments===0)return'';
-  return redditLink
-    ?'<a href="'+redditLink+'" target="_blank" rel="noopener" class="reaction-btn reddit-comment-link" id="reddit-comment-btn" title="Join discussion on Reddit"><span class="reaction-emoji">💬</span><span class="reaction-count" id="reddit-comment-count">'+comments+'</span></a><span class="reaction-grid-divider"></span>'
-    :'<span class="reaction-btn reddit-static" id="reddit-comment-btn"><span class="reaction-emoji">💬</span><span class="reaction-count" id="reddit-comment-count">'+comments+'</span></span><span class="reaction-grid-divider"></span>';
-}
-function updateRedditDisplay(seed,comments,helpful){
-  const helpfulBtn=document.querySelector('.reaction-btn[data-key="helpful"] .reaction-count');if(helpfulBtn)helpfulBtn.textContent=((helpful||0)+(seed||0))||'';
-  const cmEl=document.getElementById('reddit-comment-count');if(cmEl)cmEl.textContent=(comments||0)>0?(comments||0):'';
-}
-function reactionsHTML(storyId,totals,selected,redditLink){
-  window._redditLink=redditLink||'';window._redditSeed=(totals&&totals.reddit_seed)||0;
-  const comments=commentsItemHTML(totals,redditLink);
-  const items=REACTIONS.map(r=>{
-    const isSel=selected===r.key;let count=totals?(totals[r.key]||0):0;if(r.key==='helpful')count=count+(window._redditSeed||0);
-    return'<button class="reaction-btn'+(isSel?' selected':'')+'" data-key="'+r.key+'" title="'+r.label+'" aria-label="'+r.label+'" onclick="handleReaction(\''+storyId+'\',\''+r.key+'\')"><span class="reaction-emoji">'+r.emoji+'</span><span class="reaction-count">'+(count>0?count:'')+'</span></button>';
-  }).join('');
-  const engRow=engStoryRowHTML(totals)?engStoryRowHTML(totals).replace('<div class="eng-story-row"','<div class="eng-story-row" id="eng-story-indicator"'):'';
+/* Community block: reactions and stars (2027-01-01). Docs: claude/community-system-plan.md */
+(function(){const s=document.createElement('script');s.async=true;s.src='/assets/community/load.js';document.head.appendChild(s)})();
+/* totals = Reddit's numbers only; reactions and stars come from the community block. */
+function reactionsHTML(storyId,totals,redditLink){
+  const n=(totals&&totals.reddit_comments)||0,words=n+(n===1?' comment':' comments');
   let redditCta='';
-  if(redditLink)redditCta='<div class="reddit-cta"><a href="'+redditLink+'" target="_blank" rel="noopener">Join the discussion on Reddit →</a><span class="sep">·</span><a class="sub-link" href="https://reddit.com/r/NoSpinMedia" target="_blank" rel="noopener">r/NoSpinMedia</a></div>';
-  return'<section class="reactions"><div class="reactions-label">How NSM readers reacted</div><div class="reactions-grid" id="reactions-grid">'+items+comments+'</div>'+engRow+redditCta+'</section>';
-}
-async function handleReaction(storyId,key){
-  const prev=getStoredReaction(storyId);const isSame=prev===key;
-  const grid=document.getElementById('reactions-grid');if(!grid)return;
-  const snapshot={};grid.querySelectorAll('.reaction-btn').forEach(btn=>{snapshot[btn.dataset.key]={count:parseInt(btn.querySelector('.reaction-count').textContent)||0,selected:btn.classList.contains('selected')}});
-  const deltas={};if(isSame){deltas[key]=-1}else{if(prev)deltas[prev]=-1;deltas[key]=1}
-  grid.querySelectorAll('.reaction-btn').forEach(btn=>{
-    const k=btn.dataset.key;const countEl=btn.querySelector('.reaction-count');const cur=parseInt(countEl.textContent)||0;
-    if(deltas[k]){const next=Math.max(0,cur+deltas[k]);countEl.textContent=next>0?next:'';}
-    if(isSame)btn.classList.remove('selected');else btn.classList.toggle('selected',k===key);
-  });
-  setStoredReaction(storyId,isSame?null:key);
-  try{
-    await nsmReact(storyId,isSame?null:key,'story');
-    const fresh=await loadReactions(storyId);
-    if(fresh){updateRedditDisplay(fresh.reddit_seed,fresh.reddit_comments,fresh.helpful);refreshEngIndicator(fresh);}
-  }catch(e){
-    grid.querySelectorAll('.reaction-btn').forEach(btn=>{const k=btn.dataset.key;const countEl=btn.querySelector('.reaction-count');countEl.textContent=snapshot[k].count>0?snapshot[k].count:'';btn.classList.toggle('selected',snapshot[k].selected)});
-    setStoredReaction(storyId,prev);
-  }
+  if(redditLink)redditCta='<div class="reddit-cta"><a href="'+redditLink+'" target="_blank" rel="noopener">Join the discussion on Reddit'+(n?' ('+words+')':'')+' →</a><span class="sep">·</span><a class="sub-link" href="https://reddit.com/r/NoSpinMedia" target="_blank" rel="noopener">r/NoSpinMedia</a></div>';
+  else if(n)redditCta='<div class="reddit-cta">💬 '+words+' on Reddit</div>';
+  return'<section class="reactions"><div class="nsmc-slot" id="community" role="region" data-article="news/'+String(storyId).replace(/[^A-Za-z0-9_-]/g,'')+'" data-theme="standard"></div>'+engStoryRowHTML(totals)+redditCta+'</section>';
 }
 
 /* ── RELATED STORIES / LEARN MORE → "Continue Reading" (same matching, new template) ── */
@@ -478,7 +414,6 @@ async function loadStory(){
   const topic=s.topic||'world';const topicCls='tp-'+topic;const topicLabel=TOPIC_LABELS[topic]||(topic?topic[0].toUpperCase()+topic.slice(1):'World');
   try{setStorySearchMetadata(s,'story.html',topicLabel)}catch(e){console.warn('search metadata failed',e)}
   const [recPicks,reactTotals]=await Promise.all([buildRecommendationCards(),loadReactions(storyId)]);
-  const storedReaction=getStoredReaction(storyId);
   document.querySelector('meta[property="og:title"]').setAttribute('content',(s.headline||'').replace('\n',' '));
   document.querySelector('meta[property="og:description"]').setAttribute('content',markdownToPlain(s.summary).substring(0,180));
   document.querySelector('meta[name="twitter:title"]').setAttribute('content',(s.headline||'').replace('\n',' '));
@@ -564,7 +499,7 @@ async function loadStory(){
     +'<div class="prose">'+bodyHTML+'</div>';
 
   const discussionHTML=discussionQ?'<section class="discussion"><div class="discussion-label">Community discussion</div><div class="discussion-q">"'+discussionQ+'"</div></section>':'';
-  const reactionsBlockHTML=reactionsHTML(storyId,reactTotals,storedReaction,redditLink);
+  const reactionsBlockHTML=reactionsHTML(storyId,reactTotals,redditLink);
 
   /* Desktop (>=1180px at load) gets the three-column magazine layout from
      this round's request; everything else keeps the exact single-column

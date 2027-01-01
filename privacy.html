@@ -82,13 +82,17 @@ footer { text-align: center; padding: 20px; font-size: .9rem; color: #666; }
 <p>Newsletters are optional and off until you turn them on. Creating an account does not subscribe you to anything, and each newsletter can be turned on or off separately. We keep a record of when you subscribed or unsubscribed, to show that we have your permission. That record is deleted with your account.</p>
 
 <h2>Companies That Help Us</h2>
-<p>Supabase stores our accounts and reactions. Google handles sign-in, and its sign-in button loads from Google when you open the account page. We do not sell your account information.</p>
+<p>Supabase stores our accounts, reactions and ratings. Google handles sign-in, and its sign-in button loads from Google when you open the account page. We do not sell your account information.</p>
 
 <h2>Deleting Your Account</h2>
 <p>You can delete your account at any time from your <a href="https://nospin.media/account/">account page</a>. This removes your sign-in, profile, settings, newsletter choices, subscription records and sign-in records from our live database right away. It does not affect your Google account.</p>
 <p>Backup copies and technical logs held by our database provider, Supabase, last a little longer and then expire. Supabase's standard period for our plan is 7 days. Those logs can include your email address and IP address.</p>
-<p>Story reactions are not connected to accounts, so deleting your account does not remove them. You can remove a reaction on the story itself, in the browser you used.</p>
+<p>Your reactions and star ratings are deleted with your account, and the totals shown on each page go down to match.</p>
 <p>Comments, polls and discussions are not available yet. When they open, comments you posted will stay after you delete your account, shown as written by "Former member" and without your handle, picture or profile. Your individual poll votes will be deleted, but the totals will not change. See our <a href="https://nospin.media/data-deletion.html">data deletion page</a> for details.</p>
+
+<h2>Suspended Accounts</h2>
+<p>If your account is suspended, you can still delete it. To stop the suspension being avoided, we keep a code made from your sign-in details, such as your email address and Google ID, using a secret key. We keep it with the date the suspension ends and a random reference number, and nothing else. It does not contain your name, picture, handle or a readable email address, and it cannot be used to sign in or to recover your deleted information.</p>
+<p>We create this code when an account is suspended. We delete it when the suspension ends, which is never more than 12 months, or when the suspension is overturned. If you register again with the same sign-in details before then, the new account will be suspended until the same date. To appeal, email <a href="mailto:contact@nospin.media">contact@nospin.media</a>. If your account is not suspended, deleting it leaves no such code.</p>
 
 <h2>Advertising</h2>
 <p>🧭 No Spin Media uses Google AdSense to display advertising. Advertising helps pay for running the site.</p>
@@ -121,14 +125,11 @@ footer { text-align: center; padding: 20px; font-size: .9rem; color: #666; }
 <h2>Site Functionality and Local Storage</h2>
 <p>🧭 No Spin Media uses your browser's local storage for site features, for example:</p>
 <ul>
-  <li>remembering which reaction you selected on a story, so the same browser is not counted twice;</li>
   <li>keeping you signed in, if you have an account. Signing out removes this;</li>
   <li>temporarily storing lists of recent stories and explainers so pages load faster.</li>
 </ul>
-<p><strong>Story reactions.</strong> When you react to a story, your browser creates a random code and keeps it in local storage. We convert that code with a secret key and store the result with the story, the reaction you chose and the time. This lets us count each browser once per story, and lets you change or remove your reaction. If you remove a reaction, we delete its record. Otherwise we keep it while the reaction counts.</p>
-<p>To limit automated voting, we convert your network (IP) address the same way and store the result with the story, the converted browser code and the time. We delete this after about 24 hours. Our reaction system does not store the IP address itself.</p>
-<p>These converted codes are pseudonymous, not fully anonymous. They do not contain your name, email address or IP address, but the same browser or network produces the same code, so we can tell that reactions came from the same source. We use them only to count reactions and prevent abuse, not for advertising or to identify you.</p>
-<p>You can clear the browser code at any time in your browser settings. We then can no longer match you to earlier reactions, so you will not be able to remove them.</p>
+<p><strong>Reactions and star ratings.</strong> You need an account to react to a story, video or podcast episode, or to rate it. We store your choice with your account, the page and the time, so that each member counts once and you can change or remove it. Everyone can see the totals and the average. We do not show who reacted or how you rated. If you remove a reaction or rating, we delete its record. Otherwise we keep it until you delete your account.</p>
+<p>To limit automated voting and abuse, we also convert your network (IP) address into a code, using a secret key, and store it with your account, the action, the page and the time. We delete this record after about 24 hours. It does not contain the IP address itself. We use it only to prevent abuse, not for advertising.</p>
 <p><strong>Server logs.</strong> Like most websites, the companies that host our pages and database keep their own technical logs, which can include IP addresses. Our database provider, Supabase, also logs account sign-ins, which can include the email address. Supabase's standard period for keeping these logs on our plan is 7 days.</p>
 
 <h2>Embedded Content and Links to Other Sites</h2>
