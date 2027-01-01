@@ -185,7 +185,8 @@
        +140px of row). 1800px keeps the full row comfortably clear of
        crowding, with headroom for a desktop scrollbar and font differences;
        narrower screens get the hamburger menu, which lists everything. */
-    @media (max-width: 1800px) {
+    /* 2027-01-01: 1900px since Pulse and Account were added. */
+    @media (max-width: 1900px) {
         header {
             padding: 0.5rem 1rem !important;
             justify-content: space-between !important;
@@ -222,6 +223,7 @@
             <a href="https://nospin.media/sponsor.html">Support</a>
             <a href="https://nospin.media/about.html">About</a>
             <a href="https://nospin.media/editorial-standards.html">Standards</a>
+            <a href="https://nospin.media/account/">Account</a>
             <!-- Internal links — shown only when localStorage flag is set -->
             <a id="desktop-dropoff"
                class="internal-nav-link"
@@ -243,6 +245,7 @@
 
     <div class="mobile-nav" id="mobile-nav">
         <a href="https://nospin.media/index.html">Home</a>
+        <a href="https://nospin.media/account/">Account</a>
         <a href="https://nospin.media/news.html">Archive</a>
         <a href="https://nospin.media/archive/">Monthly Archive</a>
         <a href="https://nospin.media/new-england.html">New England</a>
