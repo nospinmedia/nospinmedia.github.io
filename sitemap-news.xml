@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20261231051600001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-31T20:45:37-05:00</news:publication_date>
+      <news:title>Trump formally notifies Congress of military strikes against Cuba under War Powers Resolution</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231050700001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T06:16:24-05:00</news:publication_date>
       <news:title>California faces widespread flooding and up to 12 feet of mountain snow as powerful storms move through</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261229054200001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-29T20:46:23-05:00</news:publication_date>
-      <news:title>Protests spread worldwide following U.S. military strikes against Cuba</news:title>
     </news:news>
   </url>
 </urlset>
