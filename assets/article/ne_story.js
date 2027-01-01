@@ -102,15 +102,18 @@ async function loadReactions(storyId){
     const data=await res.json();return(data&&data[0])?data[0]:null;
   }catch(e){return null}
 }
-async function upsertReaction(storyId,field,delta,source){
-  const cur=await loadReactions(storyId);
-  const current=cur?(cur[field]||0):0;const newVal=Math.max(0,current+delta);
-  const payload={story_id:storyId,helpful:0,thinking:0,surprised:0,concerning:0,important:0,story_page_reactions:0,summary_page_reactions:0,reddit_seed:0,reddit_comments:0};
-  if(cur)Object.assign(payload,cur);payload[field]=newVal;
-  if(source==='story')payload.story_page_reactions=Math.max(0,(payload.story_page_reactions||0)+delta);
-  const res=await fetch(SB_REACTIONS,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},body:JSON.stringify(payload)});
-  if(!res.ok)throw new Error('Supabase write failed: '+res.status);
-  return newVal;
+/* ── REACTIONS: the database counts (2027-01-01) ──
+   The page sends only which reaction this browser chose. Totals are worked out
+   by react() in Supabase; visitors can't write the totals table. */
+function nsmVisitorId(){let v=null;try{v=localStorage.getItem('nsm_visitor')}catch(e){}
+  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(v||'')){
+    const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;
+    v=Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,'$1-$2-$3-$4-$5');
+    localStorage.setItem('nsm_visitor',v)}
+  return v}
+async function nsmReact(storyId,key,page){
+  const res=await fetch(SB_REACTIONS.replace('story_reaction_totals','rpc/react'),{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_story:storyId,p_reaction:key,p_visitor:nsmVisitorId(),p_page:page})});
+  if(!res.ok)throw new Error('Reaction not saved: '+res.status);return res.json();
 }
 function getStoredReaction(storyId){return localStorage.getItem('reaction_'+storyId)||null}
 function setStoredReaction(storyId,key){if(key)localStorage.setItem('reaction_'+storyId,key);else localStorage.removeItem('reaction_'+storyId)}
@@ -164,8 +167,7 @@ async function handleReaction(storyId,key){
   });
   setStoredReaction(storyId,isSame?null:key);
   try{
-    if(isSame)await upsertReaction(storyId,key,-1,'story');
-    else{if(prev)await upsertReaction(storyId,prev,-1,'story');await upsertReaction(storyId,key,1,'story')}
+    await nsmReact(storyId,isSame?null:key,'story');
     const fresh=await loadReactions(storyId);
     if(fresh)updateRedditDisplay(fresh.reddit_seed,fresh.reddit_comments,fresh.helpful);
   }catch(e){
@@ -174,44 +176,9 @@ async function handleReaction(storyId,key){
   }
 }
 
-/* ── REDDIT ADMIN PANEL ── */
-function parseRedditPaste(raw){
-  if(!raw||!raw.trim())return null;
-  const nums=raw.match(/\d+/g);if(!nums||!nums.length)return null;
-  return{seed:parseInt(nums[0])||0,comments:nums.length>=2?parseInt(nums[1])||0:0};
-}
-async function saveRedditStats(){
-  const storyId=nsmStoryParam();if(!storyId)return;
-  const textarea=document.getElementById('reddit-paste-input');
-  const statusEl=document.getElementById('radmin-status');
-  const saveBtn=document.getElementById('radmin-save-btn');
-  const parsed=parseRedditPaste(textarea.value);
-  if(!parsed){statusEl.className='radmin-status err';statusEl.textContent='No numbers found — check paste';return}
-  saveBtn.disabled=true;statusEl.className='radmin-status';statusEl.textContent='Saving…';
-  try{
-    const cur=await loadReactions(storyId);
-    const payload={story_id:storyId,helpful:0,thinking:0,surprised:0,concerning:0,important:0,story_page_reactions:0,summary_page_reactions:0,reddit_seed:0,reddit_comments:0};
-    if(cur)Object.assign(payload,cur);
-    payload.reddit_seed=parsed.seed;payload.reddit_comments=parsed.comments;
-    const res=await fetch(SB_REACTIONS,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},body:JSON.stringify(payload)});
-    if(!res.ok)throw new Error('HTTP '+res.status);
-    updateRedditDisplay(parsed.seed,parsed.comments,payload.helpful);
-    statusEl.className='radmin-status ok';
-    statusEl.textContent='✅ Saved — 👍 '+(payload.helpful+parsed.seed)+' 💬 '+parsed.comments;
-    updateAdminPreview();
-  }catch(e){statusEl.className='radmin-status err';statusEl.textContent='Error: '+e.message}
-  finally{saveBtn.disabled=false}
-}
-function updateAdminPreview(){
-  const textarea=document.getElementById('reddit-paste-input');const previewEl=document.getElementById('radmin-preview');
-  if(!textarea||!previewEl)return;
-  const parsed=parseRedditPaste(textarea.value);
-  if(!parsed){previewEl.innerHTML='<span style="color:#bbb;">Paste Reddit stats above</span>';return}
-  previewEl.innerHTML='reddit_seed = <span>'+parsed.seed+'</span> &nbsp;·&nbsp; reddit_comments = <span>'+parsed.comments+'</span>';
-}
-function showAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(!panel)return;panel.classList.add('open');setTimeout(()=>{const t=document.getElementById('reddit-paste-input');if(t)t.focus()},50)}
-function hideAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(panel)panel.classList.remove('open');const s=document.getElementById('radmin-status');if(s)s.textContent=''}
-function toggleAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(panel&&panel.classList.contains('open'))hideAdminPanel();else showAdminPanel()}
+/* Reddit stats are edited on the server with `nsm reddit-stats` (2027-01-01). Older article
+   pages still have the footer click, so this stays as a do-nothing. */
+function toggleAdminPanel(){}
 
 /* ── SHARE ── */
 function _copyToClipboard(text,msg){const fb=document.getElementById('share-feedback');const done=()=>{if(fb){fb.textContent=msg;setTimeout(()=>fb.textContent='',2500)}};navigator.clipboard.writeText(text).then(done).catch(()=>{const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;top:0;left:-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);done()})}
@@ -375,16 +342,6 @@ async function loadStory(){
 
 /* ── INIT ── */
 document.addEventListener('DOMContentLoaded',()=>{
-  document.body.insertAdjacentHTML('beforeend',
-    '<div id="reddit-admin-panel">'
-    +'<div class="radmin-header"><span class="radmin-title">📋 Reddit Stats</span><button class="radmin-close" onclick="hideAdminPanel()" title="Close">✕</button></div>'
-    +'<label class="radmin-label" for="reddit-paste-input">Paste Reddit mobile snippet:</label>'
-    +'<textarea id="reddit-paste-input" placeholder="Upvote 26\nDownvote 9\nGo to comments" oninput="updateAdminPreview()"></textarea>'
-    +'<div class="radmin-preview" id="radmin-preview"><span style="color:#bbb;">Paste Reddit stats above</span></div>'
-    +'<div class="radmin-actions"><button class="radmin-save" id="radmin-save-btn" onclick="saveRedditStats()">Save</button><span class="radmin-status" id="radmin-status"></span></div>'
-    +'<div class="radmin-hint">Click 🧭 in footer &nbsp;·&nbsp; Overwrites existing values</div>'
-    +'</div>'
-  );
   fetch('header.html').then(r=>r.text()).then(html=>{
     document.getElementById('site-header').innerHTML=html;
     const ham=document.getElementById('hamburger'),nav=document.getElementById('mobile-nav');

@@ -263,13 +263,18 @@ function convertMarkdown(text){if(!text)return'';text=text.replace(/\\n\\n/g,'\n
 async function loadReactions(storyId){
   try{const res=await fetch(SB_REACTIONS+'?story_id=eq.'+storyId+'&select=helpful,thinking,surprised,concerning,important,story_page_reactions,summary_page_reactions,reddit_seed,reddit_comments,updated_at',{headers:{apikey:SB_KEY}});const data=await res.json();return(data&&data[0])?data[0]:null}catch(e){return null}
 }
-async function upsertReaction(storyId,field,delta,source){
-  const cur=await loadReactions(storyId);const current=cur?(cur[field]||0):0;const newVal=Math.max(0,current+delta);
-  const payload={story_id:storyId,helpful:0,thinking:0,surprised:0,concerning:0,important:0,story_page_reactions:0,summary_page_reactions:0,reddit_seed:0,reddit_comments:0};
-  if(cur)Object.assign(payload,cur);payload[field]=newVal;
-  if(source==='story')payload.story_page_reactions=Math.max(0,(payload.story_page_reactions||0)+delta);
-  const res=await fetch(SB_REACTIONS,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},body:JSON.stringify(payload)});
-  if(!res.ok)throw new Error('Supabase write failed: '+res.status);return newVal;
+/* ── REACTIONS: the database counts (2027-01-01) ──
+   The page sends only which reaction this browser chose. Totals are worked out
+   by react() in Supabase; visitors can't write the totals table. */
+function nsmVisitorId(){let v=null;try{v=localStorage.getItem('nsm_visitor')}catch(e){}
+  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(v||'')){
+    const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;
+    v=Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,'$1-$2-$3-$4-$5');
+    localStorage.setItem('nsm_visitor',v)}
+  return v}
+async function nsmReact(storyId,key,page){
+  const res=await fetch(SB_REACTIONS.replace('story_reaction_totals','rpc/react'),{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_story:storyId,p_reaction:key,p_visitor:nsmVisitorId(),p_page:page})});
+  if(!res.ok)throw new Error('Reaction not saved: '+res.status);return res.json();
 }
 function getStoredReaction(storyId){return localStorage.getItem('reaction_'+storyId)||null}
 function setStoredReaction(storyId,key){if(key)localStorage.setItem('reaction_'+storyId,key);else localStorage.removeItem('reaction_'+storyId)}
@@ -308,8 +313,7 @@ async function handleReaction(storyId,key){
   });
   setStoredReaction(storyId,isSame?null:key);
   try{
-    if(isSame)await upsertReaction(storyId,key,-1,'story');
-    else{if(prev)await upsertReaction(storyId,prev,-1,'story');await upsertReaction(storyId,key,1,'story')}
+    await nsmReact(storyId,isSame?null:key,'story');
     const fresh=await loadReactions(storyId);
     if(fresh){updateRedditDisplay(fresh.reddit_seed,fresh.reddit_comments,fresh.helpful);refreshEngIndicator(fresh);}
   }catch(e){
@@ -605,71 +609,12 @@ async function loadStory(){
   onScroll();
 }
 
-/* ── REDDIT ADMIN PANEL (unchanged, dev-only, Shift+`) ── */
-async function showAdminPanel(){
-  const panel=document.getElementById('reddit-admin-panel');if(!panel)return;
-  panel.classList.add('open');
-  const storyId=nsmStoryParam();
-  const updatedEl=document.getElementById('radmin-updated');
-  const seedInput=document.getElementById('radmin-seed-input');
-  const commentsInput=document.getElementById('radmin-comments-input');
-  if(storyId){
-    if(updatedEl)updatedEl.innerHTML='Loading current values…';
-    try{
-      const cur=await loadReactions(storyId);
-      if(cur){
-        if(seedInput)seedInput.placeholder=String(cur.reddit_seed||0);
-        if(commentsInput)commentsInput.placeholder=String(cur.reddit_comments||0);
-        if(updatedEl){
-          if(cur.updated_at){const d=new Date(cur.updated_at);const mins=Math.floor((Date.now()-d)/60000);let when=mins<2?'just now':mins<60?mins+'m ago':mins<1440?Math.floor(mins/60)+'h ago':d.toLocaleDateString('en-US',{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});updatedEl.innerHTML='Current: 👍 <span>'+(cur.reddit_seed||0)+'</span> &nbsp;💬 <span>'+(cur.reddit_comments||0)+'</span> &nbsp;·&nbsp; updated <span>'+when+'</span>';}
-          else updatedEl.innerHTML='Current: 👍 <span>'+(cur.reddit_seed||0)+'</span> &nbsp;💬 <span>'+(cur.reddit_comments||0)+'</span>';
-        }
-      }else{if(updatedEl)updatedEl.innerHTML='No existing record for this story.';if(seedInput)seedInput.placeholder='0';if(commentsInput)commentsInput.placeholder='0';}
-    }catch(e){if(updatedEl)updatedEl.innerHTML='Could not load current values.';}
-  }
-  setTimeout(()=>{if(seedInput)seedInput.focus()},50);
-}
-function hideAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(panel)panel.classList.remove('open');const s=document.getElementById('radmin-status');if(s)s.textContent='';const si=document.getElementById('radmin-seed-input');if(si)si.value='';const ci=document.getElementById('radmin-comments-input');if(ci)ci.value='';}
-function toggleAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(panel&&panel.classList.contains('open'))hideAdminPanel();else showAdminPanel();}
-async function saveRedditStats(){
-  const storyId=nsmStoryParam();if(!storyId)return;
-  const seedInput=document.getElementById('radmin-seed-input');const commentsInput=document.getElementById('radmin-comments-input');
-  const statusEl=document.getElementById('radmin-status');const saveBtn=document.getElementById('radmin-save-btn');
-  const seedVal=seedInput.value.trim();const commentsVal=commentsInput.value.trim();
-  if(seedVal===''&&commentsVal===''){statusEl.className='radmin-status err';statusEl.textContent='Enter at least one value to save';return;}
-  saveBtn.disabled=true;statusEl.className='radmin-status';statusEl.textContent='Saving…';
-  try{
-    const cur=await loadReactions(storyId);
-    const payload={story_id:storyId,helpful:0,thinking:0,surprised:0,concerning:0,important:0,story_page_reactions:0,summary_page_reactions:0,reddit_seed:0,reddit_comments:0};
-    if(cur)Object.assign(payload,cur);
-    if(seedVal!=='')payload.reddit_seed=Math.max(0,parseInt(seedVal)||0);
-    if(commentsVal!=='')payload.reddit_comments=Math.max(0,parseInt(commentsVal)||0);
-    const res=await fetch(SB_REACTIONS,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},body:JSON.stringify(payload)});
-    if(!res.ok)throw new Error('HTTP '+res.status);
-    updateRedditDisplay(payload.reddit_seed,payload.reddit_comments,payload.helpful);refreshEngIndicator(payload);
-    statusEl.className='radmin-status ok';statusEl.textContent='✅ Saved — 👍 '+(payload.helpful+payload.reddit_seed)+' 💬 '+payload.reddit_comments;
-    const updatedEl=document.getElementById('radmin-updated');if(updatedEl)updatedEl.innerHTML='Current: 👍 <span>'+payload.reddit_seed+'</span> &nbsp;💬 <span>'+payload.reddit_comments+'</span> &nbsp;·&nbsp; updated <span>just now</span>';
-    if(seedVal!==''){seedInput.value='';seedInput.placeholder=String(payload.reddit_seed);}
-    if(commentsVal!==''){commentsInput.value='';commentsInput.placeholder=String(payload.reddit_comments);}
-  }catch(e){statusEl.className='radmin-status err';statusEl.textContent='Error: '+e.message}
-  finally{saveBtn.disabled=false}
-}
+/* Reddit stats are edited on the server with `nsm reddit-stats` (2027-01-01). Older article
+   pages still have the footer click, so this stays as a do-nothing. */
+function toggleAdminPanel(){}
 
 /* ── INIT ── */
 document.addEventListener('DOMContentLoaded',()=>{
-  document.body.insertAdjacentHTML('beforeend',
-    '<div id="reddit-admin-panel">'
-    +'<div class="radmin-header"><span class="radmin-title">📋 Reddit Stats</span><button class="radmin-close" onclick="hideAdminPanel()" title="Close">✕</button></div>'
-    +'<div class="radmin-updated" id="radmin-updated"></div>'
-    +'<div class="radmin-fields">'
-    +'<div class="radmin-field"><label for="radmin-seed-input">👍 Upvotes</label><input type="number" id="radmin-seed-input" min="0" placeholder="—"></div>'
-    +'<div class="radmin-field"><label for="radmin-comments-input">💬 Comments</label><input type="number" id="radmin-comments-input" min="0" placeholder="—"></div>'
-    +'</div>'
-    +'<div class="radmin-actions"><button class="radmin-save" id="radmin-save-btn" onclick="saveRedditStats()">Save</button><span class="radmin-status" id="radmin-status"></span></div>'
-    +'<div class="radmin-hint">Trigger: <strong>Shift + `</strong> &nbsp;·&nbsp; Leave a field blank to keep existing value</div>'
-    +'</div>'
-  );
-  document.addEventListener('keydown',e=>{if(e.shiftKey&&e.key==='`')toggleAdminPanel()});
   fetch('header.html').then(r=>r.text()).then(html=>{
     document.getElementById('site-header').innerHTML=html;
     const ham=document.getElementById('hamburger'),nav=document.getElementById('mobile-nav');

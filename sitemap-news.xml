@@ -2,6 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20270101045423001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:46:16-05:00</news:publication_date>
+      <news:title>Indian Army reports 107 rescued and 30 dead following Kashmir avalanche</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://nospin.media/new-england/20270101062418001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T08:45:34-05:00</news:publication_date>
+      <news:title>Medical examiner confirms Massachusetts assisted living resident died from excessive heat exposure</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20270101053106001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -207,22 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T10:16:14-05:00</news:publication_date>
       <news:title>Trump reports diplomatic talks with Cuba as Havana denies discussions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261230045500001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T08:45:56-05:00</news:publication_date>
-      <news:title>Russia and Ukraine begin process to exchange 1,400 prisoners of war before New Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/new-england/20261230052000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T08:45:14-05:00</news:publication_date>
-      <news:title>Some Massachusetts and New Hampshire residents could enter New Year without electricity following nor&#x27;easter</news:title>
     </news:news>
   </url>
 </urlset>

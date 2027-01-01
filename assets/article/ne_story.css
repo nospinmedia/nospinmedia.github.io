@@ -66,25 +66,6 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--text);padding-to
 .reddit-comment-link:hover{background:#FFF4F0!important;border-color:#FFCDB8!important;}
 .reddit-comment-link:hover .reaction-count{color:#FF4500!important;}
 .reaction-grid-divider{width:1px;height:28px;background:var(--border);margin:0 4px;display:inline-block;vertical-align:middle;}
-#reddit-admin-panel{display:none;position:fixed;bottom:24px;right:24px;z-index:9000;width:300px;background:var(--surface);border:1.5px solid #d0d0cc;border-radius:var(--r);box-shadow:0 8px 32px rgba(0,0,0,.18);padding:14px 16px 16px;font-family:var(--font-b)}
-#reddit-admin-panel.open{display:block}
-.radmin-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.radmin-title{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--dimmed)}
-.radmin-close{background:none;border:none;cursor:pointer;font-size:1rem;color:var(--dimmed);line-height:1;padding:2px 4px;border-radius:4px}
-.radmin-close:hover{background:var(--surface2);color:var(--text)}
-.radmin-label{font-size:.75rem;font-weight:600;color:var(--muted);margin-bottom:5px;display:block}
-#reddit-paste-input{width:100%;height:72px;resize:vertical;font-family:var(--font-b);font-size:.82rem;border:1px solid var(--border);border-radius:7px;padding:8px 10px;color:var(--text);background:var(--surface2);line-height:1.5;outline:none}
-#reddit-paste-input:focus{border-color:var(--blue);background:#fff}
-.radmin-preview{margin-top:8px;font-size:.75rem;color:var(--muted);min-height:18px;padding:5px 8px;background:var(--surface2);border-radius:6px;border:1px solid var(--border)}
-.radmin-preview span{font-weight:700;color:var(--text)}
-.radmin-actions{display:flex;gap:8px;margin-top:10px;align-items:center}
-.radmin-save{flex:1;padding:7px 0;border-radius:20px;border:none;background:var(--blue);color:#fff;font-size:.82rem;font-weight:700;cursor:pointer;font-family:var(--font-b);transition:background .15s}
-.radmin-save:hover{background:#0055BB}
-.radmin-save:disabled{background:#aaa;cursor:default}
-.radmin-status{font-size:.75rem;font-weight:600;min-height:16px}
-.radmin-status.ok{color:green}
-.radmin-status.err{color:var(--red)}
-.radmin-hint{margin-top:10px;font-size:.67rem;color:#bbb;line-height:1.5;border-top:1px solid var(--border);padding-top:8px}
 .source-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--r);padding:.7rem 1.1rem;margin-bottom:.75rem;display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--dimmed)}
 .source-card a{color:var(--blue);text-decoration:none;font-weight:500}
 .source-card a:hover{text-decoration:underline}
@@ -162,5 +143,4 @@ footer{text-align:center;padding:1.5rem 1rem;font-size:.8rem;color:#999;border-t
   .reactions-card{padding:.75rem .9rem .8rem}
   .reaction-emoji{font-size:1.4rem}
   .reaction-btn{padding:5px 8px}
-  #reddit-admin-panel{right:12px;bottom:12px;width:calc(100vw - 24px);max-width:340px}
 }
