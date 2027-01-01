@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20270101054218001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T11:46:26-05:00</news:publication_date>
+      <news:title>UK permanently bans tobacco sales to anyone born on or after January 1, 2009</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20270101051237001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T12:30:56-05:00</news:publication_date>
       <news:title>Connecticut unemployment portal remains offline more than two weeks after cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261230045200001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T11:46:35-05:00</news:publication_date>
-      <news:title>Nor&#x27;easter leaves at least six dead as hundreds of thousands remain without power</news:title>
     </news:news>
   </url>
 </urlset>
