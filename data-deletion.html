@@ -1,8 +1,81 @@
 <!doctype html><html lang="en"><head>
 <meta charset="utf-8"><title>No Spin Media – Data Deletion</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<style>
+.privacy-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  line-height: 1.7;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+.privacy-container h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+.privacy-container h2 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+.privacy-container p {
+  margin-bottom: 14px;
+}
+.privacy-container ul {
+  margin: 10px 0 18px 24px;
+  padding-left: 20px;
+}
+.privacy-container li {
+  margin-bottom: 6px;
+}
+.privacy-container a { color: #0066cc; }
+.last-updated {
+  color: #777;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+footer { text-align: center; padding: 20px; font-size: .9rem; color: #666; }
+</style>
 </head><body>
-<h1>Data Deletion Instructions</h1>
-<p>If you want us to delete information you provided, email <a href="mailto:contact@nospin.media">contact@nospin.media</a> with subject “Data Deletion”. Include any identifying details so we can locate and delete your data.</p>
-<footer class="nsm-site-footer" style="text-align:center;padding:1.4rem 1rem 1.8rem;font-size:.8rem;color:#666;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><style>.nsm-footer-links{margin:.6rem auto;font-size:.8rem;line-height:1.9;text-align:center}.nsm-footer-links a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}</style><nav class="nsm-footer-links" aria-label="About No Spin Media"><a href="/about.html">About</a> · <a href="/editorial-standards.html">Editorial Standards</a> · <a href="/ai.html">AI Transparency</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav></footer>
+<div id="site-header"></div>
+<div class="privacy-container">
+<h1>Data Deletion</h1>
+<p class="last-updated">Last Updated: January 1, 2027</p>
+<h2>How to Delete Your Account</h2>
+<p>Sign in on your <a href="https://nospin.media/account/">account page</a> and choose <strong>Delete my account</strong>. If you last signed in more than a few minutes ago, we ask you to confirm with Google first. Deletion is permanent.</p>
+<h2>What Is Removed Right Away</h2>
+<ul>
+  <li>your email address, Google profile details and sign-in records;</li>
+  <li>your handle and picture choice;</li>
+  <li>your settings;</li>
+  <li>your newsletter choices and the record of when you made them.</li>
+</ul>
+<p>Your handle then becomes available for someone else to choose.</p>
+<h2>What Lasts a Little Longer</h2>
+<p>Backup copies and technical logs held by our database provider, Supabase, last a little longer and then expire. Supabase's standard period for our plan is 7 days. The logs can include your email address and IP address.</p>
+<h2>What Is Not Connected to Your Account</h2>
+<p>Story reactions are made without an account, so deleting your account does not remove them. You can remove a reaction on the story itself, in the browser you used. Deleting your No Spin Media account does not change your Google account.</p>
+<h2>Comments, Votes and Other Contributions</h2>
+<p>Comments, polls and discussions are not available yet. When they open, deleting your account will work this way:</p>
+<ul>
+  <li><strong>Your comments and replies stay,</strong> so that discussions still make sense. Your handle is replaced with "Former member", and your picture and public profile are removed.</li>
+  <li><strong>The words you wrote do not change.</strong> If a comment contains something personal, it will still be there. Ask us to remove it before you delete your account, because afterwards we may not be able to tell which comments were yours.</li>
+  <li><strong>Poll votes:</strong> the record of how you voted is deleted. The poll's totals stay the same and do not identify you.</li>
+  <li><strong>Moderation still applies.</strong> We may remove comments that break our <a href="https://nospin.media/terms.html">community rules</a>, before or after an account is deleted.</li>
+</ul>
+<p>We will update this page before those features open if anything changes.</p>
+<h2>If You Started but Did Not Finish Signing Up</h2>
+<p>Choose <strong>Cancel and remove my sign-in</strong> to delete it right away. Otherwise we delete it after about 7 days.</p>
+<h2>Anything Else</h2>
+<p>To delete other information you gave us, or if you can't sign in, email <a href="mailto:contact@nospin.media">contact@nospin.media</a> with the subject “Data Deletion”. Include enough detail for us to find it.</p>
+</div>
+<footer class="nsm-site-footer" style="text-align:center;padding:1.4rem 1rem 1.8rem;font-size:.8rem;color:#666;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif"><style>.nsm-footer-links{margin:.6rem auto;font-size:.8rem;line-height:1.9;text-align:center}.nsm-footer-links a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}</style><nav class="nsm-footer-links" aria-label="About No Spin Media"><a href="https://nospin.media/about.html">About</a> · <a href="https://nospin.media/editorial-standards.html">Editorial Standards</a> · <a href="https://nospin.media/ai.html">AI Transparency</a> · <a href="https://nospin.media/corrections.html">Corrections</a> · <a href="https://nospin.media/contact.html">Contact</a> · <a href="https://nospin.media/privacy.html">Privacy</a> · <a href="https://nospin.media/terms.html">Terms</a></nav></footer>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  fetch('/header.html').then(function(r){return r.text()}).then(function(h){ document.getElementById('site-header').innerHTML = h;
+    var b=document.getElementById('hamburger'),n=document.getElementById('mobile-nav'); if(b&&n) b.onclick=function(){n.classList.toggle('open')}; }).catch(function(){});
+});
+</script>
 </body></html>

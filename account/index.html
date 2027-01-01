@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com; frame-src https://accounts.google.com/gsi/; connect-src 'self' https://accounts.google.com/gsi/ https://dckmflnbprhmaqysuued.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Your Account | No Spin Media</title>
+<meta name="description" content="Sign in to your No Spin Media account.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/images/NSM-Logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#080b26;--panel:#101548;--panel2:#171c55;--line:#2a2f6b;--edge:#8d8be0;--teal:#43e6ee;--text:#dcdcfa;--soft:#b9bbe6;--bad:#ff9d96;--good:#7ff0c0;--font-b:'DM Sans','Segoe UI',Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:var(--font-b);background:var(--navy);color:var(--text);padding-top:70px;line-height:1.6;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+[hidden]{display:none!important}
+main{flex:1;display:flex;flex-direction:column}
+main h1{font-weight:800;letter-spacing:-.03em;line-height:1.05;color:#fff;margin:0 0 .8rem;overflow-wrap:anywhere}
+main h2{font-size:1.3rem;font-weight:700;letter-spacing:-.01em;line-height:1.25;color:#fff;margin:0 0 .4rem}
+main p{margin:0 0 1rem}
+main a{color:var(--teal)}
+.small{font-size:.92rem;color:var(--soft)}
+/* sign-in and first-time screens: the Pulse gradient fills the page */
+.hero{flex:1;background:linear-gradient(180deg,#101548 0%,#37277f 58%,#7a3f96 100%);border-bottom:3px solid var(--teal);display:grid;align-items:center}
+.hero-in{width:100%;max-width:1080px;margin:0 auto;padding:3.5rem 1rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:3rem 4.5rem;align-items:center}
+.hero h1{font-size:clamp(2.5rem,1.6rem + 3.9vw,4.4rem)}
+.hero h1 span{display:block;color:var(--teal);font-style:italic}
+.lead{font-size:1.25rem;font-weight:600;line-height:1.4;color:#fff;max-width:32ch}
+.perks{list-style:none;margin:1.6rem 0 0;padding:0;max-width:44ch}
+.perks li{padding:.7rem 0;border-top:1px solid rgba(220,220,250,.28)}
+.perks b{color:#fff}
+.card{background:var(--navy);border-radius:16px;padding:2rem 1.75rem;box-shadow:0 18px 50px rgba(4,6,30,.5)}
+.card h2{font-size:1.5rem}
+.narrow{grid-template-columns:minmax(0,520px);justify-content:center}
+.narrow h1{font-size:clamp(1.9rem,1.5rem + 1.6vw,2.6rem)}
+/* dashboard */
+.dash{width:100%;max-width:1080px;margin:0 auto;padding:2.25rem 1rem 3rem;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:1.5rem;align-items:start}
+.me{border-radius:16px;overflow:hidden;background:var(--panel)}
+.me .band{height:92px;background:linear-gradient(100deg,#101548,#37277f 50%,#7a3f96);border-bottom:3px solid var(--teal)}
+.me .body{padding:0 1.5rem 1.5rem}
+.me h1{font-size:1.7rem;margin:.8rem 0 .2rem}
+.me p{margin:0 0 .25rem;overflow-wrap:anywhere}
+.pic{width:88px;height:88px;border-radius:50%;margin-top:-46px;position:relative;border:4px solid var(--panel);background:var(--teal);color:var(--navy);display:grid;place-items:center;font:800 2.2rem var(--font-b);overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.me .btns{flex-direction:column}.me .btns button{width:100%}
+.stack{display:grid;gap:1.5rem;min-width:0}
+.part{background:var(--panel);border-radius:16px;padding:1.5rem 1.6rem}
+label.f{display:block;font-weight:700;color:#fff;margin:0 0 .35rem}
+input[type=text]{font:inherit;width:100%;max-width:360px;min-height:46px;padding:.6rem .8rem;border:2px solid var(--edge);border-radius:8px;background:var(--navy);color:#fff}
+input[type=text]:disabled{opacity:.6}
+.check{display:flex;gap:.7rem;align-items:flex-start;margin:0 0 .9rem;cursor:pointer}
+.check input{width:22px;height:22px;margin:.1rem 0 0;flex:none;accent-color:var(--teal)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.9rem 0;cursor:pointer;border-top:1px solid var(--line)}
+.row b{display:block;color:#fff;font-weight:600}
+.switch{appearance:none;-webkit-appearance:none;width:52px;height:30px;border-radius:99px;background:var(--navy);border:2px solid var(--edge);position:relative;flex:none;cursor:pointer;margin:0;transition:background .15s}
+.switch::after{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;border-radius:50%;background:var(--edge);transition:transform .15s}
+.switch:checked{background:var(--teal);border-color:var(--teal)}
+.switch:checked::after{transform:translateX(22px);background:var(--navy)}
+.switch:disabled{opacity:.5;cursor:default}
+button.b{font:700 .98rem var(--font-b);min-height:46px;padding:.55rem 1.2rem;border-radius:8px;border:2px solid var(--edge);background:transparent;color:#fff;cursor:pointer}
+button.b:hover{border-color:#fff}
+button.b.main{background:var(--teal);border-color:var(--teal);color:var(--navy)}
+button.b.bad{color:var(--bad);border-color:var(--bad)}
+button.b.bad.main{background:var(--bad);color:var(--navy)}
+button.b:disabled{opacity:.55;cursor:default}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.msg{margin:.7rem 0 0!important;font-weight:600}.msg:empty{display:none}
+.msg.bad{color:var(--bad)}.msg.good{color:var(--good)}
+.note{background:var(--panel2);border-radius:8px;padding:.8rem 1rem;color:#fff}
+.dash>.note{grid-column:1/-1;margin:0}
+.gbtn{min-height:44px;margin:1.2rem 0;color-scheme:light}
+.plain{max-width:1080px;width:100%;margin:0 auto;padding:3rem 1rem}
+footer{width:100%;max-width:900px;margin:1rem auto 2rem;padding:1rem 1rem 0;text-align:center;font-size:.8rem;line-height:1.9;color:#a5a8d6}
+footer a{color:#c9cdf0}
+@media(max-width:800px){.hero-in{grid-template-columns:minmax(0,1fr);padding:2rem 1rem 2.5rem;gap:1.8rem}.dash{grid-template-columns:minmax(0,1fr);padding-top:1rem;gap:1rem}.card{padding:1.5rem 1.25rem}.part{padding:1.3rem 1.2rem}}
+@media(prefers-reduced-motion:reduce){.switch,.switch::after{transition:none}}
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<noscript><div class="plain"><h1>Your account</h1><p>Turn on JavaScript to sign in.</p></div></noscript>
+
+<div id="v-wait" class="plain" role="status"><p>Loading…</p></div>
+
+<div id="v-error" class="plain" hidden><h1>Your account</h1><p id="error-text" role="alert"></p><button class="b" id="retry">Try again</button></div>
+
+<div id="v-out" class="hero" hidden><div class="hero-in">
+<div>
+<h1>Your account, <span>your handle.</span></h1>
+<p class="lead">The news stays free to read, with or without an account.</p>
+<ul class="perks">
+<li><b>Choose your handle.</b> It's the only name others see, unless you add your Google picture.</li>
+<li><b>Pick your newsletters.</b> All are off until you turn them on.</li>
+<li><b>Leave anytime.</b> You can delete your account yourself.</li>
+</ul>
+</div>
+<div class="card">
+<h2>Sign in or join</h2>
+<p class="small" style="margin:0">New here? The same button creates your account.</p>
+<p class="note" id="closed" style="margin:1rem 0 0" hidden>New registrations aren't open yet. Existing members can sign in.</p>
+<p class="note" id="inapp" style="margin:1rem 0 0" hidden>Google sign-in may not work inside this app. Open this page in Safari or Chrome instead.</p>
+<div class="gbtn" id="g-in"></div>
+<p class="msg" id="m-out" role="status" style="margin:0 0 1rem!important"></p>
+<p class="small" style="margin:0">We use Google only to sign you in. We can't see your Gmail, contacts or files. Read our <a href="https://nospin.media/privacy.html">Privacy Policy</a> and <a href="https://nospin.media/terms.html">Terms</a>.</p>
+</div>
+</div></div>
+
+<div id="v-new" class="hero" hidden><div class="hero-in narrow"><form class="card" id="f-new" novalidate>
+<h1>Choose your handle</h1>
+<p>Signed in with Google as <b id="new-email" style="overflow-wrap:anywhere"></b></p>
+<p><label class="f" for="new-name">Handle</label>
+<input type="text" id="new-name" maxlength="20" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="new-help">
+<span class="small" id="new-help" style="display:block;margin-top:.35rem">3 to 20 letters, numbers or underscores, starting with a letter. Others may see it, so don't use your real name unless you want to.</span></p>
+<label class="check"><input type="checkbox" id="new-age"><span>I confirm that I am 18 or older.</span></label>
+<label class="check"><input type="checkbox" id="new-terms"><span>I agree to the <a href="https://nospin.media/terms.html" target="_blank" rel="noopener">Terms of Service</a> and have read the <a href="https://nospin.media/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+<p class="msg" id="m-new" role="status"></p>
+<div class="btns"><button class="b main" id="new-go">Create account</button><button class="b" type="button" id="new-cancel">Cancel and remove my sign-in</button></div>
+</form></div></div>
+
+<div id="v-in" class="dash" hidden>
+<p class="note" id="suspended" hidden>This account is suspended. You can still turn off newsletters, sign out or delete it. To appeal, email <a href="mailto:contact@nospin.media">contact@nospin.media</a>.</p>
+<section class="me" aria-label="Your profile"><div class="band"></div><div class="body">
+<div class="pic" id="pic" aria-hidden="true"></div>
+<h1 id="name"></h1>
+<p class="small" id="since"></p>
+<p class="small"><span id="email"></span><br>Only you can see your email.</p>
+<div class="btns"><button class="b main" id="edit" aria-expanded="false" aria-controls="p-profile">Edit profile</button><button class="b" id="out">Sign out</button></div>
+</div></section>
+<div class="stack">
+<section class="part" id="p-profile" hidden><h2 id="edit-h" tabindex="-1" style="outline:0">Edit profile</h2>
+<form id="f-name" novalidate style="margin:1rem 0 1.4rem"><label class="f" for="name-in">Handle</label>
+<input type="text" id="name-in" maxlength="20" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="name-help">
+<p class="small" id="name-help" style="margin:.35rem 0 0"></p>
+<div class="btns" style="margin-top:.7rem"><button class="b" id="name-go">Save handle</button></div></form>
+<label class="row"><span><b>Use my Google picture</b><span class="small">Others may see it. Off shows your handle's first letter.</span></span><input type="checkbox" class="switch" role="switch" id="pic-on"></label>
+<p class="msg" id="m-prof" role="status"></p>
+<div class="btns"><button class="b" id="edit-done">Done</button></div></section>
+
+<section class="part"><h2>Newsletters</h2>
+<p class="small">All are off until you turn them on. We haven't started sending them yet. Your choices will apply when we do.</p>
+<div id="news"></div><p class="msg" id="m-news" role="status"></p></section>
+
+<section class="part"><h2>Delete account</h2>
+<p class="small">Permanently removes your sign-in, handle, settings and newsletter choices. It can't be undone. <a href="https://nospin.media/data-deletion.html">What gets deleted</a></p>
+<button class="b bad" id="del">Delete my account…</button>
+<div id="del-box" hidden>
+<div id="del-re" hidden><p>To protect your account, confirm it's you first.</p><div class="gbtn" id="g-del"></div></div>
+<div id="del-sure" hidden><p><b>Delete this account permanently?</b></p></div>
+<div class="btns"><button class="b bad main" id="del-go" hidden>Yes, delete it</button><button class="b" id="del-no">Keep my account</button></div>
+</div><p class="msg" id="m-del" role="status"></p></section>
+</div>
+</div>
+</main>
+<footer><nav aria-label="About No Spin Media"><a href="https://nospin.media/about.html">About</a> · <a href="https://nospin.media/editorial-standards.html">Editorial Standards</a> · <a href="https://nospin.media/ai.html">AI Transparency</a> · <a href="https://nospin.media/corrections.html">Corrections</a> · <a href="https://nospin.media/contact.html">Contact</a> · <a href="https://nospin.media/privacy.html">Privacy</a> · <a href="https://nospin.media/terms.html">Terms</a></nav>&copy; <span id="yr">2027</span> 🧭 No Spin Media. Independent. Truth-focused.</footer>
+<script src="supabase.js"></script>
+<script src="account.js"></script>
+</body>
+</html>

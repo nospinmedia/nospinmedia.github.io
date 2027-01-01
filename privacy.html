@@ -58,13 +58,37 @@ footer { text-align: center; padding: 20px; font-size: .9rem; color: #666; }
 <div class="privacy-container">
 
 <h1>Privacy Policy</h1>
-<p class="last-updated">Last Updated: November 2, 2026</p>
+<p class="last-updated">Last Updated: January 1, 2027</p>
 
 <p>🧭 No Spin Media (nospin.media) publishes news, explainers and community features. This policy explains what information is collected when you use the site, how advertising and analytics cookies are used, and the choices you have.</p>
 
 <h2>Information We Collect</h2>
-<p>You can read 🧭 No Spin Media without creating an account or giving us personal information.</p>
+<p>You can read 🧭 No Spin Media without creating an account. Accounts are optional.</p>
 <p>If you contact us by email or through a form on the site (for example, a correction request or a story idea), we receive the information you choose to send, such as your name, email address and message. We use it only to respond and to improve our coverage, and we do not sell it.</p>
+
+<h2>Accounts</h2>
+<p>You must be 18 or older to create an account. We ask you to confirm this when you register. We rely on your answer and do not independently verify your age.</p>
+<p>You sign in with Google. We do not receive your Google password, and we do not ask for access to your Gmail, contacts or files. If you create an account, we store:</p>
+<ul>
+  <li>your email address and the basic profile Google sends, such as your name, your picture's address and a permanent Google ID;</li>
+  <li>the handle you choose, and your Google picture if you turn it on;</li>
+  <li>your settings, the date you joined, your account status, and when you accepted our terms and confirmed your age;</li>
+  <li>for each browser you are signed in on, the time, your network (IP) address and the browser type. This record is removed when you sign out of that browser or delete your account. If you clear your browser without signing out, it stays until you delete your account.</li>
+</ul>
+<p>Your email address and real name are not shown publicly. Your handle, and your picture if you turn it on, may be shown to others if you take part in community features.</p>
+<p>If you sign in with Google but do not finish creating an account, we delete that sign-in after about 7 days.</p>
+
+<h2>Newsletters</h2>
+<p>Newsletters are optional and off until you turn them on. Creating an account does not subscribe you to anything, and each newsletter can be turned on or off separately. We keep a record of when you subscribed or unsubscribed, to show that we have your permission. That record is deleted with your account.</p>
+
+<h2>Companies That Help Us</h2>
+<p>Supabase stores our accounts and reactions. Google handles sign-in, and its sign-in button loads from Google when you open the account page. We do not sell your account information.</p>
+
+<h2>Deleting Your Account</h2>
+<p>You can delete your account at any time from your <a href="https://nospin.media/account/">account page</a>. This removes your sign-in, profile, settings, newsletter choices, subscription records and sign-in records from our live database right away. It does not affect your Google account.</p>
+<p>Backup copies and technical logs held by our database provider, Supabase, last a little longer and then expire. Supabase's standard period for our plan is 7 days. Those logs can include your email address and IP address.</p>
+<p>Story reactions are not connected to accounts, so deleting your account does not remove them. You can remove a reaction on the story itself, in the browser you used.</p>
+<p>Comments, polls and discussions are not available yet. When they open, comments you posted will stay after you delete your account, shown as written by "Former member" and without your handle, picture or profile. Your individual poll votes will be deleted, but the totals will not change. See our <a href="https://nospin.media/data-deletion.html">data deletion page</a> for details.</p>
 
 <h2>Advertising</h2>
 <p>🧭 No Spin Media uses Google AdSense to display advertising. Advertising helps pay for running the site.</p>
@@ -98,24 +122,29 @@ footer { text-align: center; padding: 20px; font-size: .9rem; color: #666; }
 <p>🧭 No Spin Media uses your browser's local storage for site features, for example:</p>
 <ul>
   <li>remembering which reaction you selected on a story, so the same browser is not counted twice;</li>
+  <li>keeping you signed in, if you have an account. Signing out removes this;</li>
   <li>temporarily storing lists of recent stories and explainers so pages load faster.</li>
 </ul>
-<p>Reaction counts are stored as anonymous totals per story. These features do not create user accounts and are not used to identify individual visitors. You can clear this data at any time through your browser settings.</p>
+<p><strong>Story reactions.</strong> When you react to a story, your browser creates a random code and keeps it in local storage. We convert that code with a secret key and store the result with the story, the reaction you chose and the time. This lets us count each browser once per story, and lets you change or remove your reaction. If you remove a reaction, we delete its record. Otherwise we keep it while the reaction counts.</p>
+<p>To limit automated voting, we convert your network (IP) address the same way and store the result with the story, the converted browser code and the time. We delete this after about 24 hours. Our reaction system does not store the IP address itself.</p>
+<p>These converted codes are pseudonymous, not fully anonymous. They do not contain your name, email address or IP address, but the same browser or network produces the same code, so we can tell that reactions came from the same source. We use them only to count reactions and prevent abuse, not for advertising or to identify you.</p>
+<p>You can clear the browser code at any time in your browser settings. We then can no longer match you to earlier reactions, so you will not be able to remove them.</p>
+<p><strong>Server logs.</strong> Like most websites, the companies that host our pages and database keep their own technical logs, which can include IP addresses. Our database provider, Supabase, also logs account sign-ins, which can include the email address. Supabase's standard period for keeping these logs on our plan is 7 days.</p>
 
 <h2>Embedded Content and Links to Other Sites</h2>
 <p>Some pages include content from other services, such as YouTube videos and podcast players, and articles link to the news organizations and official sources we used. Embedded services may set their own cookies when you view or play their content. Links also lead to sites such as Reddit, Facebook, Bluesky and other publishers. These services operate independently under their own privacy policies.</p>
 
 <h2>AI-Assisted Content</h2>
-<p>Some content published by 🧭 No Spin Media is prepared with the assistance of artificial intelligence. See our <a href="ai.html">AI Transparency</a> page and <a href="editorial-standards.html">Editorial Standards</a> for how our content is produced and reviewed.</p>
+<p>Some content published by 🧭 No Spin Media is prepared with the assistance of artificial intelligence. See our <a href="https://nospin.media/ai.html">AI Transparency</a> page and <a href="https://nospin.media/editorial-standards.html">Editorial Standards</a> for how our content is produced and reviewed.</p>
 
 <h2>Children's Privacy</h2>
 <p>🧭 No Spin Media is intended for a general audience and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
 
 <h2>Data Security and Retention</h2>
-<p>We take reasonable measures to protect information sent to us. However, no internet transmission or storage system can be guaranteed to be completely secure. We keep messages you send only as long as needed to respond and to maintain a record of corrections.</p>
+<p>We take reasonable measures to protect information sent to us. However, no internet transmission or storage system can be guaranteed to be completely secure. We keep account information until you delete your account. Comments, once available, are kept as described in Deleting Your Account. We keep messages you send only as long as needed to respond and to maintain a record of corrections.</p>
 
 <h2>Your Requests</h2>
-<p>To ask about, or request deletion of, information you have sent us, see our <a href="data-deletion.html">data deletion instructions</a> or email us at the address below.</p>
+<p>You can delete an account yourself from your <a href="https://nospin.media/account/">account page</a>. To ask about, or request deletion of, other information, see our <a href="https://nospin.media/data-deletion.html">data deletion instructions</a> or email us at the address below.</p>
 
 <h2>Contact</h2>
 <p>Questions regarding this Privacy Policy may be directed to:<br>
@@ -126,8 +155,8 @@ footer { text-align: center; padding: 20px; font-size: .9rem; color: #666; }
 
 </div>
 <footer>
-&copy; 2026 🧭 No Spin Media. Independent. Truth-focused.<br>
-<style>.nsm-footer-links{margin:.6rem auto;font-size:.8rem;line-height:1.9;text-align:center}.nsm-footer-links a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}</style><nav class="nsm-footer-links" aria-label="About No Spin Media"><a href="/about.html">About</a> · <a href="/editorial-standards.html">Editorial Standards</a> · <a href="/ai.html">AI Transparency</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav>
+&copy; 2027 🧭 No Spin Media. Independent. Truth-focused.<br>
+<style>.nsm-footer-links{margin:.6rem auto;font-size:.8rem;line-height:1.9;text-align:center}.nsm-footer-links a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}</style><nav class="nsm-footer-links" aria-label="About No Spin Media"><a href="https://nospin.media/about.html">About</a> · <a href="https://nospin.media/editorial-standards.html">Editorial Standards</a> · <a href="https://nospin.media/ai.html">AI Transparency</a> · <a href="https://nospin.media/corrections.html">Corrections</a> · <a href="https://nospin.media/contact.html">Contact</a> · <a href="https://nospin.media/privacy.html">Privacy</a> · <a href="https://nospin.media/terms.html">Terms</a></nav>
 </footer>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
