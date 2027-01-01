@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20270101051237001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T10:16:07-05:00</news:publication_date>
+      <news:title>Virginia becomes fifth state to declare emergency over escalating cyberattacks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20270101045423001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T11:46:35-05:00</news:publication_date>
       <news:title>Nor&#x27;easter leaves at least six dead as hundreds of thousands remain without power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261230051000001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T10:16:14-05:00</news:publication_date>
-      <news:title>Trump reports diplomatic talks with Cuba as Havana denies discussions</news:title>
     </news:news>
   </url>
 </urlset>
