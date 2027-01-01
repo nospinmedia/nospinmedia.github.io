@@ -137,7 +137,7 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 <div class="m-eyebrow"><span class="k">Short</span><span>·</span><time datetime="2027-01-01T11:16:45Z">January 1, 2027</time><span>·</span><span>2:50</span></div>
 <h1 class="m-title">No Spin Media Daily News Update — Friday, January 1, 2027</h1>
 <div class="m-player" style="aspect-ratio:1000/1775;max-width:min(100%,calc(78vh*1000/1775))"><iframe src="https://www.youtube-nocookie.com/embed/KUPsuIzeldM?rel=0" title="No Spin Media Daily News Update — Friday, January 1, 2027" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/shorts/KUPsuIzeldM" target="_blank" rel="noopener">Watch on YouTube</a><a class="m-btn" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="m-btn" href="/listen/">Daily Brief podcast</a></div>
+<div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/shorts/KUPsuIzeldM" target="_blank" rel="noopener">Watch on YouTube</a><button type="button" class="m-btn" data-copy="https://nospin.media/watch/KUPsuIzeldM/?play=1" aria-live="polite">Copy link</button><a class="m-btn" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="m-btn" href="/listen/">Daily Brief podcast</a></div>
 <div class="m-desc"><p>Start the new year informed with Kora and your No Spin Media Daily News Update for Friday, January 1, 2027. From severe weather and ongoing rescue operations to cybersecurity emergencies and international trade tensions, here&#x27;s what you need to know today.</p>
 <p>Today&#x27;s major stories include:</p>
 <p>🌪️ California tornado, flooding and Rose Parade postponement.<br>
@@ -149,8 +149,24 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 <p>🌐 <a href="https://nospin.media" rel="noopener nofollow" target="_blank">https://nospin.media</a></p>
 <p>No Spin Media — Independent news. Facts first. No spin.</p></div>
 
-<nav class="m-pager"><a class="prev" href="/watch/ptVWtQg9XLg/">← Snapchat Settlement Could Bring New Protections for Teens</a></nav>
+<nav class="m-pager"><a class="prev" href="/watch/ptVWtQg9XLg/">← Snapchat Settlement Could Bring New Protections for Teens</a><a class="next" href="/watch/_Cgg1gjTuhM/">Too young to buy cigarettes at 50? →</a></nav>
 </main>
+<script>
+(function(){if(new URLSearchParams(location.search).get('play')!=='1')return;
+ var f=document.querySelector('.m-player iframe');if(f)f.src+='&autoplay=1&mute=1&playsinline=1';})();
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('[data-copy]');if(!b)return;
+ var u=b.getAttribute('data-copy');
+ function done(ok){if(!ok){window.prompt('Copy this link:',u);return}
+  b.textContent='Link copied';setTimeout(function(){b.textContent='Copy link'},2000)}
+ function old(){var t=document.createElement('textarea');t.value=u;t.readOnly=true;t.style.cssText='position:fixed;top:0;opacity:0';
+  document.body.appendChild(t);t.select();t.setSelectionRange(0,u.length);var ok=false;
+  try{ok=document.execCommand('copy')}catch(x){}t.remove();done(ok)}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(u).then(function(){done(true)},old);else old();
+});
+</script>
 <footer style="max-width:900px;margin:2.5rem auto 2rem;padding:1rem 1rem 0;border-top:1px solid #ddd;text-align:center;font-size:.8rem;line-height:1.9;color:#666">
 <nav aria-label="About No Spin Media"><a href="/about.html">About</a> · <a href="/editorial-standards.html">Editorial Standards</a> · <a href="/ai.html">AI Transparency</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav>
 &copy; 2026 🧭 No Spin Media. Independent. Truth-focused.

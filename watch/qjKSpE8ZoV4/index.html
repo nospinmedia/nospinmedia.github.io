@@ -137,7 +137,7 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 <div class="m-eyebrow"><span class="k">Short</span><span>·</span><time datetime="2026-09-28T10:04:01Z">September 28, 2026</time><span>·</span><span>2:42</span></div>
 <h1 class="m-title">Monday News Update — Iran Talks, U.K. Arrests, South Africa Shootings &amp; Maine Senate Race</h1>
 <div class="m-player" style="aspect-ratio:1000/1366;max-width:min(100%,calc(78vh*1000/1366))"><iframe src="https://www.youtube-nocookie.com/embed/qjKSpE8ZoV4?rel=0" title="Monday News Update — Iran Talks, U.K. Arrests, South Africa Shootings &amp; Maine Senate Race" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/shorts/qjKSpE8ZoV4" target="_blank" rel="noopener">Watch on YouTube</a><a class="m-btn" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="m-btn" href="/listen/">Daily Brief podcast</a></div>
+<div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/shorts/qjKSpE8ZoV4" target="_blank" rel="noopener">Watch on YouTube</a><button type="button" class="m-btn" data-copy="https://nospin.media/watch/qjKSpE8ZoV4/?play=1" aria-live="polite">Copy link</button><a class="m-btn" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="m-btn" href="/listen/">Daily Brief podcast</a></div>
 <div class="m-desc"><p>Monday’s news update from No Spin Media covers the major stories developing today, September 28, 2026.</p>
 <p>President Trump says new talks with Iran could begin this week after rejecting Tehran’s latest proposal involving the Strait of Hormuz. Five people have been arrested near a U.K. air base used in strikes against Iran. In South Africa, police are searching for gunmen after two mass shootings left 27 people dead.</p>
 <p>In the U.S., Sen. Susan Collins faces renewed scrutiny over her Supreme Court confirmation votes as abortion becomes a major issue in her Maine reelection campaign. Trump has also met with Anthropic CEO Dario Amodei amid an intensifying debate over AI safety and development.</p>
@@ -146,6 +146,22 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 
 <nav class="m-pager"><a class="prev" href="/watch/WHcQ1oyJxNU/">← Sunday News: Democrats Plan Trump Investigations, Nor’easter &amp; Supreme Court | Sept. 27</a><a class="next" href="/watch/Kof2a0omsKg/">Tuesday Morning News — September 29, 2026 | Hurricane Polo, Iran &amp; U.S. Marines →</a></nav>
 </main>
+<script>
+(function(){if(new URLSearchParams(location.search).get('play')!=='1')return;
+ var f=document.querySelector('.m-player iframe');if(f)f.src+='&autoplay=1&mute=1&playsinline=1';})();
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('[data-copy]');if(!b)return;
+ var u=b.getAttribute('data-copy');
+ function done(ok){if(!ok){window.prompt('Copy this link:',u);return}
+  b.textContent='Link copied';setTimeout(function(){b.textContent='Copy link'},2000)}
+ function old(){var t=document.createElement('textarea');t.value=u;t.readOnly=true;t.style.cssText='position:fixed;top:0;opacity:0';
+  document.body.appendChild(t);t.select();t.setSelectionRange(0,u.length);var ok=false;
+  try{ok=document.execCommand('copy')}catch(x){}t.remove();done(ok)}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(u).then(function(){done(true)},old);else old();
+});
+</script>
 <footer style="max-width:900px;margin:2.5rem auto 2rem;padding:1rem 1rem 0;border-top:1px solid #ddd;text-align:center;font-size:.8rem;line-height:1.9;color:#666">
 <nav aria-label="About No Spin Media"><a href="/about.html">About</a> · <a href="/editorial-standards.html">Editorial Standards</a> · <a href="/ai.html">AI Transparency</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav>
 &copy; 2026 🧭 No Spin Media. Independent. Truth-focused.

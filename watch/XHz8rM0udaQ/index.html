@@ -137,7 +137,7 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 <div class="m-eyebrow"><span class="k">Short</span><span>·</span><time datetime="2026-10-23T10:08:40Z">October 23, 2026</time><span>·</span><span>2:29</span></div>
 <h1 class="m-title">No Spin Media Daily News Update — Friday, October 23, 2026</h1>
 <div class="m-player" style="aspect-ratio:1000/1778;max-width:min(100%,calc(78vh*1000/1778))"><iframe src="https://www.youtube-nocookie.com/embed/XHz8rM0udaQ?rel=0" title="No Spin Media Daily News Update — Friday, October 23, 2026" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-<div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/shorts/XHz8rM0udaQ" target="_blank" rel="noopener">Watch on YouTube</a><a class="m-btn" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="m-btn" href="/listen/">Daily Brief podcast</a></div>
+<div class="m-actions"><a class="m-btn primary" href="https://www.youtube.com/shorts/XHz8rM0udaQ" target="_blank" rel="noopener">Watch on YouTube</a><button type="button" class="m-btn" data-copy="https://nospin.media/watch/XHz8rM0udaQ/?play=1" aria-live="polite">Copy link</button><a class="m-btn" href="https://www.youtube.com/@NoSpin_Media?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a><a class="m-btn" href="/listen/">Daily Brief podcast</a></div>
 <div class="m-desc"><p>Russia launches a major missile attack on Ukraine as Kyiv sends hundreds of drones toward Moscow and both sides discuss restarting peace talks. President Trump says Elon Musk restored Ukraine&#x27;s Starlink access, although Ukrainian officials say some restrictions remain.</p>
 <p>Also in today&#x27;s update, Iran reports attacks on seven oil tankers in the Strait of Hormuz as President Trump disputes Tehran&#x27;s account. In Tibet, a powerful magnitude 7 earthquake has killed at least 16 people and forced thousands from their homes.</p>
 <p>Get the latest national news, New England coverage, and continuing updates at:</p>
@@ -146,6 +146,22 @@ ul.m-eps p{margin:.25rem 0 0;color:var(--muted);font-size:.92rem}
 
 <nav class="m-pager"><a class="prev" href="/watch/RxlbXDtF9z4/">← No Spin Media Daily News Update — Thursday, October 22, 2026</a><a class="next" href="/watch/oFCsjDuM8Jo/">No Spin Media Daily News Update — Saturday, October 24, 2026 →</a></nav>
 </main>
+<script>
+(function(){if(new URLSearchParams(location.search).get('play')!=='1')return;
+ var f=document.querySelector('.m-player iframe');if(f)f.src+='&autoplay=1&mute=1&playsinline=1';})();
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('[data-copy]');if(!b)return;
+ var u=b.getAttribute('data-copy');
+ function done(ok){if(!ok){window.prompt('Copy this link:',u);return}
+  b.textContent='Link copied';setTimeout(function(){b.textContent='Copy link'},2000)}
+ function old(){var t=document.createElement('textarea');t.value=u;t.readOnly=true;t.style.cssText='position:fixed;top:0;opacity:0';
+  document.body.appendChild(t);t.select();t.setSelectionRange(0,u.length);var ok=false;
+  try{ok=document.execCommand('copy')}catch(x){}t.remove();done(ok)}
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(u).then(function(){done(true)},old);else old();
+});
+</script>
 <footer style="max-width:900px;margin:2.5rem auto 2rem;padding:1rem 1rem 0;border-top:1px solid #ddd;text-align:center;font-size:.8rem;line-height:1.9;color:#666">
 <nav aria-label="About No Spin Media"><a href="/about.html">About</a> · <a href="/editorial-standards.html">Editorial Standards</a> · <a href="/ai.html">AI Transparency</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav>
 &copy; 2026 🧭 No Spin Media. Independent. Truth-focused.
