@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20270101053106001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T06:15:59-05:00</news:publication_date>
+      <news:title>Tornado strikes Altadena with estimated 80 mph winds as California storm intensifies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20261231051600001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T08:45:14-05:00</news:publication_date>
       <news:title>Some Massachusetts and New Hampshire residents could enter New Year without electricity following nor&#x27;easter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261230051600001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T06:16:24-05:00</news:publication_date>
-      <news:title>California faces widespread flooding and up to 12 feet of mountain snow as powerful storms move through</news:title>
     </news:news>
   </url>
 </urlset>
