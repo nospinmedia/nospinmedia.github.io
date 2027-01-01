@@ -114,25 +114,6 @@ body{font-family:var(--font-b);background:var(--bg);color:var(--text);padding-to
 .reddit-comment-link:hover{background:#FFF4F0!important;border-color:#FFCDB8!important;}
 .reddit-comment-link:hover .reaction-count{color:#FF4500!important;}
 .reaction-grid-divider{width:1px;height:28px;background:var(--border);margin:0 4px;display:inline-block;vertical-align:middle;}
-#reddit-admin-panel{display:none;position:fixed;bottom:24px;right:24px;z-index:9000;width:300px;background:var(--surface);border:1.5px solid #d0d0cc;border-radius:var(--r);box-shadow:0 8px 32px rgba(0,0,0,.18);padding:14px 16px 16px;font-family:var(--font-b)}
-#reddit-admin-panel.open{display:block}
-.radmin-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.radmin-title{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--dimmed)}
-.radmin-close{background:none;border:none;cursor:pointer;font-size:1rem;color:var(--dimmed);line-height:1;padding:2px 4px;border-radius:4px}
-.radmin-close:hover{background:var(--surface2);color:var(--text)}
-.radmin-label{font-size:.75rem;font-weight:600;color:var(--muted);margin-bottom:5px;display:block}
-#reddit-paste-input{width:100%;height:72px;resize:vertical;font-family:var(--font-b);font-size:.82rem;border:1px solid var(--border);border-radius:7px;padding:8px 10px;color:var(--text);background:var(--surface2);line-height:1.5;outline:none}
-#reddit-paste-input:focus{border-color:var(--blue);background:#fff}
-.radmin-preview{margin-top:8px;font-size:.75rem;color:var(--muted);min-height:18px;padding:5px 8px;background:var(--surface2);border-radius:6px;border:1px solid var(--border)}
-.radmin-preview span{font-weight:700;color:var(--text)}
-.radmin-actions{display:flex;gap:8px;margin-top:10px;align-items:center}
-.radmin-save{flex:1;padding:7px 0;border-radius:20px;border:none;background:var(--blue);color:#fff;font-size:.82rem;font-weight:700;cursor:pointer;font-family:var(--font-b);transition:background .15s}
-.radmin-save:hover{background:#0055BB}
-.radmin-save:disabled{background:#aaa;cursor:default}
-.radmin-status{font-size:.75rem;font-weight:600;min-height:16px}
-.radmin-status.ok{color:green}
-.radmin-status.err{color:var(--red)}
-.radmin-hint{margin-top:10px;font-size:.67rem;color:#bbb;line-height:1.5;border-top:1px solid var(--border);padding-top:8px}
 .source-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--r);padding:.7rem 1.1rem;margin-bottom:.75rem;display:flex;align-items:center;gap:.6rem;font-size:.78rem;color:var(--dimmed)}
 .source-card a{color:var(--blue);text-decoration:none;font-weight:500}
 .source-card a:hover{text-decoration:underline}
@@ -210,7 +191,6 @@ footer{text-align:center;padding:1.5rem 1rem;font-size:.8rem;color:#999;border-t
   .reactions-card{padding:.75rem .9rem .8rem}
   .reaction-emoji{font-size:1.4rem}
   .reaction-btn{padding:5px 8px}
-  #reddit-admin-panel{right:12px;bottom:12px;width:calc(100vw - 24px);max-width:340px}
 }
 </style>
 
@@ -319,15 +299,18 @@ async function loadReactions(storyId){
     const data=await res.json();return(data&&data[0])?data[0]:null;
   }catch(e){return null}
 }
-async function upsertReaction(storyId,field,delta,source){
-  const cur=await loadReactions(storyId);
-  const current=cur?(cur[field]||0):0;const newVal=Math.max(0,current+delta);
-  const payload={story_id:storyId,helpful:0,thinking:0,surprised:0,concerning:0,important:0,story_page_reactions:0,summary_page_reactions:0,reddit_seed:0,reddit_comments:0};
-  if(cur)Object.assign(payload,cur);payload[field]=newVal;
-  if(source==='story')payload.story_page_reactions=Math.max(0,(payload.story_page_reactions||0)+delta);
-  const res=await fetch(SB_REACTIONS,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},body:JSON.stringify(payload)});
-  if(!res.ok)throw new Error('Supabase write failed: '+res.status);
-  return newVal;
+/* ── REACTIONS: the database counts (2027-01-01) ──
+   The page sends only which reaction this browser chose. Totals are worked out
+   by react() in Supabase; visitors can't write the totals table. */
+function nsmVisitorId(){let v=null;try{v=localStorage.getItem('nsm_visitor')}catch(e){}
+  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(v||'')){
+    const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;
+    v=Array.from(b,x=>x.toString(16).padStart(2,'0')).join('').replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,'$1-$2-$3-$4-$5');
+    localStorage.setItem('nsm_visitor',v)}
+  return v}
+async function nsmReact(storyId,key,page){
+  const res=await fetch(SB_REACTIONS.replace('story_reaction_totals','rpc/react'),{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_story:storyId,p_reaction:key,p_visitor:nsmVisitorId(),p_page:page})});
+  if(!res.ok)throw new Error('Reaction not saved: '+res.status);return res.json();
 }
 function getStoredReaction(storyId){return localStorage.getItem('reaction_'+storyId)||null}
 function setStoredReaction(storyId,key){if(key)localStorage.setItem('reaction_'+storyId,key);else localStorage.removeItem('reaction_'+storyId)}
@@ -381,8 +364,7 @@ async function handleReaction(storyId,key){
   });
   setStoredReaction(storyId,isSame?null:key);
   try{
-    if(isSame)await upsertReaction(storyId,key,-1,'story');
-    else{if(prev)await upsertReaction(storyId,prev,-1,'story');await upsertReaction(storyId,key,1,'story')}
+    await nsmReact(storyId,isSame?null:key,'story');
     const fresh=await loadReactions(storyId);
     if(fresh)updateRedditDisplay(fresh.reddit_seed,fresh.reddit_comments,fresh.helpful);
   }catch(e){
@@ -391,44 +373,9 @@ async function handleReaction(storyId,key){
   }
 }
 
-/* ── REDDIT ADMIN PANEL ── */
-function parseRedditPaste(raw){
-  if(!raw||!raw.trim())return null;
-  const nums=raw.match(/\d+/g);if(!nums||!nums.length)return null;
-  return{seed:parseInt(nums[0])||0,comments:nums.length>=2?parseInt(nums[1])||0:0};
-}
-async function saveRedditStats(){
-  const storyId=nsmStoryParam();if(!storyId)return;
-  const textarea=document.getElementById('reddit-paste-input');
-  const statusEl=document.getElementById('radmin-status');
-  const saveBtn=document.getElementById('radmin-save-btn');
-  const parsed=parseRedditPaste(textarea.value);
-  if(!parsed){statusEl.className='radmin-status err';statusEl.textContent='No numbers found — check paste';return}
-  saveBtn.disabled=true;statusEl.className='radmin-status';statusEl.textContent='Saving…';
-  try{
-    const cur=await loadReactions(storyId);
-    const payload={story_id:storyId,helpful:0,thinking:0,surprised:0,concerning:0,important:0,story_page_reactions:0,summary_page_reactions:0,reddit_seed:0,reddit_comments:0};
-    if(cur)Object.assign(payload,cur);
-    payload.reddit_seed=parsed.seed;payload.reddit_comments=parsed.comments;
-    const res=await fetch(SB_REACTIONS,{method:'POST',headers:{apikey:SB_KEY,'Content-Type':'application/json','Prefer':'resolution=merge-duplicates'},body:JSON.stringify(payload)});
-    if(!res.ok)throw new Error('HTTP '+res.status);
-    updateRedditDisplay(parsed.seed,parsed.comments,payload.helpful);
-    statusEl.className='radmin-status ok';
-    statusEl.textContent='✅ Saved — 👍 '+(payload.helpful+parsed.seed)+' 💬 '+parsed.comments;
-    updateAdminPreview();
-  }catch(e){statusEl.className='radmin-status err';statusEl.textContent='Error: '+e.message}
-  finally{saveBtn.disabled=false}
-}
-function updateAdminPreview(){
-  const textarea=document.getElementById('reddit-paste-input');const previewEl=document.getElementById('radmin-preview');
-  if(!textarea||!previewEl)return;
-  const parsed=parseRedditPaste(textarea.value);
-  if(!parsed){previewEl.innerHTML='<span style="color:#bbb;">Paste Reddit stats above</span>';return}
-  previewEl.innerHTML='reddit_seed = <span>'+parsed.seed+'</span> &nbsp;·&nbsp; reddit_comments = <span>'+parsed.comments+'</span>';
-}
-function showAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(!panel)return;panel.classList.add('open');setTimeout(()=>{const t=document.getElementById('reddit-paste-input');if(t)t.focus()},50)}
-function hideAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(panel)panel.classList.remove('open');const s=document.getElementById('radmin-status');if(s)s.textContent=''}
-function toggleAdminPanel(){const panel=document.getElementById('reddit-admin-panel');if(panel&&panel.classList.contains('open'))hideAdminPanel();else showAdminPanel()}
+/* Reddit stats are edited on the server with `nsm reddit-stats` (2027-01-01). Older article
+   pages still have the footer click, so this stays as a do-nothing. */
+function toggleAdminPanel(){}
 
 /* ── SHARE ── */
 function _copyToClipboard(text,msg){const fb=document.getElementById('share-feedback');const done=()=>{if(fb){fb.textContent=msg;setTimeout(()=>fb.textContent='',2500)}};navigator.clipboard.writeText(text).then(done).catch(()=>{const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;top:0;left:-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);done()})}
@@ -592,16 +539,6 @@ async function loadStory(){
 
 /* ── INIT ── */
 document.addEventListener('DOMContentLoaded',()=>{
-  document.body.insertAdjacentHTML('beforeend',
-    '<div id="reddit-admin-panel">'
-    +'<div class="radmin-header"><span class="radmin-title">📋 Reddit Stats</span><button class="radmin-close" onclick="hideAdminPanel()" title="Close">✕</button></div>'
-    +'<label class="radmin-label" for="reddit-paste-input">Paste Reddit mobile snippet:</label>'
-    +'<textarea id="reddit-paste-input" placeholder="Upvote 26\nDownvote 9\nGo to comments" oninput="updateAdminPreview()"></textarea>'
-    +'<div class="radmin-preview" id="radmin-preview"><span style="color:#bbb;">Paste Reddit stats above</span></div>'
-    +'<div class="radmin-actions"><button class="radmin-save" id="radmin-save-btn" onclick="saveRedditStats()">Save</button><span class="radmin-status" id="radmin-status"></span></div>'
-    +'<div class="radmin-hint">Click 🧭 in footer &nbsp;·&nbsp; Overwrites existing values</div>'
-    +'</div>'
-  );
   fetch('header.html').then(r=>r.text()).then(html=>{
     document.getElementById('site-header').innerHTML=html;
     const ham=document.getElementById('hamburger'),nav=document.getElementById('mobile-nav');
@@ -629,7 +566,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   </div>
 </div>
 <footer>
-  &copy; 2026 <span id="footer-compass" onclick="toggleAdminPanel()" style="cursor:default;user-select:none;">🧭</span> No Spin Media. Independent. Truth-focused.<span class="amazon-aff"><br>
+  &copy; 2026 <span id="footer-compass" style="cursor:default;user-select:none;">🧭</span> No Spin Media. Independent. Truth-focused.<span class="amazon-aff"><br>
   <span style="font-size:.72rem;color:#bbb;">Some links are affiliate links. As an Amazon Associate we earn from qualifying purchases.</span></span>
   <style>.nsm-footer-links{margin:.6rem auto;font-size:.8rem;line-height:1.9;text-align:center}.nsm-footer-links a{color:inherit;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}</style><nav class="nsm-footer-links" aria-label="About No Spin Media"><a href="/about.html">About</a> · <a href="/editorial-standards.html">Editorial Standards</a> · <a href="/ai.html">AI Transparency</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav>
 </footer>
