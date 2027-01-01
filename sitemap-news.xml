@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nospin.media/news/20270101061723001.html</loc>
+    <news:news>
+      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2027-01-01T14:31:05-05:00</news:publication_date>
+      <news:title>China vows countermeasures over US law banning Chinese vehicles through at least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nospin.media/news/20270101050315001.html</loc>
     <news:news>
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
@@ -215,14 +223,6 @@
       <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>2026-12-30T15:45:41-05:00</news:publication_date>
       <news:title>Historic schooner Roseway sinks off Maine after Coast Guard rescues three people and two dogs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nospin.media/news/20261230050100001.html</loc>
-    <news:news>
-      <news:publication><news:name>No Spin Media</news:name><news:language>en</news:language></news:publication>
-      <news:publication_date>2026-12-30T14:31:02-05:00</news:publication_date>
-      <news:title>Google confirms hacker stole code from two Gemini 4 AI models over Christmas</news:title>
     </news:news>
   </url>
 </urlset>
